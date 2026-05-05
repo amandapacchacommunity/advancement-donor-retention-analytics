@@ -1,91 +1,39 @@
-# Advancement Portfolio and Donor Retention Analysis
+# Advancement Donor Retention Analytics (2025)
 
-## Project Overview
+## Overview
+This project is a synthetic analytics model focused on donor retention, engagement patterns, membership participation, and advancement performance.
 
-This repository contains an exploratory data analysis project focused on donor engagement, membership participation, and pledge fulfillment trends within a nonprofit advancement environment.
+It demonstrates how donor and fundraising data can be explored to support stewardship, renewal strategy, and revenue stability.
 
-The goal of this project is to demonstrate how structured data analysis can support fundraising strategy, donor retention planning, and advancement portfolio management.
+## What This Demonstrates
+- Donor retention analysis
+- Membership participation tracking
+- Fundraising performance review
+- Engagement pattern identification
+- Advancement decision support
 
-The analysis uses **synthetic nonprofit datasets** to simulate donor records, membership participation, and pledge activity across multiple years.
+## Key Features
+- Synthetic donor records
+- Membership and pledge activity views
+- Retention and lapse indicators
+- Summary metrics for advancement teams
+- Strategic donor engagement insights
 
----
+## Example Use Cases
+This type of model could support:
+- Donor renewal planning
+- Advancement operations
+- Fundraising strategy
+- Stewardship prioritization
+- Leadership reporting
 
-## Project Objectives
+## Data Note
+All data is synthetic and created for demonstration purposes only.
 
-This project explores several advancement analytics questions:
-
-* How membership participation changes over time
-* Patterns in donor engagement and giving behavior
-* Distribution of membership levels across the donor base
-* Pledge fulfillment trends and outstanding commitments
-* Data preparation workflows for nonprofit fundraising analysis
-
----
-
-## Repository Structure
-
-```
-Project4
-│
-├── notebooks
-│   └── 01_data_validation_and_preparation.ipynb
-│
-├── data
-│
-└── README.md
-```
-
----
-
-## Notebook Description
-
-### 01_data_validation_and_preparation.ipynb
-
-This notebook performs the following steps:
-
-* Loads required Python libraries
-* Generates synthetic nonprofit donor datasets
-* Validates dataset structure and record counts
-* Displays sample records for inspection
-* Visualizes membership level distribution
-* Analyzes pledge fulfillment status
-
----
-
-## Technologies Used
-
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Google Colab
-* GitHub
-
----
-
-## Example Insights
-
-The analysis demonstrates how nonprofit organizations can use donor data to:
-
-* Monitor membership engagement
-* Identify trends in donor participation
-* Track pledge fulfillment performance
-* Support advancement decision-making with data
-
----
-
-## Future Analysis
-
-Additional notebooks may expand this project to include:
-
-* Membership retention rate analysis
-* Donor segmentation by engagement level
-* Portfolio coverage modeling
-* Visualization dashboards for advancement leadership
-
----
+## About This Work
+This project is part of a broader portfolio focused on institutional strategy, advancement analytics, governance, and decision support.
 
 ## Author
-
-Amanda
+Amanda Paccha  
+Institutional Strategy, Governance & Decision Support  
+GitHub: https://github.com/amandapacchacommunity
