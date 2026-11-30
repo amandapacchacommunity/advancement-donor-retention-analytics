@@ -1,4 +1,4 @@
-pledge_id,donor_id,pledge_year,pledge_type,pledge_amount,term_years,missioner_region,on_behalf_of,amount_paid,amount_due_through_fy2025,status
+pledge_id,donor_id,pledge_year,pledge_type,pledge_amount,term_years,educator_region,on_behalf_of,amount_paid,amount_due_through_fy2025,status
 P00001,D01199,2021,Major gift pledge,25300.0,3,,,25300.0,25300.0,Fulfilled
 P00002,D03637,2021,Major gift pledge,21700.0,3,,,21700.0,21700.0,Fulfilled
 P00003,D04299,2021,Major gift pledge,38400.0,3,,,38400.0,38400.0,Fulfilled
@@ -14,7 +14,7 @@ P00012,D06413,2021,Family pledge,25000.0,2,,D03191,12500.0,25000.0,Behind schedu
 P00013,D06466,2021,Family pledge,1500.0,5,,D04157,1200.0,1500.0,Behind schedule
 P00014,D06514,2021,Family pledge,7500.0,3,,D05474,7500.0,7500.0,Fulfilled
 P00015,D06515,2021,Family pledge,15000.0,5,,D05474,12000.0,15000.0,Behind schedule
-P00016,D07621,2021,Missioner sponsorship,3600.0,2,Asia,,3600.0,3600.0,Fulfilled
+P00016,D07621,2021,Educator sponsorship,3600.0,2,Asia,,3600.0,3600.0,Fulfilled
 P00017,D06413,2022,Family pledge,25000.0,5,,D03191,20000.0,20000.0,On schedule
 P00018,D06447,2022,Family pledge,1500.0,3,,D03573,1000.0,1500.0,Behind schedule
 P00019,D06480,2022,Family pledge,10000.0,2,,D04594,10000.0,10000.0,Fulfilled
@@ -34,19 +34,19 @@ P00032,D07841,2022,Family pledge,1500.0,3,,D04488,1000.0,1500.0,Behind schedule
 P00033,D07853,2022,Family pledge,3000.0,3,,D04989,2000.0,3000.0,Behind schedule
 P00034,D07871,2022,Family pledge,10000.0,2,,D05354,10000.0,10000.0,Fulfilled
 P00035,D07926,2022,Family pledge,3000.0,3,,D05106,3000.0,3000.0,Fulfilled
-P00036,D08296,2022,Missioner sponsorship,1200.0,3,South America,,800.0,1200.0,Behind schedule
-P00037,D08583,2022,Missioner sponsorship,1200.0,3,North America,,1200.0,1200.0,Fulfilled
+P00036,D08296,2022,Educator sponsorship,1200.0,3,South America,,800.0,1200.0,Behind schedule
+P00037,D08583,2022,Educator sponsorship,1200.0,3,North America,,1200.0,1200.0,Fulfilled
 P00038,D00291,2023,Major gift pledge,27800.0,3,,,27800.0,27800.0,Fulfilled
-P00039,D00754,2023,Missioner sponsorship,6000.0,3,South America,,4000.0,6000.0,Behind schedule
+P00039,D00754,2023,Educator sponsorship,6000.0,3,South America,,4000.0,6000.0,Behind schedule
 P00040,D01614,2023,Major gift pledge,21200.0,2,,,21200.0,21200.0,Fulfilled
-P00041,D02134,2023,Missioner sponsorship,6000.0,1,North America,,6000.0,6000.0,Fulfilled
-P00042,D02438,2023,Missioner sponsorship,2400.0,3,Asia,,1600.0,2400.0,Behind schedule
-P00043,D02919,2023,Missioner sponsorship,1200.0,1,Africa,,1200.0,1200.0,Fulfilled
+P00041,D02134,2023,Educator sponsorship,6000.0,1,North America,,6000.0,6000.0,Fulfilled
+P00042,D02438,2023,Educator sponsorship,2400.0,3,Asia,,1600.0,2400.0,Behind schedule
+P00043,D02919,2023,Educator sponsorship,1200.0,1,Africa,,1200.0,1200.0,Fulfilled
 P00044,D02939,2023,Major gift pledge,20200.0,2,,,20200.0,20200.0,Fulfilled
 P00045,D03811,2023,Major gift pledge,12600.0,3,,,8400.0,12600.0,Behind schedule
-P00046,D04608,2023,Missioner sponsorship,6000.0,1,Africa,,6000.0,6000.0,Fulfilled
-P00047,D06040,2023,Missioner sponsorship,1200.0,2,South America,,1200.0,1200.0,Fulfilled
-P00048,D06224,2023,Missioner sponsorship,6000.0,3,North America,,6000.0,6000.0,Fulfilled
+P00046,D04608,2023,Educator sponsorship,6000.0,1,Africa,,6000.0,6000.0,Fulfilled
+P00047,D06040,2023,Educator sponsorship,1200.0,2,South America,,1200.0,1200.0,Fulfilled
+P00048,D06224,2023,Educator sponsorship,6000.0,3,North America,,6000.0,6000.0,Fulfilled
 P00049,D06314,2023,Family pledge,1500.0,2,,D00610,750.0,1500.0,Behind schedule
 P00050,D06356,2023,Family pledge,1500.0,3,,D02056,1500.0,1500.0,Fulfilled
 P00051,D06362,2023,Family pledge,15000.0,3,,D02219,15000.0,15000.0,Fulfilled
@@ -57,27 +57,27 @@ P00055,D06491,2023,Family pledge,15000.0,3,,D04733,15000.0,15000.0,Fulfilled
 P00056,D06494,2023,Family pledge,3000.0,5,,D04795,600.0,1800.0,Behind schedule
 P00057,D06501,2023,Family pledge,5000.0,3,,D04803,5000.0,5000.0,Fulfilled
 P00058,D06510,2023,Family pledge,5000.0,3,,D05342,5000.0,5000.0,Fulfilled
-P00059,D06521,2023,Missioner sponsorship,1200.0,3,South America,,1200.0,1200.0,Fulfilled
+P00059,D06521,2023,Educator sponsorship,1200.0,3,South America,,1200.0,1200.0,Fulfilled
 P00060,D06538,2023,Family pledge,1500.0,3,,D06062,1500.0,1500.0,Fulfilled
 P00061,D06550,2023,Family pledge,3000.0,3,,D01614,3000.0,3000.0,Fulfilled
 P00062,D06552,2023,Family pledge,3000.0,5,,D02047,1800.0,1800.0,On schedule
-P00063,D06733,2023,Missioner sponsorship,6000.0,2,North America,,6000.0,6000.0,Fulfilled
-P00064,D06933,2023,Missioner sponsorship,1200.0,1,South America,,0.0,1200.0,Behind schedule
-P00065,D07133,2023,Missioner sponsorship,2400.0,3,South America,,2400.0,2400.0,Fulfilled
-P00066,D07310,2023,Missioner sponsorship,3600.0,3,South America,,3600.0,3600.0,Fulfilled
+P00063,D06733,2023,Educator sponsorship,6000.0,2,North America,,6000.0,6000.0,Fulfilled
+P00064,D06933,2023,Educator sponsorship,1200.0,1,South America,,0.0,1200.0,Behind schedule
+P00065,D07133,2023,Educator sponsorship,2400.0,3,South America,,2400.0,2400.0,Fulfilled
+P00066,D07310,2023,Educator sponsorship,3600.0,3,South America,,3600.0,3600.0,Fulfilled
 P00067,D07766,2023,Family pledge,3000.0,2,,D01071,3000.0,3000.0,Fulfilled
 P00068,D07773,2023,Family pledge,3000.0,2,,D01403,3000.0,3000.0,Fulfilled
 P00069,D07804,2023,Family pledge,5000.0,3,,D03120,5000.0,5000.0,Fulfilled
 P00070,D07815,2023,Family pledge,7500.0,2,,D03590,7500.0,7500.0,Fulfilled
-P00071,D07821,2023,Missioner sponsorship,2400.0,3,South America,,2400.0,2400.0,Fulfilled
+P00071,D07821,2023,Educator sponsorship,2400.0,3,South America,,2400.0,2400.0,Fulfilled
 P00072,D07832,2023,Family pledge,10000.0,3,,D04209,10000.0,10000.0,Fulfilled
 P00073,D07836,2023,Family pledge,3000.0,3,,D04336,3000.0,3000.0,Fulfilled
 P00074,D07864,2023,Family pledge,5000.0,2,,D05150,5000.0,5000.0,Fulfilled
 P00075,D07874,2023,Family pledge,1500.0,3,,D05412,1500.0,1500.0,Fulfilled
 P00076,D07902,2023,Family pledge,1500.0,3,,D00215,1500.0,1500.0,Fulfilled
 P00077,D07931,2023,Family pledge,1500.0,3,,D06139,1500.0,1500.0,Fulfilled
-P00078,D08223,2023,Missioner sponsorship,3600.0,3,Africa,,3600.0,3600.0,Fulfilled
-P00079,D08583,2023,Missioner sponsorship,2400.0,3,North America,,1600.0,2400.0,Behind schedule
+P00078,D08223,2023,Educator sponsorship,3600.0,3,Africa,,3600.0,3600.0,Fulfilled
+P00079,D08583,2023,Educator sponsorship,2400.0,3,North America,,1600.0,2400.0,Behind schedule
 P00080,D08909,2023,Family pledge,1500.0,5,,D00755,900.0,900.0,On schedule
 P00081,D08914,2023,Family pledge,3000.0,2,,D00966,3000.0,3000.0,Fulfilled
 P00082,D08921,2023,Family pledge,1500.0,3,,D01363,1500.0,1500.0,Fulfilled
@@ -91,37 +91,37 @@ P00089,D08975,2023,Family pledge,15000.0,5,,D05948,9000.0,9000.0,On schedule
 P00090,D08989,2023,Family pledge,5000.0,3,,D06243,5000.0,5000.0,Fulfilled
 P00091,D09046,2023,Family pledge,10000.0,2,,D08465,10000.0,10000.0,Fulfilled
 P00092,D09065,2023,Family pledge,7500.0,5,,D01456,4500.0,4500.0,On schedule
-P00093,D09073,2023,Missioner sponsorship,2400.0,1,Africa,,0.0,2400.0,Behind schedule
+P00093,D09073,2023,Educator sponsorship,2400.0,1,Africa,,0.0,2400.0,Behind schedule
 P00094,D09077,2023,Family pledge,7500.0,5,,D02245,4500.0,4500.0,On schedule
 P00095,D09087,2023,Family pledge,7500.0,2,,D03441,7500.0,7500.0,Fulfilled
 P00096,D09100,2023,Family pledge,7500.0,3,,D04033,7500.0,7500.0,Fulfilled
 P00097,D09101,2023,Family pledge,5000.0,5,,D04154,3000.0,3000.0,On schedule
 P00098,D09103,2023,Family pledge,5000.0,3,,D04300,5000.0,5000.0,Fulfilled
 P00099,D09105,2023,Family pledge,3000.0,3,,D04431,3000.0,3000.0,Fulfilled
-P00100,D09367,2023,Missioner sponsorship,1200.0,1,South America,,1200.0,1200.0,Fulfilled
-P00101,D09429,2023,Missioner sponsorship,2400.0,2,Asia,,2400.0,2400.0,Fulfilled
-P00102,D09471,2023,Missioner sponsorship,2400.0,2,Africa,,2400.0,2400.0,Fulfilled
-P00103,D09513,2023,Missioner sponsorship,1200.0,3,South America,,1200.0,1200.0,Fulfilled
-P00104,D09573,2023,Missioner sponsorship,1200.0,3,Africa,,800.0,1200.0,Behind schedule
-P00105,D09633,2023,Missioner sponsorship,6000.0,1,South America,,6000.0,6000.0,Fulfilled
-P00106,D09801,2023,Missioner sponsorship,12000.0,3,Africa,,8000.0,12000.0,Behind schedule
-P00107,D09845,2023,Missioner sponsorship,6000.0,2,Africa,,6000.0,6000.0,Fulfilled
-P00108,D09948,2023,Missioner sponsorship,1200.0,2,South America,,1200.0,1200.0,Fulfilled
-P00109,D09956,2023,Missioner sponsorship,1200.0,3,North America,,1200.0,1200.0,Fulfilled
-P00110,D10106,2023,Missioner sponsorship,3600.0,2,Africa,,3600.0,3600.0,Fulfilled
+P00100,D09367,2023,Educator sponsorship,1200.0,1,South America,,1200.0,1200.0,Fulfilled
+P00101,D09429,2023,Educator sponsorship,2400.0,2,Asia,,2400.0,2400.0,Fulfilled
+P00102,D09471,2023,Educator sponsorship,2400.0,2,Africa,,2400.0,2400.0,Fulfilled
+P00103,D09513,2023,Educator sponsorship,1200.0,3,South America,,1200.0,1200.0,Fulfilled
+P00104,D09573,2023,Educator sponsorship,1200.0,3,Africa,,800.0,1200.0,Behind schedule
+P00105,D09633,2023,Educator sponsorship,6000.0,1,South America,,6000.0,6000.0,Fulfilled
+P00106,D09801,2023,Educator sponsorship,12000.0,3,Africa,,8000.0,12000.0,Behind schedule
+P00107,D09845,2023,Educator sponsorship,6000.0,2,Africa,,6000.0,6000.0,Fulfilled
+P00108,D09948,2023,Educator sponsorship,1200.0,2,South America,,1200.0,1200.0,Fulfilled
+P00109,D09956,2023,Educator sponsorship,1200.0,3,North America,,1200.0,1200.0,Fulfilled
+P00110,D10106,2023,Educator sponsorship,3600.0,2,Africa,,3600.0,3600.0,Fulfilled
 P00111,D00291,2024,Major gift pledge,29000.0,3,,,19333.33,19333.33,On schedule
-P00112,D00371,2024,Missioner sponsorship,6000.0,1,Asia,,6000.0,6000.0,Fulfilled
+P00112,D00371,2024,Educator sponsorship,6000.0,1,Asia,,6000.0,6000.0,Fulfilled
 P00113,D01199,2024,Major gift pledge,25300.0,3,,,16866.67,16866.67,On schedule
 P00114,D01709,2024,Major gift pledge,28800.0,2,,,28800.0,28800.0,Fulfilled
-P00115,D02273,2024,Missioner sponsorship,6000.0,2,Africa,,6000.0,6000.0,Fulfilled
+P00115,D02273,2024,Educator sponsorship,6000.0,2,Africa,,6000.0,6000.0,Fulfilled
 P00116,D02939,2024,Major gift pledge,12300.0,5,,,4920.0,4920.0,On schedule
 P00117,D02959,2024,Major gift pledge,41000.0,5,,,16400.0,16400.0,On schedule
-P00118,D03710,2024,Missioner sponsorship,1200.0,2,Africa,,1200.0,1200.0,Fulfilled
+P00118,D03710,2024,Educator sponsorship,1200.0,2,Africa,,1200.0,1200.0,Fulfilled
 P00119,D04142,2024,Major gift pledge,50500.0,5,,,20200.0,20200.0,On schedule
-P00120,D04185,2024,Missioner sponsorship,3600.0,3,Africa,,1200.0,2400.0,Behind schedule
+P00120,D04185,2024,Educator sponsorship,3600.0,3,Africa,,1200.0,2400.0,Behind schedule
 P00121,D05837,2024,Major gift pledge,11000.0,3,,,7333.33,7333.33,On schedule
 P00122,D05965,2024,Major gift pledge,20500.0,5,,,4100.0,8200.0,Behind schedule
-P00123,D06094,2024,Missioner sponsorship,1200.0,3,South America,,400.0,800.0,Behind schedule
+P00123,D06094,2024,Educator sponsorship,1200.0,3,South America,,400.0,800.0,Behind schedule
 P00124,D06331,2024,Family pledge,1500.0,3,,D01420,1000.0,1000.0,On schedule
 P00125,D06348,2024,Family pledge,3000.0,2,,D01923,3000.0,3000.0,Fulfilled
 P00126,D06365,2024,Family pledge,1500.0,3,,D02337,1000.0,1000.0,On schedule
@@ -136,22 +136,22 @@ P00134,D06514,2024,Family pledge,7500.0,3,,D05474,5000.0,5000.0,On schedule
 P00135,D06534,2024,Family pledge,7500.0,5,,D06056,3000.0,3000.0,On schedule
 P00136,D06537,2024,Family pledge,5000.0,3,,D06062,3333.33,3333.33,On schedule
 P00137,D06557,2024,Family pledge,15000.0,2,,D03279,15000.0,15000.0,Fulfilled
-P00138,D06560,2024,Missioner sponsorship,3600.0,3,South America,,2400.0,2400.0,On schedule
-P00139,D06570,2024,Missioner sponsorship,1200.0,1,Africa,,1200.0,1200.0,Fulfilled
-P00140,D07493,2024,Missioner sponsorship,3600.0,2,Africa,,3600.0,3600.0,Fulfilled
-P00141,D07498,2024,Missioner sponsorship,6000.0,2,Africa,,6000.0,6000.0,Fulfilled
+P00138,D06560,2024,Educator sponsorship,3600.0,3,South America,,2400.0,2400.0,On schedule
+P00139,D06570,2024,Educator sponsorship,1200.0,1,Africa,,1200.0,1200.0,Fulfilled
+P00140,D07493,2024,Educator sponsorship,3600.0,2,Africa,,3600.0,3600.0,Fulfilled
+P00141,D07498,2024,Educator sponsorship,6000.0,2,Africa,,6000.0,6000.0,Fulfilled
 P00142,D07762,2024,Family pledge,3000.0,3,,D01051,1000.0,2000.0,Behind schedule
 P00143,D07771,2024,Family pledge,10000.0,3,,D01403,3333.33,6666.67,Behind schedule
-P00144,D07773,2024,Missioner sponsorship,6000.0,1,North America,,6000.0,6000.0,Fulfilled
+P00144,D07773,2024,Educator sponsorship,6000.0,1,North America,,6000.0,6000.0,Fulfilled
 P00145,D07810,2024,Family pledge,3000.0,3,,D03368,2000.0,2000.0,On schedule
 P00146,D07816,2024,Family pledge,1500.0,3,,D04028,1000.0,1000.0,On schedule
 P00147,D07838,2024,Family pledge,1500.0,3,,D04445,1000.0,1000.0,On schedule
 P00148,D07843,2024,Family pledge,1500.0,5,,D04626,600.0,600.0,On schedule
 P00149,D07864,2024,Family pledge,1500.0,2,,D05150,1500.0,1500.0,Fulfilled
 P00150,D07884,2024,Family pledge,25000.0,3,,D05778,16666.67,16666.67,On schedule
-P00151,D07922,2024,Missioner sponsorship,6000.0,2,North America,,6000.0,6000.0,Fulfilled
+P00151,D07922,2024,Educator sponsorship,6000.0,2,North America,,6000.0,6000.0,Fulfilled
 P00152,D07926,2024,Family pledge,3000.0,2,,D05106,3000.0,3000.0,Fulfilled
-P00153,D08857,2024,Missioner sponsorship,2400.0,3,Asia,,1600.0,1600.0,On schedule
+P00153,D08857,2024,Educator sponsorship,2400.0,3,Asia,,1600.0,1600.0,On schedule
 P00154,D08909,2024,Family pledge,1500.0,3,,D00755,1000.0,1000.0,On schedule
 P00155,D08913,2024,Family pledge,3000.0,2,,D00966,3000.0,3000.0,Fulfilled
 P00156,D08917,2024,Family pledge,5000.0,2,,D01021,5000.0,5000.0,Fulfilled
@@ -165,12 +165,12 @@ P00163,D09090,2024,Family pledge,3000.0,3,,D03610,1000.0,2000.0,Behind schedule
 P00164,D09106,2024,Family pledge,3000.0,2,,D04648,3000.0,3000.0,Fulfilled
 P00165,D09116,2024,Family pledge,1500.0,2,,D05378,1500.0,1500.0,Fulfilled
 P00166,D09128,2024,Family pledge,1500.0,3,,D06269,500.0,1000.0,Behind schedule
-P00167,D09151,2024,Missioner sponsorship,2400.0,2,South America,,2400.0,2400.0,Fulfilled
-P00168,D09346,2024,Missioner sponsorship,3600.0,2,Africa,,1800.0,3600.0,Behind schedule
-P00169,D09535,2024,Missioner sponsorship,12000.0,1,North America,,0.0,12000.0,Behind schedule
-P00170,D09672,2024,Missioner sponsorship,1200.0,2,South America,,1200.0,1200.0,Fulfilled
-P00171,D10018,2024,Missioner sponsorship,1200.0,2,Africa,,1200.0,1200.0,Fulfilled
-P00172,D10161,2024,Missioner sponsorship,1200.0,1,South America,,1200.0,1200.0,Fulfilled
+P00167,D09151,2024,Educator sponsorship,2400.0,2,South America,,2400.0,2400.0,Fulfilled
+P00168,D09346,2024,Educator sponsorship,3600.0,2,Africa,,1800.0,3600.0,Behind schedule
+P00169,D09535,2024,Educator sponsorship,12000.0,1,North America,,0.0,12000.0,Behind schedule
+P00170,D09672,2024,Educator sponsorship,1200.0,2,South America,,1200.0,1200.0,Fulfilled
+P00171,D10018,2024,Educator sponsorship,1200.0,2,Africa,,1200.0,1200.0,Fulfilled
+P00172,D10161,2024,Educator sponsorship,1200.0,1,South America,,1200.0,1200.0,Fulfilled
 P00173,D10175,2024,Family pledge,5000.0,3,,D00639,3333.33,3333.33,On schedule
 P00174,D10176,2024,Family pledge,1500.0,2,,D00885,1500.0,1500.0,Fulfilled
 P00175,D10179,2024,Family pledge,1500.0,3,,D00936,1000.0,1000.0,On schedule
@@ -187,40 +187,40 @@ P00185,D10263,2024,Family pledge,7500.0,5,,D08587,3000.0,3000.0,On schedule
 P00186,D10277,2024,Family pledge,1500.0,3,,D09647,1000.0,1000.0,On schedule
 P00187,D10283,2024,Family pledge,15000.0,2,,D00029,15000.0,15000.0,Fulfilled
 P00188,D10285,2024,Family pledge,5000.0,2,,D00166,5000.0,5000.0,Fulfilled
-P00189,D10289,2024,Missioner sponsorship,2400.0,2,Africa,,2400.0,2400.0,Fulfilled
+P00189,D10289,2024,Educator sponsorship,2400.0,2,Africa,,2400.0,2400.0,Fulfilled
 P00190,D10290,2024,Family pledge,1500.0,5,,D00474,600.0,600.0,On schedule
 P00191,D10292,2024,Family pledge,3000.0,5,,D00621,1200.0,1200.0,On schedule
 P00192,D10295,2024,Family pledge,5000.0,2,,D00819,5000.0,5000.0,Fulfilled
 P00193,D10304,2024,Family pledge,5000.0,3,,D01812,3333.33,3333.33,On schedule
-P00194,D10323,2024,Missioner sponsorship,6000.0,3,Asia,,4000.0,4000.0,On schedule
+P00194,D10323,2024,Educator sponsorship,6000.0,3,Asia,,4000.0,4000.0,On schedule
 P00195,D10327,2024,Family pledge,25000.0,3,,D03497,8333.33,16666.67,Behind schedule
 P00196,D10338,2024,Family pledge,10000.0,5,,D04407,4000.0,4000.0,On schedule
 P00197,D10351,2024,Family pledge,1500.0,3,,D05690,1000.0,1000.0,On schedule
 P00198,D10352,2024,Family pledge,5000.0,2,,D05704,5000.0,5000.0,Fulfilled
 P00199,D10357,2024,Family pledge,1500.0,3,,D05951,1000.0,1000.0,On schedule
-P00200,D10428,2024,Missioner sponsorship,3600.0,3,Asia,,2400.0,2400.0,On schedule
-P00201,D10645,2024,Missioner sponsorship,1200.0,2,Africa,,600.0,1200.0,Behind schedule
-P00202,D10747,2024,Missioner sponsorship,6000.0,2,North America,,6000.0,6000.0,Fulfilled
-P00203,D10765,2024,Missioner sponsorship,1200.0,2,Asia,,1200.0,1200.0,Fulfilled
-P00204,D10767,2024,Missioner sponsorship,3600.0,1,South America,,3600.0,3600.0,Fulfilled
-P00205,D10773,2024,Missioner sponsorship,1200.0,1,Asia,,1200.0,1200.0,Fulfilled
-P00206,D11301,2024,Missioner sponsorship,3600.0,2,South America,,3600.0,3600.0,Fulfilled
-P00207,D11325,2024,Missioner sponsorship,2400.0,2,Africa,,1200.0,2400.0,Behind schedule
-P00208,D11340,2024,Missioner sponsorship,1200.0,3,South America,,800.0,800.0,On schedule
-P00209,D11356,2024,Missioner sponsorship,2400.0,3,Africa,,1600.0,1600.0,On schedule
-P00210,D00578,2025,Missioner sponsorship,6000.0,3,Africa,,2000.0,2000.0,On schedule
+P00200,D10428,2024,Educator sponsorship,3600.0,3,Asia,,2400.0,2400.0,On schedule
+P00201,D10645,2024,Educator sponsorship,1200.0,2,Africa,,600.0,1200.0,Behind schedule
+P00202,D10747,2024,Educator sponsorship,6000.0,2,North America,,6000.0,6000.0,Fulfilled
+P00203,D10765,2024,Educator sponsorship,1200.0,2,Asia,,1200.0,1200.0,Fulfilled
+P00204,D10767,2024,Educator sponsorship,3600.0,1,South America,,3600.0,3600.0,Fulfilled
+P00205,D10773,2024,Educator sponsorship,1200.0,1,Asia,,1200.0,1200.0,Fulfilled
+P00206,D11301,2024,Educator sponsorship,3600.0,2,South America,,3600.0,3600.0,Fulfilled
+P00207,D11325,2024,Educator sponsorship,2400.0,2,Africa,,1200.0,2400.0,Behind schedule
+P00208,D11340,2024,Educator sponsorship,1200.0,3,South America,,800.0,800.0,On schedule
+P00209,D11356,2024,Educator sponsorship,2400.0,3,Africa,,1600.0,1600.0,On schedule
+P00210,D00578,2025,Educator sponsorship,6000.0,3,Africa,,2000.0,2000.0,On schedule
 P00211,D00904,2025,Major gift pledge,37800.0,5,,,0.0,7560.0,Behind schedule
-P00212,D01209,2025,Missioner sponsorship,2400.0,2,South America,,1200.0,1200.0,On schedule
-P00213,D01597,2025,Missioner sponsorship,2400.0,3,North America,,800.0,800.0,On schedule
-P00214,D02309,2025,Missioner sponsorship,6000.0,1,North America,,6000.0,6000.0,Fulfilled
-P00215,D02534,2025,Missioner sponsorship,2400.0,1,Asia,,2400.0,2400.0,Fulfilled
-P00216,D02536,2025,Missioner sponsorship,6000.0,1,Asia,,6000.0,6000.0,Fulfilled
-P00217,D04299,2025,Missioner sponsorship,2400.0,3,Africa,,800.0,800.0,On schedule
-P00218,D04390,2025,Missioner sponsorship,6000.0,2,Asia,,3000.0,3000.0,On schedule
-P00219,D04838,2025,Missioner sponsorship,1200.0,1,South America,,1200.0,1200.0,Fulfilled
-P00220,D05723,2025,Missioner sponsorship,12000.0,2,North America,,6000.0,6000.0,On schedule
-P00221,D06033,2025,Missioner sponsorship,3600.0,2,South America,,1800.0,1800.0,On schedule
-P00222,D06127,2025,Missioner sponsorship,6000.0,3,North America,,0.0,2000.0,Behind schedule
+P00212,D01209,2025,Educator sponsorship,2400.0,2,South America,,1200.0,1200.0,On schedule
+P00213,D01597,2025,Educator sponsorship,2400.0,3,North America,,800.0,800.0,On schedule
+P00214,D02309,2025,Educator sponsorship,6000.0,1,North America,,6000.0,6000.0,Fulfilled
+P00215,D02534,2025,Educator sponsorship,2400.0,1,Asia,,2400.0,2400.0,Fulfilled
+P00216,D02536,2025,Educator sponsorship,6000.0,1,Asia,,6000.0,6000.0,Fulfilled
+P00217,D04299,2025,Educator sponsorship,2400.0,3,Africa,,800.0,800.0,On schedule
+P00218,D04390,2025,Educator sponsorship,6000.0,2,Asia,,3000.0,3000.0,On schedule
+P00219,D04838,2025,Educator sponsorship,1200.0,1,South America,,1200.0,1200.0,Fulfilled
+P00220,D05723,2025,Educator sponsorship,12000.0,2,North America,,6000.0,6000.0,On schedule
+P00221,D06033,2025,Educator sponsorship,3600.0,2,South America,,1800.0,1800.0,On schedule
+P00222,D06127,2025,Educator sponsorship,6000.0,3,North America,,0.0,2000.0,Behind schedule
 P00223,D06324,2025,Family pledge,5000.0,5,,D01172,1000.0,1000.0,On schedule
 P00224,D06331,2025,Family pledge,25000.0,3,,D01420,8333.33,8333.33,On schedule
 P00225,D06383,2025,Family pledge,3000.0,2,,D02530,1500.0,1500.0,On schedule
@@ -233,12 +233,12 @@ P00231,D06514,2025,Family pledge,15000.0,2,,D05474,7500.0,7500.0,On schedule
 P00232,D06545,2025,Family pledge,7500.0,5,,D06245,0.0,1500.0,Behind schedule
 P00233,D06549,2025,Family pledge,1500.0,3,,D01482,500.0,500.0,On schedule
 P00234,D06570,2025,Family pledge,5000.0,5,,D05546,1000.0,1000.0,On schedule
-P00235,D06631,2025,Missioner sponsorship,2400.0,3,North America,,800.0,800.0,On schedule
-P00236,D06920,2025,Missioner sponsorship,1200.0,2,North America,,0.0,600.0,Behind schedule
-P00237,D07418,2025,Missioner sponsorship,1200.0,1,Africa,,1200.0,1200.0,Fulfilled
-P00238,D07447,2025,Missioner sponsorship,2400.0,2,South America,,1200.0,1200.0,On schedule
-P00239,D07666,2025,Missioner sponsorship,1200.0,3,Asia,,400.0,400.0,On schedule
-P00240,D07687,2025,Missioner sponsorship,6000.0,2,South America,,3000.0,3000.0,On schedule
+P00235,D06631,2025,Educator sponsorship,2400.0,3,North America,,800.0,800.0,On schedule
+P00236,D06920,2025,Educator sponsorship,1200.0,2,North America,,0.0,600.0,Behind schedule
+P00237,D07418,2025,Educator sponsorship,1200.0,1,Africa,,1200.0,1200.0,Fulfilled
+P00238,D07447,2025,Educator sponsorship,2400.0,2,South America,,1200.0,1200.0,On schedule
+P00239,D07666,2025,Educator sponsorship,1200.0,3,Asia,,400.0,400.0,On schedule
+P00240,D07687,2025,Educator sponsorship,6000.0,2,South America,,3000.0,3000.0,On schedule
 P00241,D07725,2025,Family pledge,1500.0,2,,D00050,750.0,750.0,On schedule
 P00242,D07742,2025,Family pledge,15000.0,3,,D00532,5000.0,5000.0,On schedule
 P00243,D07762,2025,Family pledge,1500.0,2,,D01051,750.0,750.0,On schedule
@@ -246,13 +246,13 @@ P00244,D07786,2025,Family pledge,1500.0,2,,D01985,750.0,750.0,On schedule
 P00245,D07813,2025,Family pledge,3000.0,2,,D03590,1500.0,1500.0,On schedule
 P00246,D07816,2025,Family pledge,5000.0,3,,D04028,0.0,1666.67,Behind schedule
 P00247,D07817,2025,Family pledge,3000.0,5,,D04028,600.0,600.0,On schedule
-P00248,D07821,2025,Missioner sponsorship,1200.0,1,South America,,1200.0,1200.0,Fulfilled
+P00248,D07821,2025,Educator sponsorship,1200.0,1,South America,,1200.0,1200.0,Fulfilled
 P00249,D07864,2025,Family pledge,10000.0,3,,D05150,3333.33,3333.33,On schedule
 P00250,D07871,2025,Family pledge,1500.0,3,,D05354,500.0,500.0,On schedule
 P00251,D07893,2025,Family pledge,7500.0,3,,D07519,2500.0,2500.0,On schedule
-P00252,D08025,2025,Missioner sponsorship,1200.0,2,South America,,600.0,600.0,On schedule
+P00252,D08025,2025,Educator sponsorship,1200.0,2,South America,,600.0,600.0,On schedule
 P00253,D08499,2025,Major gift pledge,20800.0,5,,,4160.0,4160.0,On schedule
-P00254,D08628,2025,Missioner sponsorship,1200.0,3,South America,,400.0,400.0,On schedule
+P00254,D08628,2025,Educator sponsorship,1200.0,3,South America,,400.0,400.0,On schedule
 P00255,D08895,2025,Family pledge,3000.0,3,,D00021,0.0,1000.0,Behind schedule
 P00256,D08916,2025,Family pledge,10000.0,3,,D00966,3333.33,3333.33,On schedule
 P00257,D08943,2025,Family pledge,25000.0,3,,D02967,8333.33,8333.33,On schedule
@@ -264,18 +264,18 @@ P00262,D09064,2025,Family pledge,15000.0,3,,D01188,5000.0,5000.0,On schedule
 P00263,D09069,2025,Family pledge,1500.0,3,,D01709,500.0,500.0,On schedule
 P00264,D09083,2025,Family pledge,3000.0,2,,D03153,1500.0,1500.0,On schedule
 P00265,D09095,2025,Family pledge,1500.0,5,,D03795,300.0,300.0,On schedule
-P00266,D09116,2025,Missioner sponsorship,3600.0,1,Asia,,3600.0,3600.0,Fulfilled
+P00266,D09116,2025,Educator sponsorship,3600.0,1,Asia,,3600.0,3600.0,Fulfilled
 P00267,D09117,2025,Family pledge,3000.0,3,,D05480,1000.0,1000.0,On schedule
 P00268,D09127,2025,Family pledge,10000.0,2,,D06154,5000.0,5000.0,On schedule
-P00269,D09128,2025,Missioner sponsorship,6000.0,2,North America,,3000.0,3000.0,On schedule
-P00270,D09169,2025,Missioner sponsorship,1200.0,1,North America,,1200.0,1200.0,Fulfilled
-P00271,D09361,2025,Missioner sponsorship,1200.0,1,South America,,0.0,1200.0,Behind schedule
-P00272,D09533,2025,Missioner sponsorship,2400.0,3,North America,,800.0,800.0,On schedule
-P00273,D09548,2025,Missioner sponsorship,3600.0,3,South America,,1200.0,1200.0,On schedule
-P00274,D09727,2025,Missioner sponsorship,2400.0,3,Africa,,800.0,800.0,On schedule
-P00275,D09974,2025,Missioner sponsorship,1200.0,3,North America,,400.0,400.0,On schedule
-P00276,D10018,2025,Missioner sponsorship,2400.0,2,Africa,,1200.0,1200.0,On schedule
-P00277,D10033,2025,Missioner sponsorship,1200.0,2,North America,,600.0,600.0,On schedule
+P00269,D09128,2025,Educator sponsorship,6000.0,2,North America,,3000.0,3000.0,On schedule
+P00270,D09169,2025,Educator sponsorship,1200.0,1,North America,,1200.0,1200.0,Fulfilled
+P00271,D09361,2025,Educator sponsorship,1200.0,1,South America,,0.0,1200.0,Behind schedule
+P00272,D09533,2025,Educator sponsorship,2400.0,3,North America,,800.0,800.0,On schedule
+P00273,D09548,2025,Educator sponsorship,3600.0,3,South America,,1200.0,1200.0,On schedule
+P00274,D09727,2025,Educator sponsorship,2400.0,3,Africa,,800.0,800.0,On schedule
+P00275,D09974,2025,Educator sponsorship,1200.0,3,North America,,400.0,400.0,On schedule
+P00276,D10018,2025,Educator sponsorship,2400.0,2,Africa,,1200.0,1200.0,On schedule
+P00277,D10033,2025,Educator sponsorship,1200.0,2,North America,,600.0,600.0,On schedule
 P00278,D10172,2025,Family pledge,3000.0,3,,D00639,1000.0,1000.0,On schedule
 P00279,D10174,2025,Family pledge,10000.0,3,,D00639,3333.33,3333.33,On schedule
 P00280,D10176,2025,Family pledge,7500.0,3,,D00885,2500.0,2500.0,On schedule
@@ -287,13 +287,13 @@ P00285,D10290,2025,Family pledge,5000.0,2,,D00474,0.0,2500.0,Behind schedule
 P00286,D10300,2025,Family pledge,3000.0,5,,D01378,600.0,600.0,On schedule
 P00287,D10307,2025,Family pledge,7500.0,3,,D01999,2500.0,2500.0,On schedule
 P00288,D10324,2025,Family pledge,1500.0,3,,D03147,500.0,500.0,On schedule
-P00289,D10407,2025,Missioner sponsorship,2400.0,2,South America,,1200.0,1200.0,On schedule
-P00290,D10452,2025,Missioner sponsorship,3600.0,3,South America,,1200.0,1200.0,On schedule
-P00291,D10716,2025,Missioner sponsorship,2400.0,2,Africa,,1200.0,1200.0,On schedule
-P00292,D10802,2025,Missioner sponsorship,1200.0,2,South America,,600.0,600.0,On schedule
-P00293,D11007,2025,Missioner sponsorship,6000.0,2,Asia,,3000.0,3000.0,On schedule
-P00294,D11058,2025,Missioner sponsorship,1200.0,1,North America,,1200.0,1200.0,Fulfilled
-P00295,D11186,2025,Missioner sponsorship,1200.0,1,South America,,1200.0,1200.0,Fulfilled
+P00289,D10407,2025,Educator sponsorship,2400.0,2,South America,,1200.0,1200.0,On schedule
+P00290,D10452,2025,Educator sponsorship,3600.0,3,South America,,1200.0,1200.0,On schedule
+P00291,D10716,2025,Educator sponsorship,2400.0,2,Africa,,1200.0,1200.0,On schedule
+P00292,D10802,2025,Educator sponsorship,1200.0,2,South America,,600.0,600.0,On schedule
+P00293,D11007,2025,Educator sponsorship,6000.0,2,Asia,,3000.0,3000.0,On schedule
+P00294,D11058,2025,Educator sponsorship,1200.0,1,North America,,1200.0,1200.0,Fulfilled
+P00295,D11186,2025,Educator sponsorship,1200.0,1,South America,,1200.0,1200.0,Fulfilled
 P00296,D11518,2025,Family pledge,7500.0,2,,D02138,3750.0,3750.0,On schedule
 P00297,D11538,2025,Family pledge,1500.0,3,,D04527,500.0,500.0,On schedule
 P00298,D11542,2025,Family pledge,15000.0,3,,D05092,5000.0,5000.0,On schedule
@@ -304,30 +304,30 @@ P00302,D11585,2025,Family pledge,3000.0,3,,D09477,1000.0,1000.0,On schedule
 P00303,D11604,2025,Family pledge,7500.0,3,,D10268,2500.0,2500.0,On schedule
 P00304,D11613,2025,Family pledge,15000.0,5,,D10818,3000.0,3000.0,On schedule
 P00305,D11616,2025,Family pledge,25000.0,3,,D10833,8333.33,8333.33,On schedule
-P00306,D11631,2025,Missioner sponsorship,3600.0,3,North America,,1200.0,1200.0,On schedule
+P00306,D11631,2025,Educator sponsorship,3600.0,3,North America,,1200.0,1200.0,On schedule
 P00307,D11633,2025,Family pledge,5000.0,3,,D00374,1666.67,1666.67,On schedule
 P00308,D11659,2025,Family pledge,3000.0,5,,D02072,600.0,600.0,On schedule
 P00309,D11660,2025,Family pledge,5000.0,3,,D02091,1666.67,1666.67,On schedule
-P00310,D11662,2025,Missioner sponsorship,3600.0,1,South America,,3600.0,3600.0,Fulfilled
+P00310,D11662,2025,Educator sponsorship,3600.0,1,South America,,3600.0,3600.0,Fulfilled
 P00311,D11668,2025,Family pledge,7500.0,3,,D03083,2500.0,2500.0,On schedule
 P00312,D11670,2025,Family pledge,1500.0,5,,D03239,300.0,300.0,On schedule
 P00313,D11677,2025,Family pledge,5000.0,2,,D03418,2500.0,2500.0,On schedule
 P00314,D11696,2025,Family pledge,3000.0,3,,D05358,1000.0,1000.0,On schedule
 P00315,D11697,2025,Family pledge,5000.0,3,,D05504,1666.67,1666.67,On schedule
 P00316,D11702,2025,Family pledge,7500.0,3,,D05892,2500.0,2500.0,On schedule
-P00317,D11706,2025,Missioner sponsorship,1200.0,3,North America,,400.0,400.0,On schedule
-P00318,D11742,2025,Missioner sponsorship,12000.0,2,Asia,,0.0,6000.0,Behind schedule
-P00319,D11884,2025,Missioner sponsorship,2400.0,3,Asia,,800.0,800.0,On schedule
-P00320,D12023,2025,Missioner sponsorship,3600.0,2,Africa,,1800.0,1800.0,On schedule
-P00321,D12094,2025,Missioner sponsorship,6000.0,1,Africa,,6000.0,6000.0,Fulfilled
-P00322,D12113,2025,Missioner sponsorship,3600.0,3,South America,,1200.0,1200.0,On schedule
-P00323,D12125,2025,Missioner sponsorship,1200.0,1,North America,,0.0,1200.0,Behind schedule
-P00324,D12131,2025,Missioner sponsorship,1200.0,2,Africa,,600.0,600.0,On schedule
-P00325,D12334,2025,Missioner sponsorship,2400.0,1,Africa,,2400.0,2400.0,Fulfilled
-P00326,D12366,2025,Missioner sponsorship,6000.0,3,Asia,,2000.0,2000.0,On schedule
-P00327,D12465,2025,Missioner sponsorship,2400.0,3,South America,,800.0,800.0,On schedule
-P00328,D12494,2025,Missioner sponsorship,1200.0,2,Asia,,600.0,600.0,On schedule
-P00329,D12625,2025,Missioner sponsorship,6000.0,1,North America,,6000.0,6000.0,Fulfilled
-P00330,D12705,2025,Missioner sponsorship,6000.0,3,Africa,,2000.0,2000.0,On schedule
-P00331,D12731,2025,Missioner sponsorship,1200.0,3,Asia,,400.0,400.0,On schedule
-P00332,D12872,2025,Missioner sponsorship,1200.0,3,Africa,,0.0,400.0,Behind schedule
+P00317,D11706,2025,Educator sponsorship,1200.0,3,North America,,400.0,400.0,On schedule
+P00318,D11742,2025,Educator sponsorship,12000.0,2,Asia,,0.0,6000.0,Behind schedule
+P00319,D11884,2025,Educator sponsorship,2400.0,3,Asia,,800.0,800.0,On schedule
+P00320,D12023,2025,Educator sponsorship,3600.0,2,Africa,,1800.0,1800.0,On schedule
+P00321,D12094,2025,Educator sponsorship,6000.0,1,Africa,,6000.0,6000.0,Fulfilled
+P00322,D12113,2025,Educator sponsorship,3600.0,3,South America,,1200.0,1200.0,On schedule
+P00323,D12125,2025,Educator sponsorship,1200.0,1,North America,,0.0,1200.0,Behind schedule
+P00324,D12131,2025,Educator sponsorship,1200.0,2,Africa,,600.0,600.0,On schedule
+P00325,D12334,2025,Educator sponsorship,2400.0,1,Africa,,2400.0,2400.0,Fulfilled
+P00326,D12366,2025,Educator sponsorship,6000.0,3,Asia,,2000.0,2000.0,On schedule
+P00327,D12465,2025,Educator sponsorship,2400.0,3,South America,,800.0,800.0,On schedule
+P00328,D12494,2025,Educator sponsorship,1200.0,2,Asia,,600.0,600.0,On schedule
+P00329,D12625,2025,Educator sponsorship,6000.0,1,North America,,6000.0,6000.0,Fulfilled
+P00330,D12705,2025,Educator sponsorship,6000.0,3,Africa,,2000.0,2000.0,On schedule
+P00331,D12731,2025,Educator sponsorship,1200.0,3,Asia,,400.0,400.0,On schedule
+P00332,D12872,2025,Educator sponsorship,1200.0,3,Africa,,0.0,400.0,Behind schedule

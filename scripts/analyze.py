@@ -29,7 +29,7 @@ gifts = pd.read_csv(RAW / "gifts.csv")
 pledges = pd.read_csv(RAW / "pledges.csv")
 contacts = pd.read_csv(RAW / "officer_contacts.csv")
 org = pd.read_csv(RAW / "org_revenue.csv")
-missioners = pd.read_csv(RAW / "missioners.csv")
+educators = pd.read_csv(RAW / "educators.csv")
 
 # Hard credit = gifts from the donor (matches are soft-credited to the employee but are
 # corporate money, so they are excluded from donor counts and donor retention).
@@ -91,7 +91,7 @@ retention.to_csv(PROC / "retention_by_year.csv", index=False)
 prev = alive_in(givers[2024], 2025)
 d24 = donors[donors.donor_id.isin(prev)].copy()
 d24["retained"] = d24.donor_id.isin(givers[2025])
-d24["is_partner"] = d24.mission_partner_since.notna()
+d24["is_partner"] = d24.partner_since.notna()
 d24["status_group"] = np.where(d24.first_gift_year == 2024, "First-year", "Repeat")
 
 
@@ -105,7 +105,7 @@ def ret_by(col, order=None):
     return t
 
 
-acq_order = ["Print magazine", "Direct mail", "Parish & events", "Web & email", "Missioner relationship",
+acq_order = ["Print magazine", "Direct mail", "Community events", "Web & email", "Educator relationship",
              "Memorial / tribute", "Family referral"]
 ret_acq = ret_by("acquisition_channel", acq_order)
 ret_acq.to_csv(PROC / "retention_by_acquisition_channel.csv", index=False)
@@ -115,7 +115,7 @@ ret_sust = d24.groupby("is_sustainer").retained.mean().mul(100).round(1)
 # ---------------------------------------------------------------------------
 # 3. Revenue by appeal channel (shift from print to digital & relationships)
 # ---------------------------------------------------------------------------
-chan_order = ["Print magazine", "Direct mail", "Web & email", "Missioner relationship", "Parish & events",
+chan_order = ["Print magazine", "Direct mail", "Web & email", "Educator relationship", "Community events",
               "Gift officer", "Planned giving", "Corporate match"]
 rev_chan = gifts[gifts.fiscal_year.isin(YEARS)].pivot_table(index="appeal_channel", columns="fiscal_year",
                                                             values="amount", aggfunc="sum").reindex(chan_order).fillna(0)
@@ -125,16 +125,16 @@ new_by_acq = donors[donors.first_gift_year.isin(YEARS)].pivot_table(index="acqui
 new_by_acq.to_csv(PROC / "new_donors_by_acquisition_channel.csv")
 
 # ---------------------------------------------------------------------------
-# 4. Mission Partners by region (FY2025)
+# 4. Educator Partners by region (FY2025)
 # ---------------------------------------------------------------------------
 g25 = hard[hard.fiscal_year == 2025]
-partners = donors[donors.mission_partner_since.notna()]
+partners = donors[donors.partner_since.notna()]
 p25 = partners[partners.donor_id.isin(givers[2025])]
-reg = p25.groupby("missioner_region").donor_id.count().rename("active_partners").to_frame()
-reg["revenue_fy2025"] = g25[g25.donor_id.isin(p25.donor_id)].merge(donors[["donor_id", "missioner_region"]], on="donor_id") \
-    .groupby("missioner_region_y").amount.sum()
+reg = p25.groupby("educator_region").donor_id.count().rename("active_partners").to_frame()
+reg["revenue_fy2025"] = g25[g25.donor_id.isin(p25.donor_id)].merge(donors[["donor_id", "educator_region"]], on="donor_id") \
+    .groupby("educator_region_y").amount.sum()
 reg = reg.reindex(["Africa", "South America", "Asia", "North America"]).fillna(0)
-reg.to_csv(PROC / "mission_partners_by_region.csv")
+reg.to_csv(PROC / "educator_partners_by_region.csv")
 partner_share_rev = g25[g25.donor_id.isin(p25.donor_id) & (g25.gift_type != "Bequest")].amount.sum() / \
     g25[g25.gift_type != "Bequest"].amount.sum()
 
@@ -180,7 +180,7 @@ matching.to_csv(PROC / "matching_gifts_by_year.csv", index=False)
 active25 = donors[donors.donor_id.isin(givers[2025])].copy()
 active25["source_group"] = np.where(active25.referral_type.notna(), "Family & memorial referrals",
                                     np.where(active25.acquisition_channel.isin(["Print magazine", "Direct mail"]),
-                                             "Print & mail donors", "Digital, missioner & parish donors"))
+                                             "Print & mail donors", "Digital, educator & event donors"))
 emp_mix = active25.groupby("source_group").apply(
     lambda t: pd.Series(dict(active_donors=len(t), employed_share=pct(t.employer.notna().sum(), len(t)),
                              match_eligible_share=pct((t.employer_match_ratio > 0).sum(), len(t)))),
@@ -208,13 +208,13 @@ def segment(r):
         return "Monthly sustainer"
     if r.first_gift_year == 2025:
         return "New in FY2025"
-    if pd.notna(r.mission_partner_since):
-        return "Mission Partner"
+    if pd.notna(r.partner_since):
+        return "Educator Partner"
     return "Core annual (<$1K)"
 
 
 seg["segment"] = seg.apply(segment, axis=1)
-seg_order = ["Major ($10K+)", "Mid-level ($1K-$9.9K)", "Monthly sustainer", "Mission Partner", "Core annual (<$1K)", "New in FY2025"]
+seg_order = ["Major ($10K+)", "Mid-level ($1K-$9.9K)", "Monthly sustainer", "Educator Partner", "Core annual (<$1K)", "New in FY2025"]
 segments = seg.groupby("segment").agg(donors=("fy2025_giving", "size"), revenue=("fy2025_giving", "sum"),
                                       median_gift=("fy2025_giving", "median")).reindex(seg_order)
 segments["donor_share"] = (100 * segments.donors / segments.donors.sum()).round(1)
@@ -283,7 +283,7 @@ pledge_status = pledges.status.value_counts().reindex(["Fulfilled", "On schedule
 # ---------------------------------------------------------------------------
 rev = org.pivot(index="revenue_line", columns="fiscal_year", values="amount")
 rev_order = ["Individual gifts (incl. recurring & pledge payments)", "Bequests", "Corporate matching gifts",
-             "Foundation, parish & diocesan grants", "PPP loan forgiveness (pandemic relief)",
+             "Foundation & institutional grants", "PPP loan forgiveness (pandemic relief)",
              "Investment & other income", "Events (net)"]
 rev = rev.reindex(rev_order)
 rev.to_csv(PROC / "org_revenue_by_line.csv")
@@ -297,11 +297,11 @@ for y in [2021, 2025]:
     age_mix[y] = dict(median_age=int(ages.median()), share_70_plus=pct((ages >= 70).sum(), len(ages)),
                       share_under_55=pct((ages < 55).sum(), len(ages)))
 
-digital_share = {y: pct(rev_chan.loc[["Web & email", "Missioner relationship"], y].sum(),
-                        rev_chan.loc[["Print magazine", "Direct mail", "Web & email", "Missioner relationship", "Parish & events"], y].sum())
+digital_share = {y: pct(rev_chan.loc[["Web & email", "Educator relationship"], y].sum(),
+                        rev_chan.loc[["Print magazine", "Direct mail", "Web & email", "Educator relationship", "Community events"], y].sum())
                  for y in YEARS}
 print_share = {y: pct(rev_chan.loc[["Print magazine", "Direct mail"], y].sum(),
-                      rev_chan.loc[["Print magazine", "Direct mail", "Web & email", "Missioner relationship", "Parish & events"], y].sum())
+                      rev_chan.loc[["Print magazine", "Direct mail", "Web & email", "Educator relationship", "Community events"], y].sum())
                for y in YEARS}
 
 # ---------------------------------------------------------------------------
@@ -356,7 +356,7 @@ bridge_groups = {
     "Individual gifts": ["Individual gifts (incl. recurring & pledge payments)"],
     "Bequests": ["Bequests"],
     "Matching gifts": ["Corporate matching gifts"],
-    "Grants": ["Foundation, parish & diocesan grants"],
+    "Grants": ["Foundation & institutional grants"],
     "PPP relief": ["PPP loan forgiveness (pandemic relief)"],
     "Investments & events": ["Investment & other income", "Events (net)"],
 }
@@ -384,7 +384,7 @@ stake = [
 pd.DataFrame(stake).to_csv(PROC / "money_at_stake_fy2025.csv", index=False)
 
 pl_risk = []
-for t in ["Family pledge", "Missioner sponsorship", "Major gift pledge"]:
+for t in ["Family pledge", "Educator sponsorship", "Major gift pledge"]:
     s = live_pl[live_pl.pledge_type == t]
     paid_ = s.amount_paid.sum()
     due_ = s.amount_due_through_fy2025.sum()
@@ -398,7 +398,7 @@ r25 = retention.set_index("fiscal_year").loc[2025]
 m25 = matching.set_index("fiscal_year")
 site = dict(
     years=YEARS,
-    missioners_in_field={r: [int(missioners[missioners.region == r][f"in_field_fy{y}"].sum()) for y in YEARS]
+    educators_in_field={r: [int(educators[educators.region == r][f"in_field_fy{y}"].sum()) for y in YEARS]
                          for r in ["Africa", "South America", "Asia", "North America"]},
     kpis=dict(
         total_revenue_2025=round(total_rev[2025]),

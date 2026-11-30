@@ -480,15 +480,15 @@
           { name: "Individual gifts", color: C.s1, data: RL["Individual gifts (incl. recurring & pledge payments)"] },
           { name: "Bequests", color: C.s2, data: RL["Bequests"] },
           { name: "Matching gifts", color: C.s3, data: RL["Corporate matching gifts"] },
-          { name: "Grants, relief & other", color: C.other, data: sumKeys(RL, ["Foundation, parish & diocesan grants", "PPP loan forgiveness (pandemic relief)", "Investment & other income", "Events (net)"]) }] });
+          { name: "Grants, relief & other", color: C.other, data: sumKeys(RL, ["Foundation & institutional grants", "PPP loan forgiveness (pandemic relief)", "Investment & other income", "Events (net)"]) }] });
         table(T("revenueMix"), ["Year"].concat(Object.keys(RL)).concat(["Total"]), Y.map(function (y, i) {
           return [y].concat(Object.keys(RL).map(function (k) { return money(RL[k][i]); })).concat([money(D.revenue_total[i])]);
         }));
       },
-      missioners: function (h) {
-        var MI = D.missioners_in_field, tot = sumKeys(MI, Object.keys(MI));
-        columns(h, { labels: Y, series: [{ name: "Missioners in the field", color: C.s1, data: tot }], fmt: int, valueLabels: true, height: 240 });
-        table(T("missioners"), ["Year"].concat(Object.keys(MI)).concat(["Total"]), Y.map(function (y, i) { return [y].concat(Object.keys(MI).map(function (k) { return MI[k][i]; })).concat([tot[i]]); }));
+      educators: function (h) {
+        var MI = D.educators_in_field, tot = sumKeys(MI, Object.keys(MI));
+        columns(h, { labels: Y, series: [{ name: "Field educators active", color: C.s1, data: tot }], fmt: int, valueLabels: true, height: 240 });
+        table(T("educators"), ["Year"].concat(Object.keys(MI)).concat(["Total"]), Y.map(function (y, i) { return [y].concat(Object.keys(MI).map(function (k) { return MI[k][i]; })).concat([tot[i]]); }));
       },
       flows: function (h) {
         diverging(h, { labels: Y, net: F.net_change,
@@ -524,15 +524,15 @@
         shareArea(h, { labels: Y, series: [
           { name: "Magazine & direct mail", color: C.s1, data: sumKeys(ch, ["Print magazine", "Direct mail"]) },
           { name: "Web & email", color: C.s2, data: ch["Web & email"] },
-          { name: "Missioners & gift officers", color: C.s3, data: sumKeys(ch, ["Missioner relationship", "Gift officer"]) },
-          { name: "Bequests, matches & events", color: C.other, data: sumKeys(ch, ["Parish & events", "Planned giving", "Corporate match"]) }] });
+          { name: "Educators & gift officers", color: C.s3, data: sumKeys(ch, ["Educator relationship", "Gift officer"]) },
+          { name: "Bequests, matches & events", color: C.other, data: sumKeys(ch, ["Community events", "Planned giving", "Corporate match"]) }] });
         table(T("channelShare"), ["Channel"].concat(Y), Object.keys(ch).map(function (k) { return [k].concat(ch[k].map(money)); }));
       },
       newDonors: function (h) {
         columns(h, { labels: Y, stacked: true, fmt: int, totalLabels: true, series: [
-          { name: "Magazine, mail & parish", color: C.s1, data: sumKeys(acq, ["Print magazine", "Direct mail", "Parish & events"]) },
+          { name: "Magazine, mail & events", color: C.s1, data: sumKeys(acq, ["Print magazine", "Direct mail", "Community events"]) },
           { name: "Web & email", color: C.s2, data: acq["Web & email"] },
-          { name: "Missioners, family & memorial", color: C.s3, data: sumKeys(acq, ["Missioner relationship", "Family referral", "Memorial / tribute"]) }] });
+          { name: "Educators, family & memorial", color: C.s3, data: sumKeys(acq, ["Educator relationship", "Family referral", "Memorial / tribute"]) }] });
         table(T("newDonors"), ["Acquisition channel"].concat(Y), Object.keys(acq).map(function (k) { return [k].concat(acq[k].map(int)); }));
       },
       ageShift: function (h) {

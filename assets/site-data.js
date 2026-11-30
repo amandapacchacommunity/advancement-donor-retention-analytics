@@ -7,7 +7,7 @@ window.SITE_DATA = {
   2024,
   2025
  ],
- "missioners_in_field": {
+ "educators_in_field": {
   "Africa": [
    7,
    10,
@@ -147,7 +147,7 @@ window.SITE_DATA = {
    115835,
    214160
   ],
-  "Foundation, parish & diocesan grants": [
+  "Foundation & institutional grants": [
    720000,
    640000,
    610000,
@@ -284,14 +284,14 @@ window.SITE_DATA = {
    1453865,
    1483570
   ],
-  "Missioner relationship": [
+  "Educator relationship": [
    51060,
    92090,
    274065,
    469170,
    728565
   ],
-  "Parish & events": [
+  "Community events": [
    33100,
    71195,
    111200,
@@ -335,7 +335,7 @@ window.SITE_DATA = {
    282,
    244
   ],
-  "Parish & events": [
+  "Community events": [
    35,
    53,
    90,
@@ -349,7 +349,7 @@ window.SITE_DATA = {
    485,
    563
   ],
-  "Missioner relationship": [
+  "Educator relationship": [
    78,
    94,
    154,
@@ -375,9 +375,9 @@ window.SITE_DATA = {
   "labels": [
    "Print magazine",
    "Direct mail",
-   "Parish & events",
+   "Community events",
    "Web & email",
-   "Missioner relationship",
+   "Educator relationship",
    "Memorial / tribute",
    "Family referral"
   ],
@@ -517,7 +517,7 @@ window.SITE_DATA = {
  },
  "matching_eligibility": {
   "source_group": [
-   "Digital, missioner & parish donors",
+   "Digital, educator & event donors",
    "Family & memorial referrals",
    "Print & mail donors"
   ],
@@ -560,7 +560,7 @@ window.SITE_DATA = {
    "Major ($10K+)",
    "Mid-level ($1K-$9.9K)",
    "Monthly sustainer",
-   "Mission Partner",
+   "Educator Partner",
    "Core annual (<$1K)",
    "New in FY2025"
   ],
@@ -641,39 +641,39 @@ window.SITE_DATA = {
  },
  "pledges": {
   "types": [
+   "Educator sponsorship",
    "Family pledge",
    "Major gift pledge",
-   "Missioner sponsorship",
    "All pledges"
   ],
   "count": [
+   116,
    199,
    17,
-   116,
    332
   ],
   "committed": [
+   384000,
    1219500,
    444200,
-   384000,
    2047700
   ],
   "paid": [
+   256600,
    748983,
    285113,
-   256600,
    1290697
   ],
   "fulfillment": [
+   86.3,
    91.8,
    94.7,
-   86.3,
    91.3
   ],
   "outstanding": [
+   127400,
    470517,
    159087,
-   127400,
    757003
   ],
   "status_labels": [
@@ -890,7 +890,7 @@ window.SITE_DATA = {
    "not_yet_due": 403017
   },
   {
-   "type": "Missioner sponsorship",
+   "type": "Educator sponsorship",
    "paid": 256600,
    "overdue": 40600,
    "not_yet_due": 86800

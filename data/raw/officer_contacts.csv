@@ -1,9 +1,9 @@
 donor_id,officer,contact_date,contact_type
 D00006,Officer D (Planned giving),2023-07-02,Personal note
-D00006,Officer D (Planned giving),2023-11-18,Missioner-hosted visit
+D00006,Officer D (Planned giving),2023-11-18,Educator-led session
 D00007,Officer D (Planned giving),2025-06-13,Visit
 D00007,Officer D (Planned giving),2025-07-23,Call
-D00007,Officer D (Planned giving),2025-08-08,Missioner-hosted visit
+D00007,Officer D (Planned giving),2025-08-08,Educator-led session
 D00010,Officer A (Major gifts),2023-03-15,Call
 D00010,Officer A (Major gifts),2023-08-26,Visit
 D00010,Officer A (Major gifts),2024-04-11,Call
@@ -12,7 +12,7 @@ D00010,Officer A (Major gifts),2024-12-05,Personal note
 D00010,Officer A (Major gifts),2025-02-09,Visit
 D00010,Officer A (Major gifts),2025-12-02,Visit
 D00011,Officer C (Mid-level),2023-05-12,Call
-D00011,Officer C (Mid-level),2023-11-04,Missioner-hosted visit
+D00011,Officer C (Mid-level),2023-11-04,Educator-led session
 D00011,Officer C (Mid-level),2024-02-04,Visit
 D00011,Officer C (Mid-level),2024-03-21,Call
 D00011,Officer C (Mid-level),2025-01-17,Visit
@@ -21,7 +21,7 @@ D00011,Officer C (Mid-level),2025-09-03,Video call
 D00044,Officer C (Mid-level),2023-06-12,Personal note
 D00044,Officer C (Mid-level),2024-05-05,Visit
 D00044,Officer C (Mid-level),2024-09-23,Call
-D00044,Officer C (Mid-level),2025-03-18,Missioner-hosted visit
+D00044,Officer C (Mid-level),2025-03-18,Educator-led session
 D00044,Officer C (Mid-level),2025-07-16,Visit
 D00053,Officer D (Planned giving),2023-03-07,Personal note
 D00053,Officer D (Planned giving),2023-09-06,Call
@@ -30,9 +30,9 @@ D00053,Officer D (Planned giving),2024-11-26,Call
 D00053,Officer D (Planned giving),2025-05-08,Visit
 D00053,Officer D (Planned giving),2025-06-14,Call
 D00088,Officer D (Planned giving),2023-07-02,Call
-D00088,Officer D (Planned giving),2023-07-15,Missioner-hosted visit
+D00088,Officer D (Planned giving),2023-07-15,Educator-led session
 D00088,Officer D (Planned giving),2023-09-26,Call
-D00088,Officer D (Planned giving),2023-12-14,Missioner-hosted visit
+D00088,Officer D (Planned giving),2023-12-14,Educator-led session
 D00088,Officer D (Planned giving),2025-03-03,Call
 D00103,Officer B (Major gifts),2023-05-25,Personal note
 D00103,Officer B (Major gifts),2024-07-24,Call
@@ -45,13 +45,13 @@ D00105,Officer C (Mid-level),2024-06-20,Visit
 D00105,Officer C (Mid-level),2024-08-21,Visit
 D00105,Officer C (Mid-level),2024-08-24,Call
 D00105,Officer C (Mid-level),2024-11-19,Call
-D00107,Officer C (Mid-level),2024-04-21,Missioner-hosted visit
+D00107,Officer C (Mid-level),2024-04-21,Educator-led session
 D00107,Officer C (Mid-level),2024-06-15,Video call
 D00107,Officer C (Mid-level),2024-08-03,Call
 D00107,Officer C (Mid-level),2025-02-08,Video call
 D00107,Officer C (Mid-level),2025-10-12,Personal note
 D00115,Officer A (Major gifts),2024-02-04,Call
-D00115,Officer A (Major gifts),2024-05-01,Missioner-hosted visit
+D00115,Officer A (Major gifts),2024-05-01,Educator-led session
 D00115,Officer A (Major gifts),2024-05-14,Personal note
 D00115,Officer A (Major gifts),2024-07-17,Call
 D00115,Officer A (Major gifts),2024-11-19,Video call
@@ -72,16 +72,16 @@ D00166,Officer B (Major gifts),2023-03-19,Personal note
 D00166,Officer B (Major gifts),2023-07-04,Visit
 D00166,Officer B (Major gifts),2023-08-02,Visit
 D00166,Officer B (Major gifts),2023-11-03,Visit
-D00166,Officer B (Major gifts),2023-11-13,Missioner-hosted visit
+D00166,Officer B (Major gifts),2023-11-13,Educator-led session
 D00166,Officer B (Major gifts),2025-06-19,Call
 D00166,Officer B (Major gifts),2025-10-27,Call
 D00213,Officer A (Major gifts),2023-03-22,Call
 D00213,Officer A (Major gifts),2023-10-18,Personal note
-D00213,Officer A (Major gifts),2024-06-06,Missioner-hosted visit
+D00213,Officer A (Major gifts),2024-06-06,Educator-led session
 D00213,Officer A (Major gifts),2024-06-17,Visit
 D00213,Officer A (Major gifts),2024-12-25,Video call
 D00213,Officer A (Major gifts),2025-05-08,Call
-D00213,Officer A (Major gifts),2025-07-25,Missioner-hosted visit
+D00213,Officer A (Major gifts),2025-07-25,Educator-led session
 D00213,Officer A (Major gifts),2025-12-26,Call
 D00220,Officer D (Planned giving),2024-05-12,Call
 D00226,Officer C (Mid-level),2023-10-02,Call
@@ -91,7 +91,7 @@ D00226,Officer C (Mid-level),2025-01-22,Video call
 D00226,Officer C (Mid-level),2025-02-13,Visit
 D00226,Officer C (Mid-level),2025-02-14,Personal note
 D00226,Officer C (Mid-level),2025-04-09,Video call
-D00226,Officer C (Mid-level),2025-09-04,Missioner-hosted visit
+D00226,Officer C (Mid-level),2025-09-04,Educator-led session
 D00229,Officer A (Major gifts),2023-03-11,Visit
 D00229,Officer A (Major gifts),2023-07-12,Visit
 D00229,Officer A (Major gifts),2024-02-22,Call
@@ -149,8 +149,8 @@ D00340,Officer B (Major gifts),2025-08-17,Visit
 D00357,Officer D (Planned giving),2023-02-10,Video call
 D00357,Officer D (Planned giving),2023-12-10,Personal note
 D00357,Officer D (Planned giving),2024-07-15,Visit
-D00358,Officer B (Major gifts),2023-03-22,Missioner-hosted visit
-D00358,Officer B (Major gifts),2023-07-06,Missioner-hosted visit
+D00358,Officer B (Major gifts),2023-03-22,Educator-led session
+D00358,Officer B (Major gifts),2023-07-06,Educator-led session
 D00358,Officer B (Major gifts),2024-01-06,Call
 D00358,Officer B (Major gifts),2024-06-24,Visit
 D00358,Officer B (Major gifts),2024-10-06,Video call
@@ -159,7 +159,7 @@ D00358,Officer B (Major gifts),2025-04-10,Personal note
 D00377,Officer A (Major gifts),2023-03-26,Visit
 D00377,Officer A (Major gifts),2023-11-11,Personal note
 D00377,Officer A (Major gifts),2024-11-09,Visit
-D00377,Officer A (Major gifts),2024-11-27,Missioner-hosted visit
+D00377,Officer A (Major gifts),2024-11-27,Educator-led session
 D00377,Officer A (Major gifts),2024-12-17,Call
 D00378,Officer C (Mid-level),2023-06-12,Call
 D00378,Officer C (Mid-level),2023-08-07,Video call
@@ -172,7 +172,7 @@ D00398,Officer C (Mid-level),2024-03-23,Personal note
 D00398,Officer C (Mid-level),2024-08-09,Video call
 D00398,Officer C (Mid-level),2024-12-15,Call
 D00401,Officer C (Mid-level),2023-11-20,Video call
-D00401,Officer C (Mid-level),2024-02-20,Missioner-hosted visit
+D00401,Officer C (Mid-level),2024-02-20,Educator-led session
 D00401,Officer C (Mid-level),2024-04-14,Call
 D00401,Officer C (Mid-level),2024-04-20,Call
 D00401,Officer C (Mid-level),2024-07-19,Visit
@@ -194,7 +194,7 @@ D00471,Officer B (Major gifts),2023-04-01,Call
 D00471,Officer B (Major gifts),2023-06-16,Visit
 D00471,Officer B (Major gifts),2023-09-25,Video call
 D00471,Officer B (Major gifts),2023-12-06,Personal note
-D00471,Officer B (Major gifts),2024-06-18,Missioner-hosted visit
+D00471,Officer B (Major gifts),2024-06-18,Educator-led session
 D00471,Officer B (Major gifts),2024-07-19,Call
 D00471,Officer B (Major gifts),2024-09-14,Visit
 D00471,Officer B (Major gifts),2024-12-22,Video call
@@ -207,7 +207,7 @@ D00475,Officer C (Mid-level),2023-03-04,Call
 D00475,Officer C (Mid-level),2023-06-18,Personal note
 D00475,Officer C (Mid-level),2023-09-08,Call
 D00484,Officer A (Major gifts),2023-02-27,Personal note
-D00484,Officer A (Major gifts),2023-06-15,Missioner-hosted visit
+D00484,Officer A (Major gifts),2023-06-15,Educator-led session
 D00484,Officer A (Major gifts),2023-09-24,Visit
 D00484,Officer A (Major gifts),2024-10-13,Video call
 D00484,Officer A (Major gifts),2025-05-26,Call
@@ -224,7 +224,7 @@ D00568,Officer D (Planned giving),2023-05-15,Call
 D00568,Officer D (Planned giving),2023-06-26,Video call
 D00568,Officer D (Planned giving),2024-05-08,Video call
 D00568,Officer D (Planned giving),2024-07-01,Video call
-D00568,Officer D (Planned giving),2024-08-04,Missioner-hosted visit
+D00568,Officer D (Planned giving),2024-08-04,Educator-led session
 D00568,Officer D (Planned giving),2025-01-21,Call
 D00568,Officer D (Planned giving),2025-05-18,Personal note
 D00568,Officer D (Planned giving),2025-10-22,Call
@@ -233,7 +233,7 @@ D00574,Officer A (Major gifts),2023-08-10,Call
 D00574,Officer A (Major gifts),2024-02-23,Personal note
 D00574,Officer A (Major gifts),2024-05-17,Visit
 D00574,Officer A (Major gifts),2025-06-25,Video call
-D00574,Officer A (Major gifts),2025-11-26,Missioner-hosted visit
+D00574,Officer A (Major gifts),2025-11-26,Educator-led session
 D00578,Officer A (Major gifts),2023-02-10,Visit
 D00578,Officer A (Major gifts),2023-04-18,Video call
 D00578,Officer A (Major gifts),2024-05-17,Personal note
@@ -242,18 +242,18 @@ D00578,Officer A (Major gifts),2025-07-09,Video call
 D00578,Officer A (Major gifts),2025-11-27,Personal note
 D00625,Officer A (Major gifts),2023-01-19,Call
 D00625,Officer A (Major gifts),2023-08-07,Visit
-D00625,Officer A (Major gifts),2023-10-10,Missioner-hosted visit
+D00625,Officer A (Major gifts),2023-10-10,Educator-led session
 D00625,Officer A (Major gifts),2024-01-17,Personal note
 D00625,Officer A (Major gifts),2024-08-18,Personal note
 D00625,Officer A (Major gifts),2024-08-22,Call
 D00625,Officer A (Major gifts),2024-09-23,Video call
 D00625,Officer A (Major gifts),2025-08-10,Call
-D00625,Officer A (Major gifts),2025-10-06,Missioner-hosted visit
+D00625,Officer A (Major gifts),2025-10-06,Educator-led session
 D00641,Officer B (Major gifts),2023-08-19,Video call
 D00641,Officer B (Major gifts),2023-12-01,Video call
 D00641,Officer B (Major gifts),2023-12-12,Call
 D00641,Officer B (Major gifts),2024-09-24,Visit
-D00641,Officer B (Major gifts),2025-04-09,Missioner-hosted visit
+D00641,Officer B (Major gifts),2025-04-09,Educator-led session
 D00641,Officer B (Major gifts),2025-09-24,Visit
 D00645,Officer B (Major gifts),2023-08-09,Call
 D00645,Officer B (Major gifts),2023-08-14,Visit
@@ -261,13 +261,13 @@ D00645,Officer B (Major gifts),2023-08-23,Personal note
 D00645,Officer B (Major gifts),2023-11-03,Call
 D00645,Officer B (Major gifts),2023-11-19,Call
 D00645,Officer B (Major gifts),2024-03-05,Call
-D00645,Officer B (Major gifts),2024-04-25,Missioner-hosted visit
+D00645,Officer B (Major gifts),2024-04-25,Educator-led session
 D00645,Officer B (Major gifts),2024-05-26,Visit
 D00645,Officer B (Major gifts),2024-06-02,Visit
 D00645,Officer B (Major gifts),2025-06-15,Visit
 D00645,Officer B (Major gifts),2025-10-21,Call
 D00645,Officer B (Major gifts),2025-10-24,Video call
-D00645,Officer B (Major gifts),2025-11-13,Missioner-hosted visit
+D00645,Officer B (Major gifts),2025-11-13,Educator-led session
 D00648,Officer C (Mid-level),2024-12-23,Visit
 D00649,Officer D (Planned giving),2023-07-18,Visit
 D00649,Officer D (Planned giving),2023-09-27,Personal note
@@ -280,7 +280,7 @@ D00681,Officer C (Mid-level),2024-12-03,Visit
 D00681,Officer C (Mid-level),2025-03-20,Visit
 D00681,Officer C (Mid-level),2025-03-23,Call
 D00691,Officer C (Mid-level),2023-03-09,Call
-D00691,Officer C (Mid-level),2023-03-22,Missioner-hosted visit
+D00691,Officer C (Mid-level),2023-03-22,Educator-led session
 D00691,Officer C (Mid-level),2024-05-16,Video call
 D00718,Officer D (Planned giving),2025-04-26,Call
 D00718,Officer D (Planned giving),2025-09-02,Call
@@ -288,21 +288,21 @@ D00718,Officer D (Planned giving),2025-12-02,Video call
 D00738,Officer C (Mid-level),2023-09-11,Personal note
 D00738,Officer C (Mid-level),2025-03-04,Call
 D00738,Officer C (Mid-level),2025-05-03,Call
-D00738,Officer C (Mid-level),2025-05-21,Missioner-hosted visit
+D00738,Officer C (Mid-level),2025-05-21,Educator-led session
 D00738,Officer C (Mid-level),2025-06-26,Call
 D00738,Officer C (Mid-level),2025-10-01,Call
-D00738,Officer C (Mid-level),2025-11-24,Missioner-hosted visit
+D00738,Officer C (Mid-level),2025-11-24,Educator-led session
 D00742,Officer C (Mid-level),2023-03-04,Visit
-D00742,Officer C (Mid-level),2023-03-11,Missioner-hosted visit
+D00742,Officer C (Mid-level),2023-03-11,Educator-led session
 D00742,Officer C (Mid-level),2023-04-22,Personal note
-D00742,Officer C (Mid-level),2023-12-19,Missioner-hosted visit
+D00742,Officer C (Mid-level),2023-12-19,Educator-led session
 D00742,Officer C (Mid-level),2024-08-12,Personal note
 D00752,Officer D (Planned giving),2025-07-13,Call
 D00752,Officer D (Planned giving),2025-08-03,Personal note
 D00752,Officer D (Planned giving),2025-11-26,Personal note
 D00778,Officer C (Mid-level),2023-02-15,Visit
 D00778,Officer C (Mid-level),2024-09-03,Call
-D00778,Officer C (Mid-level),2024-09-13,Missioner-hosted visit
+D00778,Officer C (Mid-level),2024-09-13,Educator-led session
 D00778,Officer C (Mid-level),2025-02-07,Call
 D00778,Officer C (Mid-level),2025-11-25,Call
 D00876,Officer D (Planned giving),2023-05-22,Visit
@@ -317,35 +317,35 @@ D00886,Officer C (Mid-level),2024-10-26,Call
 D00886,Officer C (Mid-level),2024-12-15,Call
 D00886,Officer C (Mid-level),2025-04-26,Visit
 D00886,Officer C (Mid-level),2025-09-19,Visit
-D00886,Officer C (Mid-level),2025-11-26,Missioner-hosted visit
+D00886,Officer C (Mid-level),2025-11-26,Educator-led session
 D00888,Officer D (Planned giving),2023-02-14,Call
 D00888,Officer D (Planned giving),2025-05-07,Call
 D00888,Officer D (Planned giving),2025-11-06,Personal note
 D00904,Officer A (Major gifts),2023-04-11,Video call
 D00904,Officer A (Major gifts),2023-05-07,Visit
 D00904,Officer A (Major gifts),2023-08-09,Personal note
-D00904,Officer A (Major gifts),2023-09-17,Missioner-hosted visit
+D00904,Officer A (Major gifts),2023-09-17,Educator-led session
 D00904,Officer A (Major gifts),2025-02-16,Video call
-D00904,Officer A (Major gifts),2025-10-08,Missioner-hosted visit
+D00904,Officer A (Major gifts),2025-10-08,Educator-led session
 D00906,Officer A (Major gifts),2023-04-20,Call
 D00906,Officer A (Major gifts),2023-06-01,Video call
 D00906,Officer A (Major gifts),2023-06-06,Visit
 D00906,Officer A (Major gifts),2024-07-06,Call
-D00906,Officer A (Major gifts),2025-11-25,Missioner-hosted visit
+D00906,Officer A (Major gifts),2025-11-25,Educator-led session
 D00936,Officer D (Planned giving),2023-06-06,Call
-D00936,Officer D (Planned giving),2023-09-13,Missioner-hosted visit
-D00936,Officer D (Planned giving),2023-10-21,Missioner-hosted visit
+D00936,Officer D (Planned giving),2023-09-13,Educator-led session
+D00936,Officer D (Planned giving),2023-10-21,Educator-led session
 D00937,Officer B (Major gifts),2023-09-03,Call
 D00937,Officer B (Major gifts),2023-10-11,Personal note
 D00937,Officer B (Major gifts),2024-12-25,Personal note
-D00937,Officer B (Major gifts),2025-03-07,Missioner-hosted visit
+D00937,Officer B (Major gifts),2025-03-07,Educator-led session
 D00937,Officer B (Major gifts),2025-08-09,Personal note
 D00983,Officer B (Major gifts),2023-07-05,Video call
 D00983,Officer B (Major gifts),2024-03-23,Personal note
 D00983,Officer B (Major gifts),2024-09-08,Call
-D00983,Officer B (Major gifts),2025-01-10,Missioner-hosted visit
+D00983,Officer B (Major gifts),2025-01-10,Educator-led session
 D00983,Officer B (Major gifts),2025-04-14,Visit
-D00983,Officer B (Major gifts),2025-11-08,Missioner-hosted visit
+D00983,Officer B (Major gifts),2025-11-08,Educator-led session
 D00985,Officer A (Major gifts),2023-06-26,Call
 D00985,Officer A (Major gifts),2023-09-05,Personal note
 D00985,Officer A (Major gifts),2024-08-02,Call
@@ -356,8 +356,8 @@ D00985,Officer A (Major gifts),2025-12-13,Personal note
 D00999,Officer A (Major gifts),2023-04-03,Call
 D00999,Officer A (Major gifts),2023-08-03,Personal note
 D00999,Officer A (Major gifts),2023-11-10,Visit
-D00999,Officer A (Major gifts),2023-12-25,Missioner-hosted visit
-D00999,Officer A (Major gifts),2024-01-03,Missioner-hosted visit
+D00999,Officer A (Major gifts),2023-12-25,Educator-led session
+D00999,Officer A (Major gifts),2024-01-03,Educator-led session
 D00999,Officer A (Major gifts),2024-08-24,Personal note
 D01048,Officer D (Planned giving),2024-02-27,Call
 D01048,Officer D (Planned giving),2024-06-05,Visit
@@ -365,16 +365,16 @@ D01048,Officer D (Planned giving),2024-06-11,Call
 D01048,Officer D (Planned giving),2024-07-11,Visit
 D01048,Officer D (Planned giving),2024-12-03,Video call
 D01048,Officer D (Planned giving),2024-12-22,Call
-D01048,Officer D (Planned giving),2025-02-14,Missioner-hosted visit
+D01048,Officer D (Planned giving),2025-02-14,Educator-led session
 D01068,Officer B (Major gifts),2023-03-26,Video call
 D01068,Officer B (Major gifts),2023-09-12,Personal note
 D01068,Officer B (Major gifts),2024-06-03,Personal note
 D01068,Officer B (Major gifts),2025-06-01,Call
 D01068,Officer B (Major gifts),2025-09-10,Call
-D01075,Officer D (Planned giving),2023-02-05,Missioner-hosted visit
+D01075,Officer D (Planned giving),2023-02-05,Educator-led session
 D01075,Officer D (Planned giving),2024-01-06,Visit
 D01075,Officer D (Planned giving),2024-02-21,Call
-D01075,Officer D (Planned giving),2025-04-14,Missioner-hosted visit
+D01075,Officer D (Planned giving),2025-04-14,Educator-led session
 D01098,Officer C (Mid-level),2023-09-01,Personal note
 D01098,Officer C (Mid-level),2023-10-08,Personal note
 D01108,Officer A (Major gifts),2023-04-05,Call
@@ -402,28 +402,28 @@ D01161,Officer A (Major gifts),2023-05-12,Call
 D01161,Officer A (Major gifts),2023-08-07,Visit
 D01161,Officer A (Major gifts),2023-10-01,Personal note
 D01161,Officer A (Major gifts),2024-01-25,Personal note
-D01161,Officer A (Major gifts),2024-04-09,Missioner-hosted visit
+D01161,Officer A (Major gifts),2024-04-09,Educator-led session
 D01161,Officer A (Major gifts),2024-05-16,Visit
-D01161,Officer A (Major gifts),2024-09-05,Missioner-hosted visit
+D01161,Officer A (Major gifts),2024-09-05,Educator-led session
 D01161,Officer A (Major gifts),2024-09-12,Video call
 D01161,Officer A (Major gifts),2025-02-03,Video call
 D01161,Officer A (Major gifts),2025-03-05,Video call
 D01161,Officer A (Major gifts),2025-10-11,Video call
 D01178,Officer A (Major gifts),2023-06-11,Video call
-D01178,Officer A (Major gifts),2023-08-01,Missioner-hosted visit
-D01178,Officer A (Major gifts),2024-01-27,Missioner-hosted visit
+D01178,Officer A (Major gifts),2023-08-01,Educator-led session
+D01178,Officer A (Major gifts),2024-01-27,Educator-led session
 D01178,Officer A (Major gifts),2024-04-16,Call
 D01178,Officer A (Major gifts),2025-09-20,Call
 D01185,Officer D (Planned giving),2023-08-07,Visit
 D01185,Officer D (Planned giving),2025-10-15,Visit
 D01185,Officer D (Planned giving),2025-11-26,Visit
-D01192,Officer C (Mid-level),2025-03-20,Missioner-hosted visit
+D01192,Officer C (Mid-level),2025-03-20,Educator-led session
 D01192,Officer C (Mid-level),2025-09-25,Visit
 D01199,Officer A (Major gifts),2024-03-22,Call
 D01199,Officer A (Major gifts),2024-07-15,Visit
 D01199,Officer A (Major gifts),2024-08-10,Visit
 D01199,Officer A (Major gifts),2025-01-17,Personal note
-D01199,Officer A (Major gifts),2025-02-12,Missioner-hosted visit
+D01199,Officer A (Major gifts),2025-02-12,Educator-led session
 D01199,Officer A (Major gifts),2025-05-27,Call
 D01199,Officer A (Major gifts),2025-09-11,Visit
 D01229,Officer C (Mid-level),2023-04-19,Visit
@@ -460,11 +460,11 @@ D01282,Officer C (Mid-level),2025-04-01,Personal note
 D01282,Officer C (Mid-level),2025-12-09,Visit
 D01324,Officer C (Mid-level),2023-01-24,Visit
 D01324,Officer C (Mid-level),2023-03-26,Call
-D01324,Officer C (Mid-level),2023-04-03,Missioner-hosted visit
-D01324,Officer C (Mid-level),2023-09-26,Missioner-hosted visit
+D01324,Officer C (Mid-level),2023-04-03,Educator-led session
+D01324,Officer C (Mid-level),2023-09-26,Educator-led session
 D01324,Officer C (Mid-level),2025-01-14,Call
 D01330,Officer D (Planned giving),2023-09-10,Personal note
-D01330,Officer D (Planned giving),2023-11-16,Missioner-hosted visit
+D01330,Officer D (Planned giving),2023-11-16,Educator-led session
 D01367,Officer A (Major gifts),2023-10-01,Call
 D01367,Officer A (Major gifts),2025-09-11,Visit
 D01367,Officer A (Major gifts),2025-12-16,Video call
@@ -476,7 +476,7 @@ D01377,Officer D (Planned giving),2025-12-08,Visit
 D01377,Officer D (Planned giving),2025-12-10,Personal note
 D01378,Officer B (Major gifts),2023-05-26,Personal note
 D01378,Officer B (Major gifts),2023-10-20,Video call
-D01378,Officer B (Major gifts),2023-10-24,Missioner-hosted visit
+D01378,Officer B (Major gifts),2023-10-24,Educator-led session
 D01378,Officer B (Major gifts),2023-11-19,Visit
 D01378,Officer B (Major gifts),2024-05-10,Visit
 D01381,Officer B (Major gifts),2023-02-10,Visit
@@ -485,15 +485,15 @@ D01381,Officer B (Major gifts),2024-05-01,Visit
 D01381,Officer B (Major gifts),2024-05-23,Visit
 D01381,Officer B (Major gifts),2024-08-09,Video call
 D01381,Officer B (Major gifts),2025-02-11,Visit
-D01381,Officer B (Major gifts),2025-02-18,Missioner-hosted visit
+D01381,Officer B (Major gifts),2025-02-18,Educator-led session
 D01381,Officer B (Major gifts),2025-04-23,Visit
 D01381,Officer B (Major gifts),2025-08-19,Visit
-D01381,Officer B (Major gifts),2025-12-06,Missioner-hosted visit
+D01381,Officer B (Major gifts),2025-12-06,Educator-led session
 D01405,Officer B (Major gifts),2023-04-16,Visit
 D01405,Officer B (Major gifts),2023-07-15,Call
 D01405,Officer B (Major gifts),2024-12-04,Video call
 D01406,Officer D (Planned giving),2023-10-19,Visit
-D01406,Officer D (Planned giving),2025-06-05,Missioner-hosted visit
+D01406,Officer D (Planned giving),2025-06-05,Educator-led session
 D01406,Officer D (Planned giving),2025-11-10,Call
 D01409,Officer D (Planned giving),2023-03-12,Visit
 D01409,Officer D (Planned giving),2023-10-07,Personal note
@@ -512,7 +512,7 @@ D01424,Officer B (Major gifts),2024-08-21,Visit
 D01424,Officer B (Major gifts),2025-03-20,Visit
 D01424,Officer B (Major gifts),2025-06-07,Visit
 D01438,Officer B (Major gifts),2023-01-25,Video call
-D01438,Officer B (Major gifts),2023-04-02,Missioner-hosted visit
+D01438,Officer B (Major gifts),2023-04-02,Educator-led session
 D01438,Officer B (Major gifts),2023-12-16,Visit
 D01438,Officer B (Major gifts),2024-01-01,Visit
 D01438,Officer B (Major gifts),2024-02-01,Call
@@ -529,21 +529,21 @@ D01442,Officer D (Planned giving),2024-04-22,Personal note
 D01442,Officer D (Planned giving),2024-05-10,Personal note
 D01442,Officer D (Planned giving),2024-06-16,Call
 D01442,Officer D (Planned giving),2024-06-22,Call
-D01442,Officer D (Planned giving),2024-09-26,Missioner-hosted visit
+D01442,Officer D (Planned giving),2024-09-26,Educator-led session
 D01448,Officer C (Mid-level),2023-01-15,Call
 D01448,Officer C (Mid-level),2023-04-20,Visit
 D01448,Officer C (Mid-level),2023-09-11,Call
-D01448,Officer C (Mid-level),2024-04-27,Missioner-hosted visit
+D01448,Officer C (Mid-level),2024-04-27,Educator-led session
 D01448,Officer C (Mid-level),2024-05-19,Video call
 D01448,Officer C (Mid-level),2024-06-17,Video call
 D01453,Officer B (Major gifts),2023-01-21,Call
-D01453,Officer B (Major gifts),2023-02-12,Missioner-hosted visit
+D01453,Officer B (Major gifts),2023-02-12,Educator-led session
 D01453,Officer B (Major gifts),2024-01-26,Call
 D01453,Officer B (Major gifts),2024-02-23,Video call
 D01453,Officer B (Major gifts),2024-06-20,Call
 D01453,Officer B (Major gifts),2024-07-09,Visit
-D01453,Officer B (Major gifts),2024-09-26,Missioner-hosted visit
-D01453,Officer B (Major gifts),2025-02-10,Missioner-hosted visit
+D01453,Officer B (Major gifts),2024-09-26,Educator-led session
+D01453,Officer B (Major gifts),2025-02-10,Educator-led session
 D01453,Officer B (Major gifts),2025-06-24,Video call
 D01453,Officer B (Major gifts),2025-08-08,Visit
 D01458,Officer D (Planned giving),2024-02-23,Call
@@ -558,11 +558,11 @@ D01471,Officer C (Mid-level),2023-10-13,Visit
 D01471,Officer C (Mid-level),2024-04-23,Visit
 D01471,Officer C (Mid-level),2024-07-03,Personal note
 D01471,Officer C (Mid-level),2025-05-15,Video call
-D01471,Officer C (Mid-level),2025-09-10,Missioner-hosted visit
+D01471,Officer C (Mid-level),2025-09-10,Educator-led session
 D01471,Officer C (Mid-level),2025-12-12,Visit
-D01498,Officer C (Mid-level),2025-07-23,Missioner-hosted visit
+D01498,Officer C (Mid-level),2025-07-23,Educator-led session
 D01517,Officer C (Mid-level),2023-07-22,Video call
-D01517,Officer C (Mid-level),2023-12-17,Missioner-hosted visit
+D01517,Officer C (Mid-level),2023-12-17,Educator-led session
 D01517,Officer C (Mid-level),2024-03-01,Video call
 D01517,Officer C (Mid-level),2024-04-10,Personal note
 D01517,Officer C (Mid-level),2024-05-17,Video call
@@ -579,11 +579,11 @@ D01539,Officer C (Mid-level),2024-02-17,Personal note
 D01539,Officer C (Mid-level),2024-04-19,Visit
 D01539,Officer C (Mid-level),2024-04-25,Visit
 D01539,Officer C (Mid-level),2024-09-13,Video call
-D01539,Officer C (Mid-level),2024-11-23,Missioner-hosted visit
+D01539,Officer C (Mid-level),2024-11-23,Educator-led session
 D01539,Officer C (Mid-level),2025-03-23,Call
 D01539,Officer C (Mid-level),2025-05-11,Visit
 D01550,Officer C (Mid-level),2023-06-03,Personal note
-D01550,Officer C (Mid-level),2024-01-05,Missioner-hosted visit
+D01550,Officer C (Mid-level),2024-01-05,Educator-led session
 D01550,Officer C (Mid-level),2024-09-25,Call
 D01559,Officer D (Planned giving),2025-09-01,Call
 D01559,Officer D (Planned giving),2025-12-15,Call
@@ -602,20 +602,20 @@ D01596,Officer B (Major gifts),2023-02-22,Personal note
 D01596,Officer B (Major gifts),2024-04-27,Personal note
 D01596,Officer B (Major gifts),2024-12-01,Video call
 D01614,Officer C (Mid-level),2023-09-23,Call
-D01614,Officer C (Mid-level),2023-11-19,Missioner-hosted visit
+D01614,Officer C (Mid-level),2023-11-19,Educator-led session
 D01614,Officer C (Mid-level),2025-04-14,Video call
 D01614,Officer C (Mid-level),2025-04-15,Visit
 D01615,Officer C (Mid-level),2023-02-18,Call
 D01615,Officer C (Mid-level),2024-01-08,Visit
 D01615,Officer C (Mid-level),2024-03-21,Call
-D01615,Officer C (Mid-level),2024-08-21,Missioner-hosted visit
+D01615,Officer C (Mid-level),2024-08-21,Educator-led session
 D01615,Officer C (Mid-level),2024-10-06,Personal note
-D01615,Officer C (Mid-level),2024-10-15,Missioner-hosted visit
+D01615,Officer C (Mid-level),2024-10-15,Educator-led session
 D01615,Officer C (Mid-level),2024-11-09,Personal note
 D01615,Officer C (Mid-level),2024-11-21,Video call
 D01635,Officer C (Mid-level),2023-03-09,Visit
 D01635,Officer C (Mid-level),2023-06-19,Visit
-D01635,Officer C (Mid-level),2025-02-19,Missioner-hosted visit
+D01635,Officer C (Mid-level),2025-02-19,Educator-led session
 D01635,Officer C (Mid-level),2025-03-08,Call
 D01635,Officer C (Mid-level),2025-07-12,Call
 D01635,Officer C (Mid-level),2025-11-23,Call
@@ -649,7 +649,7 @@ D01730,Officer A (Major gifts),2023-03-10,Call
 D01730,Officer A (Major gifts),2023-12-13,Call
 D01730,Officer A (Major gifts),2025-03-06,Personal note
 D01730,Officer A (Major gifts),2025-06-27,Personal note
-D01737,Officer A (Major gifts),2023-01-13,Missioner-hosted visit
+D01737,Officer A (Major gifts),2023-01-13,Educator-led session
 D01737,Officer A (Major gifts),2023-05-02,Personal note
 D01737,Officer A (Major gifts),2023-06-25,Personal note
 D01737,Officer A (Major gifts),2023-12-16,Personal note
@@ -658,14 +658,14 @@ D01748,Officer A (Major gifts),2023-04-12,Visit
 D01748,Officer A (Major gifts),2023-05-17,Visit
 D01748,Officer A (Major gifts),2023-06-20,Visit
 D01748,Officer A (Major gifts),2025-10-09,Call
-D01773,Officer A (Major gifts),2023-05-03,Missioner-hosted visit
+D01773,Officer A (Major gifts),2023-05-03,Educator-led session
 D01773,Officer A (Major gifts),2023-06-02,Visit
 D01773,Officer A (Major gifts),2023-06-12,Visit
 D01782,Officer C (Mid-level),2023-11-03,Call
 D01782,Officer C (Mid-level),2024-04-06,Visit
 D01782,Officer C (Mid-level),2024-04-12,Call
 D01782,Officer C (Mid-level),2024-07-25,Visit
-D01782,Officer C (Mid-level),2024-10-01,Missioner-hosted visit
+D01782,Officer C (Mid-level),2024-10-01,Educator-led session
 D01782,Officer C (Mid-level),2024-11-14,Personal note
 D01782,Officer C (Mid-level),2024-12-07,Visit
 D01782,Officer C (Mid-level),2025-01-22,Call
@@ -681,7 +681,7 @@ D01787,Officer B (Major gifts),2025-10-17,Video call
 D01803,Officer B (Major gifts),2023-09-09,Call
 D01803,Officer B (Major gifts),2023-11-20,Visit
 D01803,Officer B (Major gifts),2023-12-15,Call
-D01803,Officer B (Major gifts),2024-08-22,Missioner-hosted visit
+D01803,Officer B (Major gifts),2024-08-22,Educator-led session
 D01803,Officer B (Major gifts),2024-08-22,Visit
 D01807,Officer A (Major gifts),2023-02-04,Visit
 D01807,Officer A (Major gifts),2023-08-23,Video call
@@ -694,9 +694,9 @@ D01826,Officer D (Planned giving),2024-02-24,Video call
 D01826,Officer D (Planned giving),2024-04-02,Call
 D01826,Officer D (Planned giving),2024-07-08,Visit
 D01826,Officer D (Planned giving),2024-11-22,Visit
-D01855,Officer A (Major gifts),2023-04-04,Missioner-hosted visit
+D01855,Officer A (Major gifts),2023-04-04,Educator-led session
 D01855,Officer A (Major gifts),2025-03-09,Call
-D01855,Officer A (Major gifts),2025-04-23,Missioner-hosted visit
+D01855,Officer A (Major gifts),2025-04-23,Educator-led session
 D01855,Officer A (Major gifts),2025-08-18,Visit
 D01869,Officer D (Planned giving),2023-09-23,Visit
 D01871,Officer B (Major gifts),2023-10-03,Video call
@@ -706,7 +706,7 @@ D01871,Officer B (Major gifts),2024-11-17,Visit
 D01871,Officer B (Major gifts),2025-04-08,Video call
 D01871,Officer B (Major gifts),2025-12-03,Visit
 D01880,Officer D (Planned giving),2024-02-02,Call
-D01894,Officer A (Major gifts),2023-03-16,Missioner-hosted visit
+D01894,Officer A (Major gifts),2023-03-16,Educator-led session
 D01894,Officer A (Major gifts),2023-05-18,Call
 D01894,Officer A (Major gifts),2023-06-17,Visit
 D01894,Officer A (Major gifts),2024-01-22,Call
@@ -716,7 +716,7 @@ D01894,Officer A (Major gifts),2025-09-14,Personal note
 D01900,Officer B (Major gifts),2023-02-07,Call
 D01900,Officer B (Major gifts),2023-07-08,Visit
 D01900,Officer B (Major gifts),2023-08-18,Visit
-D01900,Officer B (Major gifts),2025-05-20,Missioner-hosted visit
+D01900,Officer B (Major gifts),2025-05-20,Educator-led session
 D01900,Officer B (Major gifts),2025-08-27,Call
 D01911,Officer B (Major gifts),2023-10-04,Visit
 D01911,Officer B (Major gifts),2023-12-13,Visit
@@ -740,7 +740,7 @@ D01962,Officer B (Major gifts),2023-05-20,Personal note
 D01962,Officer B (Major gifts),2023-07-05,Call
 D01962,Officer B (Major gifts),2023-09-08,Video call
 D01962,Officer B (Major gifts),2023-09-10,Video call
-D01962,Officer B (Major gifts),2025-03-01,Missioner-hosted visit
+D01962,Officer B (Major gifts),2025-03-01,Educator-led session
 D01962,Officer B (Major gifts),2025-10-09,Personal note
 D01962,Officer B (Major gifts),2025-12-02,Personal note
 D01973,Officer B (Major gifts),2023-02-14,Video call
@@ -748,8 +748,8 @@ D01973,Officer B (Major gifts),2023-02-27,Visit
 D01973,Officer B (Major gifts),2025-07-10,Personal note
 D01975,Officer B (Major gifts),2023-08-10,Personal note
 D01975,Officer B (Major gifts),2023-08-24,Call
-D01975,Officer B (Major gifts),2023-11-07,Missioner-hosted visit
-D01975,Officer B (Major gifts),2024-06-09,Missioner-hosted visit
+D01975,Officer B (Major gifts),2023-11-07,Educator-led session
+D01975,Officer B (Major gifts),2024-06-09,Educator-led session
 D01975,Officer B (Major gifts),2024-07-08,Call
 D01975,Officer B (Major gifts),2025-04-27,Call
 D01975,Officer B (Major gifts),2025-07-25,Visit
@@ -764,55 +764,55 @@ D01999,Officer A (Major gifts),2023-10-21,Visit
 D01999,Officer A (Major gifts),2024-01-10,Personal note
 D01999,Officer A (Major gifts),2024-12-04,Personal note
 D01999,Officer A (Major gifts),2025-04-23,Visit
-D01999,Officer A (Major gifts),2025-11-16,Missioner-hosted visit
+D01999,Officer A (Major gifts),2025-11-16,Educator-led session
 D02025,Officer D (Planned giving),2024-01-05,Visit
 D02025,Officer D (Planned giving),2024-05-18,Visit
 D02025,Officer D (Planned giving),2024-07-21,Call
 D02048,Officer D (Planned giving),2024-02-20,Visit
 D02048,Officer D (Planned giving),2024-08-10,Personal note
-D02048,Officer D (Planned giving),2025-08-15,Missioner-hosted visit
+D02048,Officer D (Planned giving),2025-08-15,Educator-led session
 D02048,Officer D (Planned giving),2025-08-27,Visit
 D02048,Officer D (Planned giving),2025-12-05,Video call
 D02048,Officer D (Planned giving),2025-12-16,Video call
-D02049,Officer D (Planned giving),2023-06-25,Missioner-hosted visit
+D02049,Officer D (Planned giving),2023-06-25,Educator-led session
 D02049,Officer D (Planned giving),2023-08-22,Visit
 D02049,Officer D (Planned giving),2023-09-01,Call
-D02049,Officer D (Planned giving),2024-02-19,Missioner-hosted visit
+D02049,Officer D (Planned giving),2024-02-19,Educator-led session
 D02049,Officer D (Planned giving),2024-03-12,Personal note
 D02049,Officer D (Planned giving),2024-06-26,Personal note
 D02049,Officer D (Planned giving),2024-09-06,Call
-D02049,Officer D (Planned giving),2025-10-21,Missioner-hosted visit
+D02049,Officer D (Planned giving),2025-10-21,Educator-led session
 D02049,Officer D (Planned giving),2025-12-06,Call
-D02050,Officer C (Mid-level),2023-04-11,Missioner-hosted visit
+D02050,Officer C (Mid-level),2023-04-11,Educator-led session
 D02050,Officer C (Mid-level),2023-09-15,Visit
-D02050,Officer C (Mid-level),2025-01-16,Missioner-hosted visit
+D02050,Officer C (Mid-level),2025-01-16,Educator-led session
 D02050,Officer C (Mid-level),2025-07-05,Personal note
 D02050,Officer C (Mid-level),2025-10-17,Call
 D02050,Officer C (Mid-level),2025-11-18,Personal note
 D02050,Officer C (Mid-level),2025-12-17,Personal note
 D02093,Officer C (Mid-level),2023-04-18,Personal note
 D02093,Officer C (Mid-level),2023-06-19,Personal note
-D02093,Officer C (Mid-level),2023-06-27,Missioner-hosted visit
+D02093,Officer C (Mid-level),2023-06-27,Educator-led session
 D02093,Officer C (Mid-level),2023-09-10,Visit
-D02093,Officer C (Mid-level),2024-02-09,Missioner-hosted visit
+D02093,Officer C (Mid-level),2024-02-09,Educator-led session
 D02093,Officer C (Mid-level),2024-11-12,Personal note
 D02093,Officer C (Mid-level),2024-12-14,Personal note
 D02096,Officer C (Mid-level),2024-06-03,Video call
 D02096,Officer C (Mid-level),2025-02-08,Visit
 D02096,Officer C (Mid-level),2025-11-17,Video call
 D02110,Officer B (Major gifts),2023-03-10,Visit
-D02110,Officer B (Major gifts),2023-06-12,Missioner-hosted visit
+D02110,Officer B (Major gifts),2023-06-12,Educator-led session
 D02110,Officer B (Major gifts),2024-06-07,Call
 D02110,Officer B (Major gifts),2024-07-22,Call
 D02110,Officer B (Major gifts),2024-07-24,Visit
-D02110,Officer B (Major gifts),2024-11-19,Missioner-hosted visit
+D02110,Officer B (Major gifts),2024-11-19,Educator-led session
 D02110,Officer B (Major gifts),2025-03-22,Video call
 D02118,Officer C (Mid-level),2023-03-01,Call
 D02118,Officer C (Mid-level),2023-05-15,Call
 D02118,Officer C (Mid-level),2024-09-12,Call
-D02128,Officer A (Major gifts),2023-01-08,Missioner-hosted visit
+D02128,Officer A (Major gifts),2023-01-08,Educator-led session
 D02128,Officer A (Major gifts),2023-02-26,Visit
-D02128,Officer A (Major gifts),2024-08-25,Missioner-hosted visit
+D02128,Officer A (Major gifts),2024-08-25,Educator-led session
 D02128,Officer A (Major gifts),2024-11-09,Call
 D02128,Officer A (Major gifts),2025-01-05,Call
 D02128,Officer A (Major gifts),2025-08-23,Visit
@@ -830,7 +830,7 @@ D02197,Officer C (Mid-level),2025-09-06,Visit
 D02197,Officer C (Mid-level),2025-11-24,Visit
 D02241,Officer B (Major gifts),2023-02-25,Video call
 D02241,Officer B (Major gifts),2023-10-27,Call
-D02241,Officer B (Major gifts),2024-01-21,Missioner-hosted visit
+D02241,Officer B (Major gifts),2024-01-21,Educator-led session
 D02241,Officer B (Major gifts),2024-06-09,Call
 D02241,Officer B (Major gifts),2025-01-22,Video call
 D02241,Officer B (Major gifts),2025-02-15,Call
@@ -849,11 +849,11 @@ D02273,Officer B (Major gifts),2025-02-08,Video call
 D02273,Officer B (Major gifts),2025-02-15,Call
 D02296,Officer B (Major gifts),2023-05-25,Personal note
 D02296,Officer B (Major gifts),2024-06-07,Visit
-D02296,Officer B (Major gifts),2025-02-09,Missioner-hosted visit
+D02296,Officer B (Major gifts),2025-02-09,Educator-led session
 D02296,Officer B (Major gifts),2025-03-03,Call
 D02296,Officer B (Major gifts),2025-11-21,Call
 D02310,Officer C (Mid-level),2024-01-04,Visit
-D02310,Officer C (Mid-level),2024-02-10,Missioner-hosted visit
+D02310,Officer C (Mid-level),2024-02-10,Educator-led session
 D02310,Officer C (Mid-level),2024-07-26,Personal note
 D02310,Officer C (Mid-level),2024-09-21,Video call
 D02339,Officer D (Planned giving),2024-03-16,Personal note
@@ -871,7 +871,7 @@ D02372,Officer B (Major gifts),2023-06-26,Call
 D02372,Officer B (Major gifts),2025-04-26,Video call
 D02372,Officer B (Major gifts),2025-07-12,Call
 D02412,Officer A (Major gifts),2023-09-24,Visit
-D02412,Officer A (Major gifts),2023-10-09,Missioner-hosted visit
+D02412,Officer A (Major gifts),2023-10-09,Educator-led session
 D02412,Officer A (Major gifts),2024-05-05,Visit
 D02412,Officer A (Major gifts),2024-12-20,Call
 D02412,Officer A (Major gifts),2024-12-22,Visit
@@ -888,7 +888,7 @@ D02420,Officer A (Major gifts),2023-05-13,Call
 D02420,Officer A (Major gifts),2025-06-26,Personal note
 D02420,Officer A (Major gifts),2025-10-25,Visit
 D02427,Officer B (Major gifts),2024-02-27,Call
-D02427,Officer B (Major gifts),2024-06-01,Missioner-hosted visit
+D02427,Officer B (Major gifts),2024-06-01,Educator-led session
 D02427,Officer B (Major gifts),2024-12-27,Call
 D02427,Officer B (Major gifts),2025-01-22,Personal note
 D02427,Officer B (Major gifts),2025-07-18,Personal note
@@ -901,7 +901,7 @@ D02437,Officer A (Major gifts),2024-08-06,Visit
 D02437,Officer A (Major gifts),2024-11-20,Personal note
 D02437,Officer A (Major gifts),2025-12-03,Call
 D02438,Officer C (Mid-level),2025-04-09,Visit
-D02438,Officer C (Mid-level),2025-06-01,Missioner-hosted visit
+D02438,Officer C (Mid-level),2025-06-01,Educator-led session
 D02438,Officer C (Mid-level),2025-09-10,Video call
 D02438,Officer C (Mid-level),2025-11-04,Call
 D02483,Officer B (Major gifts),2024-08-19,Visit
@@ -911,7 +911,7 @@ D02487,Officer C (Mid-level),2024-01-25,Call
 D02487,Officer C (Mid-level),2024-10-22,Call
 D02487,Officer C (Mid-level),2024-10-27,Personal note
 D02487,Officer C (Mid-level),2024-12-20,Video call
-D02487,Officer C (Mid-level),2025-04-10,Missioner-hosted visit
+D02487,Officer C (Mid-level),2025-04-10,Educator-led session
 D02487,Officer C (Mid-level),2025-05-26,Call
 D02487,Officer C (Mid-level),2025-07-26,Visit
 D02487,Officer C (Mid-level),2025-11-02,Personal note
@@ -922,7 +922,7 @@ D02533,Officer D (Planned giving),2023-02-08,Visit
 D02533,Officer D (Planned giving),2023-07-19,Visit
 D02533,Officer D (Planned giving),2025-08-03,Visit
 D02533,Officer D (Planned giving),2025-12-09,Video call
-D02533,Officer D (Planned giving),2025-12-16,Missioner-hosted visit
+D02533,Officer D (Planned giving),2025-12-16,Educator-led session
 D02536,Officer C (Mid-level),2023-01-25,Call
 D02536,Officer C (Mid-level),2023-03-16,Video call
 D02536,Officer C (Mid-level),2023-09-23,Video call
@@ -930,7 +930,7 @@ D02536,Officer C (Mid-level),2023-10-07,Personal note
 D02536,Officer C (Mid-level),2023-10-22,Call
 D02536,Officer C (Mid-level),2025-09-10,Personal note
 D02536,Officer C (Mid-level),2025-12-05,Visit
-D02536,Officer C (Mid-level),2025-12-13,Missioner-hosted visit
+D02536,Officer C (Mid-level),2025-12-13,Educator-led session
 D02553,Officer C (Mid-level),2025-02-21,Visit
 D02556,Officer A (Major gifts),2023-07-11,Visit
 D02556,Officer A (Major gifts),2024-09-27,Personal note
@@ -938,13 +938,13 @@ D02556,Officer A (Major gifts),2024-11-14,Personal note
 D02556,Officer A (Major gifts),2024-12-03,Call
 D02556,Officer A (Major gifts),2025-09-11,Personal note
 D02556,Officer A (Major gifts),2025-10-18,Visit
-D02575,Officer C (Mid-level),2023-02-18,Missioner-hosted visit
+D02575,Officer C (Mid-level),2023-02-18,Educator-led session
 D02575,Officer C (Mid-level),2023-10-02,Personal note
 D02575,Officer C (Mid-level),2025-01-16,Video call
-D02575,Officer C (Mid-level),2025-07-12,Missioner-hosted visit
+D02575,Officer C (Mid-level),2025-07-12,Educator-led session
 D02598,Officer B (Major gifts),2023-03-15,Call
 D02598,Officer B (Major gifts),2023-07-06,Call
-D02598,Officer B (Major gifts),2023-10-02,Missioner-hosted visit
+D02598,Officer B (Major gifts),2023-10-02,Educator-led session
 D02598,Officer B (Major gifts),2023-11-26,Personal note
 D02598,Officer B (Major gifts),2024-03-04,Personal note
 D02598,Officer B (Major gifts),2024-03-06,Visit
@@ -960,18 +960,18 @@ D02609,Officer D (Planned giving),2023-09-01,Call
 D02609,Officer D (Planned giving),2023-10-07,Call
 D02609,Officer D (Planned giving),2024-02-08,Video call
 D02609,Officer D (Planned giving),2024-12-22,Visit
-D02609,Officer D (Planned giving),2025-01-26,Missioner-hosted visit
+D02609,Officer D (Planned giving),2025-01-26,Educator-led session
 D02609,Officer D (Planned giving),2025-02-08,Personal note
 D02609,Officer D (Planned giving),2025-06-15,Video call
 D02643,Officer D (Planned giving),2024-08-06,Video call
 D02643,Officer D (Planned giving),2024-11-09,Visit
 D02649,Officer B (Major gifts),2024-02-13,Video call
 D02649,Officer B (Major gifts),2025-03-10,Personal note
-D02649,Officer B (Major gifts),2025-03-24,Missioner-hosted visit
+D02649,Officer B (Major gifts),2025-03-24,Educator-led session
 D02649,Officer B (Major gifts),2025-06-07,Call
 D02649,Officer B (Major gifts),2025-07-11,Call
 D02659,Officer A (Major gifts),2023-12-05,Video call
-D02659,Officer A (Major gifts),2024-01-04,Missioner-hosted visit
+D02659,Officer A (Major gifts),2024-01-04,Educator-led session
 D02659,Officer A (Major gifts),2024-02-09,Call
 D02683,Officer B (Major gifts),2023-01-09,Call
 D02683,Officer B (Major gifts),2024-05-02,Personal note
@@ -979,10 +979,10 @@ D02683,Officer B (Major gifts),2025-05-14,Visit
 D02683,Officer B (Major gifts),2025-10-23,Call
 D02687,Officer A (Major gifts),2023-05-02,Video call
 D02687,Officer A (Major gifts),2023-12-19,Visit
-D02687,Officer A (Major gifts),2024-06-20,Missioner-hosted visit
+D02687,Officer A (Major gifts),2024-06-20,Educator-led session
 D02687,Officer A (Major gifts),2024-06-25,Video call
 D02687,Officer A (Major gifts),2025-03-22,Call
-D02711,Officer C (Mid-level),2023-07-19,Missioner-hosted visit
+D02711,Officer C (Mid-level),2023-07-19,Educator-led session
 D02716,Officer C (Mid-level),2023-03-26,Visit
 D02716,Officer C (Mid-level),2023-09-17,Video call
 D02716,Officer C (Mid-level),2023-10-04,Call
@@ -991,14 +991,14 @@ D02716,Officer C (Mid-level),2023-11-12,Call
 D02716,Officer C (Mid-level),2025-07-27,Personal note
 D02730,Officer A (Major gifts),2025-01-13,Call
 D02730,Officer A (Major gifts),2025-07-13,Personal note
-D02730,Officer A (Major gifts),2025-07-22,Missioner-hosted visit
-D02730,Officer A (Major gifts),2025-08-01,Missioner-hosted visit
-D02730,Officer A (Major gifts),2025-08-26,Missioner-hosted visit
+D02730,Officer A (Major gifts),2025-07-22,Educator-led session
+D02730,Officer A (Major gifts),2025-08-01,Educator-led session
+D02730,Officer A (Major gifts),2025-08-26,Educator-led session
 D02732,Officer A (Major gifts),2023-01-03,Video call
 D02732,Officer A (Major gifts),2023-04-03,Visit
 D02732,Officer A (Major gifts),2023-07-04,Call
-D02732,Officer A (Major gifts),2023-11-04,Missioner-hosted visit
-D02732,Officer A (Major gifts),2024-07-14,Missioner-hosted visit
+D02732,Officer A (Major gifts),2023-11-04,Educator-led session
+D02732,Officer A (Major gifts),2024-07-14,Educator-led session
 D02732,Officer A (Major gifts),2024-07-16,Visit
 D02732,Officer A (Major gifts),2025-06-12,Personal note
 D02732,Officer A (Major gifts),2025-10-02,Personal note
@@ -1008,7 +1008,7 @@ D02733,Officer A (Major gifts),2023-06-16,Call
 D02733,Officer A (Major gifts),2023-11-08,Personal note
 D02733,Officer A (Major gifts),2023-12-03,Video call
 D02733,Officer A (Major gifts),2025-03-10,Video call
-D02733,Officer A (Major gifts),2025-06-13,Missioner-hosted visit
+D02733,Officer A (Major gifts),2025-06-13,Educator-led session
 D02733,Officer A (Major gifts),2025-10-27,Personal note
 D02738,Officer B (Major gifts),2023-02-06,Video call
 D02738,Officer B (Major gifts),2023-04-27,Call
@@ -1020,21 +1020,21 @@ D02738,Officer B (Major gifts),2024-10-10,Visit
 D02740,Officer A (Major gifts),2023-02-12,Video call
 D02740,Officer A (Major gifts),2023-03-01,Video call
 D02740,Officer A (Major gifts),2023-05-27,Visit
-D02740,Officer A (Major gifts),2023-09-13,Missioner-hosted visit
+D02740,Officer A (Major gifts),2023-09-13,Educator-led session
 D02740,Officer A (Major gifts),2023-10-06,Call
 D02740,Officer A (Major gifts),2024-02-23,Visit
 D02740,Officer A (Major gifts),2024-10-17,Video call
 D02740,Officer A (Major gifts),2024-11-21,Visit
-D02740,Officer A (Major gifts),2025-08-04,Missioner-hosted visit
+D02740,Officer A (Major gifts),2025-08-04,Educator-led session
 D02740,Officer A (Major gifts),2025-08-05,Call
 D02740,Officer A (Major gifts),2025-09-22,Call
 D02748,Officer C (Mid-level),2024-10-15,Call
 D02748,Officer C (Mid-level),2025-11-25,Video call
 D02771,Officer A (Major gifts),2023-08-13,Personal note
 D02771,Officer A (Major gifts),2024-02-20,Video call
-D02771,Officer A (Major gifts),2024-06-13,Missioner-hosted visit
+D02771,Officer A (Major gifts),2024-06-13,Educator-led session
 D02771,Officer A (Major gifts),2024-10-20,Visit
-D02771,Officer A (Major gifts),2024-11-07,Missioner-hosted visit
+D02771,Officer A (Major gifts),2024-11-07,Educator-led session
 D02771,Officer A (Major gifts),2024-11-07,Call
 D02771,Officer A (Major gifts),2025-06-18,Visit
 D02771,Officer A (Major gifts),2025-07-09,Call
@@ -1056,13 +1056,13 @@ D02808,Officer A (Major gifts),2025-07-21,Visit
 D02808,Officer A (Major gifts),2025-10-27,Call
 D02811,Officer D (Planned giving),2023-03-03,Visit
 D02811,Officer D (Planned giving),2023-04-25,Call
-D02811,Officer D (Planned giving),2023-10-07,Missioner-hosted visit
+D02811,Officer D (Planned giving),2023-10-07,Educator-led session
 D02811,Officer D (Planned giving),2024-03-22,Personal note
 D02811,Officer D (Planned giving),2024-05-09,Video call
 D02811,Officer D (Planned giving),2024-06-13,Call
 D02826,Officer B (Major gifts),2024-09-23,Call
 D02826,Officer B (Major gifts),2024-09-25,Visit
-D02826,Officer B (Major gifts),2025-11-27,Missioner-hosted visit
+D02826,Officer B (Major gifts),2025-11-27,Educator-led session
 D02836,Officer B (Major gifts),2023-05-02,Video call
 D02836,Officer B (Major gifts),2023-07-15,Personal note
 D02836,Officer B (Major gifts),2023-07-16,Visit
@@ -1079,14 +1079,14 @@ D02860,Officer B (Major gifts),2024-09-18,Call
 D02860,Officer B (Major gifts),2024-11-22,Video call
 D02860,Officer B (Major gifts),2025-01-03,Video call
 D02860,Officer B (Major gifts),2025-10-09,Call
-D02860,Officer B (Major gifts),2025-10-17,Missioner-hosted visit
+D02860,Officer B (Major gifts),2025-10-17,Educator-led session
 D02860,Officer B (Major gifts),2025-12-19,Video call
 D02870,Officer A (Major gifts),2023-07-07,Visit
 D02870,Officer A (Major gifts),2023-12-09,Visit
 D02870,Officer A (Major gifts),2024-05-22,Visit
 D02870,Officer A (Major gifts),2024-10-01,Visit
-D02870,Officer A (Major gifts),2024-12-05,Missioner-hosted visit
-D02870,Officer A (Major gifts),2025-01-13,Missioner-hosted visit
+D02870,Officer A (Major gifts),2024-12-05,Educator-led session
+D02870,Officer A (Major gifts),2025-01-13,Educator-led session
 D02870,Officer A (Major gifts),2025-04-14,Personal note
 D02870,Officer A (Major gifts),2025-12-03,Personal note
 D02876,Officer C (Mid-level),2023-01-14,Call
@@ -1098,15 +1098,15 @@ D02876,Officer C (Mid-level),2025-02-14,Call
 D02876,Officer C (Mid-level),2025-12-08,Video call
 D02879,Officer D (Planned giving),2023-12-20,Call
 D02879,Officer D (Planned giving),2025-09-03,Personal note
-D02879,Officer D (Planned giving),2025-12-16,Missioner-hosted visit
-D02885,Officer C (Mid-level),2023-01-21,Missioner-hosted visit
+D02879,Officer D (Planned giving),2025-12-16,Educator-led session
+D02885,Officer C (Mid-level),2023-01-21,Educator-led session
 D02885,Officer C (Mid-level),2023-01-25,Video call
 D02885,Officer C (Mid-level),2023-04-10,Personal note
 D02885,Officer C (Mid-level),2023-04-17,Personal note
 D02885,Officer C (Mid-level),2023-06-05,Call
 D02885,Officer C (Mid-level),2023-08-07,Call
 D02885,Officer C (Mid-level),2023-11-19,Personal note
-D02885,Officer C (Mid-level),2024-03-01,Missioner-hosted visit
+D02885,Officer C (Mid-level),2024-03-01,Educator-led session
 D02885,Officer C (Mid-level),2024-06-01,Call
 D02885,Officer C (Mid-level),2025-01-06,Visit
 D02885,Officer C (Mid-level),2025-03-18,Visit
@@ -1115,15 +1115,15 @@ D02885,Officer C (Mid-level),2025-12-05,Visit
 D02887,Officer D (Planned giving),2023-10-25,Visit
 D02887,Officer D (Planned giving),2025-04-13,Call
 D02887,Officer D (Planned giving),2025-05-04,Personal note
-D02887,Officer D (Planned giving),2025-05-25,Missioner-hosted visit
+D02887,Officer D (Planned giving),2025-05-25,Educator-led session
 D02887,Officer D (Planned giving),2025-06-06,Personal note
-D02896,Officer A (Major gifts),2023-06-05,Missioner-hosted visit
+D02896,Officer A (Major gifts),2023-06-05,Educator-led session
 D02896,Officer A (Major gifts),2024-01-18,Call
 D02896,Officer A (Major gifts),2024-04-06,Personal note
 D02896,Officer A (Major gifts),2024-06-15,Visit
 D02896,Officer A (Major gifts),2025-04-18,Visit
 D02896,Officer A (Major gifts),2025-09-08,Visit
-D02896,Officer A (Major gifts),2025-11-10,Missioner-hosted visit
+D02896,Officer A (Major gifts),2025-11-10,Educator-led session
 D02911,Officer D (Planned giving),2024-02-23,Call
 D02911,Officer D (Planned giving),2024-02-25,Call
 D02918,Officer D (Planned giving),2024-01-16,Personal note
@@ -1135,9 +1135,9 @@ D02919,Officer C (Mid-level),2023-09-19,Visit
 D02919,Officer C (Mid-level),2025-08-19,Call
 D02919,Officer C (Mid-level),2025-11-13,Call
 D02919,Officer C (Mid-level),2025-12-07,Personal note
-D02931,Officer C (Mid-level),2023-03-12,Missioner-hosted visit
+D02931,Officer C (Mid-level),2023-03-12,Educator-led session
 D02931,Officer C (Mid-level),2024-03-18,Call
-D02931,Officer C (Mid-level),2024-08-01,Missioner-hosted visit
+D02931,Officer C (Mid-level),2024-08-01,Educator-led session
 D02931,Officer C (Mid-level),2024-10-08,Call
 D02931,Officer C (Mid-level),2025-07-17,Video call
 D02939,Officer C (Mid-level),2023-03-25,Call
@@ -1148,7 +1148,7 @@ D02939,Officer C (Mid-level),2024-12-12,Visit
 D02941,Officer A (Major gifts),2024-01-04,Video call
 D02941,Officer A (Major gifts),2025-02-03,Personal note
 D02941,Officer A (Major gifts),2025-11-07,Call
-D02941,Officer A (Major gifts),2025-11-24,Missioner-hosted visit
+D02941,Officer A (Major gifts),2025-11-24,Educator-led session
 D02950,Officer C (Mid-level),2024-03-06,Visit
 D02950,Officer C (Mid-level),2024-05-16,Video call
 D02950,Officer C (Mid-level),2024-12-27,Visit
@@ -1159,7 +1159,7 @@ D02959,Officer A (Major gifts),2023-01-09,Video call
 D02959,Officer A (Major gifts),2023-03-03,Visit
 D02959,Officer A (Major gifts),2023-04-11,Video call
 D02959,Officer A (Major gifts),2023-04-15,Call
-D02959,Officer A (Major gifts),2023-06-01,Missioner-hosted visit
+D02959,Officer A (Major gifts),2023-06-01,Educator-led session
 D02959,Officer A (Major gifts),2023-08-02,Call
 D02959,Officer A (Major gifts),2024-02-09,Visit
 D02959,Officer A (Major gifts),2024-06-06,Personal note
@@ -1167,18 +1167,18 @@ D02959,Officer A (Major gifts),2024-10-22,Visit
 D02959,Officer A (Major gifts),2024-12-21,Call
 D02959,Officer A (Major gifts),2025-07-14,Call
 D02962,Officer D (Planned giving),2023-02-09,Call
-D02962,Officer D (Planned giving),2024-08-13,Missioner-hosted visit
+D02962,Officer D (Planned giving),2024-08-13,Educator-led session
 D02962,Officer D (Planned giving),2024-09-18,Call
-D02962,Officer D (Planned giving),2024-10-12,Missioner-hosted visit
-D02962,Officer D (Planned giving),2025-04-02,Missioner-hosted visit
-D02962,Officer D (Planned giving),2025-05-21,Missioner-hosted visit
+D02962,Officer D (Planned giving),2024-10-12,Educator-led session
+D02962,Officer D (Planned giving),2025-04-02,Educator-led session
+D02962,Officer D (Planned giving),2025-05-21,Educator-led session
 D02976,Officer D (Planned giving),2023-05-05,Call
 D02976,Officer D (Planned giving),2023-10-13,Personal note
 D02976,Officer D (Planned giving),2024-04-08,Personal note
 D02976,Officer D (Planned giving),2024-08-17,Personal note
-D02978,Officer C (Mid-level),2025-02-19,Missioner-hosted visit
-D02978,Officer C (Mid-level),2025-02-26,Missioner-hosted visit
-D02978,Officer C (Mid-level),2025-10-24,Missioner-hosted visit
+D02978,Officer C (Mid-level),2025-02-19,Educator-led session
+D02978,Officer C (Mid-level),2025-02-26,Educator-led session
+D02978,Officer C (Mid-level),2025-10-24,Educator-led session
 D02978,Officer C (Mid-level),2025-11-13,Video call
 D02991,Officer A (Major gifts),2023-03-27,Call
 D02991,Officer A (Major gifts),2023-07-06,Video call
@@ -1218,27 +1218,27 @@ D03095,Officer C (Mid-level),2025-09-13,Video call
 D03095,Officer C (Mid-level),2025-11-23,Personal note
 D03102,Officer C (Mid-level),2023-07-12,Visit
 D03102,Officer C (Mid-level),2023-08-03,Visit
-D03102,Officer C (Mid-level),2023-09-14,Missioner-hosted visit
+D03102,Officer C (Mid-level),2023-09-14,Educator-led session
 D03102,Officer C (Mid-level),2023-09-27,Personal note
 D03102,Officer C (Mid-level),2023-11-13,Visit
 D03102,Officer C (Mid-level),2023-11-18,Video call
 D03102,Officer C (Mid-level),2025-04-03,Personal note
 D03102,Officer C (Mid-level),2025-06-11,Call
 D03102,Officer C (Mid-level),2025-08-15,Call
-D03106,Officer A (Major gifts),2023-05-07,Missioner-hosted visit
+D03106,Officer A (Major gifts),2023-05-07,Educator-led session
 D03106,Officer A (Major gifts),2023-11-14,Call
 D03106,Officer A (Major gifts),2024-11-01,Visit
 D03106,Officer A (Major gifts),2024-11-24,Call
 D03106,Officer A (Major gifts),2025-04-03,Visit
-D03106,Officer A (Major gifts),2025-04-12,Missioner-hosted visit
-D03106,Officer A (Major gifts),2025-07-22,Missioner-hosted visit
+D03106,Officer A (Major gifts),2025-04-12,Educator-led session
+D03106,Officer A (Major gifts),2025-07-22,Educator-led session
 D03106,Officer A (Major gifts),2025-12-03,Call
 D03132,Officer D (Planned giving),2024-05-08,Video call
 D03132,Officer D (Planned giving),2024-05-26,Visit
 D03132,Officer D (Planned giving),2024-07-20,Personal note
 D03132,Officer D (Planned giving),2025-04-08,Video call
 D03176,Officer C (Mid-level),2023-02-21,Personal note
-D03176,Officer C (Mid-level),2023-07-05,Missioner-hosted visit
+D03176,Officer C (Mid-level),2023-07-05,Educator-led session
 D03176,Officer C (Mid-level),2023-09-18,Personal note
 D03176,Officer C (Mid-level),2024-04-15,Video call
 D03176,Officer C (Mid-level),2025-04-15,Personal note
@@ -1257,20 +1257,20 @@ D03188,Officer C (Mid-level),2025-01-27,Visit
 D03190,Officer A (Major gifts),2023-02-26,Visit
 D03190,Officer A (Major gifts),2023-05-18,Call
 D03190,Officer A (Major gifts),2023-11-03,Call
-D03190,Officer A (Major gifts),2024-04-18,Missioner-hosted visit
+D03190,Officer A (Major gifts),2024-04-18,Educator-led session
 D03190,Officer A (Major gifts),2025-01-09,Personal note
 D03190,Officer A (Major gifts),2025-06-20,Personal note
 D03190,Officer A (Major gifts),2025-08-23,Visit
 D03194,Officer C (Mid-level),2023-02-04,Visit
 D03194,Officer C (Mid-level),2023-08-14,Visit
-D03194,Officer C (Mid-level),2023-10-06,Missioner-hosted visit
+D03194,Officer C (Mid-level),2023-10-06,Educator-led session
 D03194,Officer C (Mid-level),2023-10-23,Call
 D03194,Officer C (Mid-level),2023-11-15,Personal note
 D03194,Officer C (Mid-level),2023-12-05,Visit
 D03194,Officer C (Mid-level),2024-02-04,Visit
 D03194,Officer C (Mid-level),2024-04-05,Video call
 D03194,Officer C (Mid-level),2024-04-09,Personal note
-D03194,Officer C (Mid-level),2024-04-23,Missioner-hosted visit
+D03194,Officer C (Mid-level),2024-04-23,Educator-led session
 D03194,Officer C (Mid-level),2024-06-10,Call
 D03194,Officer C (Mid-level),2024-07-22,Visit
 D03194,Officer C (Mid-level),2025-10-07,Call
@@ -1305,8 +1305,8 @@ D03303,Officer D (Planned giving),2023-07-10,Personal note
 D03303,Officer D (Planned giving),2023-12-07,Call
 D03311,Officer D (Planned giving),2023-04-12,Visit
 D03311,Officer D (Planned giving),2023-11-26,Visit
-D03311,Officer D (Planned giving),2023-12-27,Missioner-hosted visit
-D03314,Officer D (Planned giving),2023-08-12,Missioner-hosted visit
+D03311,Officer D (Planned giving),2023-12-27,Educator-led session
+D03314,Officer D (Planned giving),2023-08-12,Educator-led session
 D03314,Officer D (Planned giving),2024-01-06,Visit
 D03314,Officer D (Planned giving),2024-02-09,Visit
 D03314,Officer D (Planned giving),2024-02-24,Call
@@ -1322,7 +1322,7 @@ D03322,Officer B (Major gifts),2023-01-21,Personal note
 D03322,Officer B (Major gifts),2023-04-12,Personal note
 D03322,Officer B (Major gifts),2024-05-26,Video call
 D03354,Officer A (Major gifts),2023-06-10,Visit
-D03354,Officer A (Major gifts),2023-07-23,Missioner-hosted visit
+D03354,Officer A (Major gifts),2023-07-23,Educator-led session
 D03354,Officer A (Major gifts),2024-03-03,Visit
 D03354,Officer A (Major gifts),2024-06-19,Visit
 D03354,Officer A (Major gifts),2024-07-17,Call
@@ -1333,16 +1333,16 @@ D03361,Officer C (Mid-level),2023-08-11,Call
 D03361,Officer C (Mid-level),2024-06-23,Visit
 D03361,Officer C (Mid-level),2024-07-04,Personal note
 D03361,Officer C (Mid-level),2025-02-21,Call
-D03370,Officer A (Major gifts),2023-04-15,Missioner-hosted visit
-D03370,Officer A (Major gifts),2023-07-07,Missioner-hosted visit
+D03370,Officer A (Major gifts),2023-04-15,Educator-led session
+D03370,Officer A (Major gifts),2023-07-07,Educator-led session
 D03370,Officer A (Major gifts),2023-08-17,Call
 D03370,Officer A (Major gifts),2024-01-21,Video call
 D03370,Officer A (Major gifts),2024-04-16,Video call
 D03370,Officer A (Major gifts),2024-07-24,Call
 D03370,Officer A (Major gifts),2025-08-09,Call
 D03380,Officer B (Major gifts),2023-07-14,Call
-D03380,Officer B (Major gifts),2023-12-13,Missioner-hosted visit
-D03380,Officer B (Major gifts),2024-01-11,Missioner-hosted visit
+D03380,Officer B (Major gifts),2023-12-13,Educator-led session
+D03380,Officer B (Major gifts),2024-01-11,Educator-led session
 D03380,Officer B (Major gifts),2024-07-27,Video call
 D03380,Officer B (Major gifts),2024-10-09,Call
 D03380,Officer B (Major gifts),2024-12-13,Visit
@@ -1417,7 +1417,7 @@ D03497,Officer C (Mid-level),2025-12-17,Call
 D03504,Officer A (Major gifts),2024-02-24,Personal note
 D03504,Officer A (Major gifts),2024-03-26,Personal note
 D03504,Officer A (Major gifts),2024-06-13,Call
-D03504,Officer A (Major gifts),2024-07-15,Missioner-hosted visit
+D03504,Officer A (Major gifts),2024-07-15,Educator-led session
 D03510,Officer D (Planned giving),2023-05-09,Visit
 D03510,Officer D (Planned giving),2023-11-15,Visit
 D03510,Officer D (Planned giving),2024-07-12,Visit
@@ -1429,16 +1429,16 @@ D03572,Officer A (Major gifts),2025-11-21,Call
 D03592,Officer C (Mid-level),2023-01-10,Call
 D03592,Officer C (Mid-level),2023-01-20,Call
 D03592,Officer C (Mid-level),2023-03-14,Call
-D03592,Officer C (Mid-level),2023-06-12,Missioner-hosted visit
+D03592,Officer C (Mid-level),2023-06-12,Educator-led session
 D03632,Officer D (Planned giving),2024-06-10,Call
 D03632,Officer D (Planned giving),2024-09-22,Visit
 D03632,Officer D (Planned giving),2025-04-06,Visit
 D03632,Officer D (Planned giving),2025-11-23,Personal note
 D03660,Officer C (Mid-level),2024-01-15,Visit
-D03660,Officer C (Mid-level),2024-03-06,Missioner-hosted visit
-D03660,Officer C (Mid-level),2024-03-06,Missioner-hosted visit
-D03660,Officer C (Mid-level),2025-09-27,Missioner-hosted visit
-D03669,Officer D (Planned giving),2023-02-05,Missioner-hosted visit
+D03660,Officer C (Mid-level),2024-03-06,Educator-led session
+D03660,Officer C (Mid-level),2024-03-06,Educator-led session
+D03660,Officer C (Mid-level),2025-09-27,Educator-led session
+D03669,Officer D (Planned giving),2023-02-05,Educator-led session
 D03669,Officer D (Planned giving),2023-09-17,Personal note
 D03669,Officer D (Planned giving),2024-10-24,Video call
 D03677,Officer A (Major gifts),2023-04-03,Call
@@ -1447,10 +1447,10 @@ D03677,Officer A (Major gifts),2023-06-05,Personal note
 D03677,Officer A (Major gifts),2023-11-05,Visit
 D03710,Officer A (Major gifts),2023-02-21,Visit
 D03710,Officer A (Major gifts),2023-05-06,Visit
-D03716,Officer C (Mid-level),2023-02-23,Missioner-hosted visit
+D03716,Officer C (Mid-level),2023-02-23,Educator-led session
 D03716,Officer C (Mid-level),2023-06-01,Visit
-D03720,Officer D (Planned giving),2024-02-11,Missioner-hosted visit
-D03720,Officer D (Planned giving),2025-06-02,Missioner-hosted visit
+D03720,Officer D (Planned giving),2024-02-11,Educator-led session
+D03720,Officer D (Planned giving),2025-06-02,Educator-led session
 D03720,Officer D (Planned giving),2025-09-14,Visit
 D03720,Officer D (Planned giving),2025-11-12,Personal note
 D03730,Officer D (Planned giving),2024-02-27,Personal note
@@ -1461,7 +1461,7 @@ D03730,Officer D (Planned giving),2024-10-13,Visit
 D03730,Officer D (Planned giving),2024-12-15,Visit
 D03735,Officer B (Major gifts),2023-01-12,Call
 D03735,Officer B (Major gifts),2023-07-14,Call
-D03735,Officer B (Major gifts),2023-11-09,Missioner-hosted visit
+D03735,Officer B (Major gifts),2023-11-09,Educator-led session
 D03735,Officer B (Major gifts),2025-06-16,Call
 D03735,Officer B (Major gifts),2025-07-08,Call
 D03735,Officer B (Major gifts),2025-09-25,Visit
@@ -1470,7 +1470,7 @@ D03738,Officer B (Major gifts),2023-04-27,Personal note
 D03738,Officer B (Major gifts),2023-10-20,Video call
 D03738,Officer B (Major gifts),2025-01-19,Call
 D03738,Officer B (Major gifts),2025-06-24,Video call
-D03738,Officer B (Major gifts),2025-09-06,Missioner-hosted visit
+D03738,Officer B (Major gifts),2025-09-06,Educator-led session
 D03739,Officer A (Major gifts),2023-02-13,Visit
 D03739,Officer A (Major gifts),2023-04-22,Visit
 D03739,Officer A (Major gifts),2023-08-22,Video call
@@ -1486,7 +1486,7 @@ D03807,Officer A (Major gifts),2023-08-26,Visit
 D03807,Officer A (Major gifts),2023-10-27,Video call
 D03807,Officer A (Major gifts),2023-12-25,Video call
 D03807,Officer A (Major gifts),2024-07-01,Call
-D03807,Officer A (Major gifts),2024-09-14,Missioner-hosted visit
+D03807,Officer A (Major gifts),2024-09-14,Educator-led session
 D03807,Officer A (Major gifts),2024-09-21,Video call
 D03807,Officer A (Major gifts),2024-12-26,Call
 D03807,Officer A (Major gifts),2025-01-05,Visit
@@ -1506,23 +1506,23 @@ D03832,Officer B (Major gifts),2023-01-01,Visit
 D03832,Officer B (Major gifts),2023-10-22,Video call
 D03832,Officer B (Major gifts),2023-12-23,Video call
 D03832,Officer B (Major gifts),2025-03-24,Visit
-D03832,Officer B (Major gifts),2025-05-23,Missioner-hosted visit
+D03832,Officer B (Major gifts),2025-05-23,Educator-led session
 D03832,Officer B (Major gifts),2025-11-07,Visit
 D03847,Officer D (Planned giving),2023-03-17,Call
 D03847,Officer D (Planned giving),2023-05-21,Call
 D03847,Officer D (Planned giving),2023-09-09,Personal note
 D03847,Officer D (Planned giving),2024-11-23,Call
 D03847,Officer D (Planned giving),2025-11-21,Visit
-D03847,Officer D (Planned giving),2025-11-26,Missioner-hosted visit
-D03867,Officer B (Major gifts),2023-01-18,Missioner-hosted visit
-D03867,Officer B (Major gifts),2023-06-06,Missioner-hosted visit
+D03847,Officer D (Planned giving),2025-11-26,Educator-led session
+D03867,Officer B (Major gifts),2023-01-18,Educator-led session
+D03867,Officer B (Major gifts),2023-06-06,Educator-led session
 D03867,Officer B (Major gifts),2024-01-15,Call
 D03867,Officer B (Major gifts),2024-02-23,Visit
 D03867,Officer B (Major gifts),2024-04-11,Call
-D03867,Officer B (Major gifts),2024-08-27,Missioner-hosted visit
-D03867,Officer B (Major gifts),2025-09-25,Missioner-hosted visit
+D03867,Officer B (Major gifts),2024-08-27,Educator-led session
+D03867,Officer B (Major gifts),2025-09-25,Educator-led session
 D03867,Officer B (Major gifts),2025-11-14,Call
-D03877,Officer D (Planned giving),2023-02-24,Missioner-hosted visit
+D03877,Officer D (Planned giving),2023-02-24,Educator-led session
 D03877,Officer D (Planned giving),2023-05-20,Video call
 D03877,Officer D (Planned giving),2024-01-11,Call
 D03877,Officer D (Planned giving),2024-08-07,Personal note
@@ -1537,7 +1537,7 @@ D03936,Officer A (Major gifts),2024-01-26,Call
 D03936,Officer A (Major gifts),2024-03-24,Call
 D03936,Officer A (Major gifts),2024-07-22,Call
 D03936,Officer A (Major gifts),2025-07-21,Call
-D03936,Officer A (Major gifts),2025-08-07,Missioner-hosted visit
+D03936,Officer A (Major gifts),2025-08-07,Educator-led session
 D03936,Officer A (Major gifts),2025-11-17,Call
 D03952,Officer B (Major gifts),2025-02-10,Call
 D03952,Officer B (Major gifts),2025-08-01,Personal note
@@ -1545,7 +1545,7 @@ D03952,Officer B (Major gifts),2025-08-11,Visit
 D03980,Officer B (Major gifts),2023-04-17,Visit
 D03980,Officer B (Major gifts),2023-05-04,Visit
 D03980,Officer B (Major gifts),2023-10-26,Visit
-D03980,Officer B (Major gifts),2023-11-02,Missioner-hosted visit
+D03980,Officer B (Major gifts),2023-11-02,Educator-led session
 D03980,Officer B (Major gifts),2024-02-21,Personal note
 D03980,Officer B (Major gifts),2024-03-19,Call
 D03980,Officer B (Major gifts),2025-01-15,Visit
@@ -1563,18 +1563,18 @@ D03989,Officer C (Mid-level),2025-12-24,Call
 D03990,Officer A (Major gifts),2024-05-21,Video call
 D03990,Officer A (Major gifts),2024-09-02,Visit
 D03990,Officer A (Major gifts),2024-10-27,Video call
-D03990,Officer A (Major gifts),2025-04-10,Missioner-hosted visit
+D03990,Officer A (Major gifts),2025-04-10,Educator-led session
 D03990,Officer A (Major gifts),2025-05-26,Call
-D03992,Officer A (Major gifts),2023-10-02,Missioner-hosted visit
+D03992,Officer A (Major gifts),2023-10-02,Educator-led session
 D03992,Officer A (Major gifts),2023-11-12,Call
 D03992,Officer A (Major gifts),2024-07-12,Visit
 D03992,Officer A (Major gifts),2025-09-23,Call
 D03996,Officer D (Planned giving),2024-04-17,Call
-D03996,Officer D (Planned giving),2024-07-17,Missioner-hosted visit
+D03996,Officer D (Planned giving),2024-07-17,Educator-led session
 D03996,Officer D (Planned giving),2025-03-20,Call
 D03998,Officer D (Planned giving),2025-03-12,Visit
 D03998,Officer D (Planned giving),2025-08-19,Call
-D03998,Officer D (Planned giving),2025-09-16,Missioner-hosted visit
+D03998,Officer D (Planned giving),2025-09-16,Educator-led session
 D03998,Officer D (Planned giving),2025-10-22,Visit
 D03998,Officer D (Planned giving),2025-10-27,Call
 D04035,Officer B (Major gifts),2024-07-05,Personal note
@@ -1582,7 +1582,7 @@ D04035,Officer B (Major gifts),2024-11-18,Call
 D04035,Officer B (Major gifts),2025-03-05,Visit
 D04035,Officer B (Major gifts),2025-08-17,Video call
 D04035,Officer B (Major gifts),2025-11-18,Call
-D04045,Officer C (Mid-level),2023-03-05,Missioner-hosted visit
+D04045,Officer C (Mid-level),2023-03-05,Educator-led session
 D04045,Officer C (Mid-level),2023-10-13,Video call
 D04045,Officer C (Mid-level),2024-03-19,Video call
 D04045,Officer C (Mid-level),2025-02-11,Call
@@ -1591,9 +1591,9 @@ D04089,Officer D (Planned giving),2024-03-15,Call
 D04089,Officer D (Planned giving),2024-03-25,Visit
 D04089,Officer D (Planned giving),2024-10-05,Call
 D04089,Officer D (Planned giving),2024-12-03,Call
-D04109,Officer A (Major gifts),2024-01-05,Missioner-hosted visit
+D04109,Officer A (Major gifts),2024-01-05,Educator-led session
 D04109,Officer A (Major gifts),2024-08-24,Call
-D04109,Officer A (Major gifts),2024-12-04,Missioner-hosted visit
+D04109,Officer A (Major gifts),2024-12-04,Educator-led session
 D04109,Officer A (Major gifts),2024-12-14,Call
 D04109,Officer A (Major gifts),2025-04-19,Video call
 D04109,Officer A (Major gifts),2025-05-14,Visit
@@ -1616,7 +1616,7 @@ D04166,Officer D (Planned giving),2023-12-24,Visit
 D04166,Officer D (Planned giving),2024-08-13,Personal note
 D04166,Officer D (Planned giving),2024-11-09,Visit
 D04166,Officer D (Planned giving),2024-12-02,Video call
-D04166,Officer D (Planned giving),2024-12-17,Missioner-hosted visit
+D04166,Officer D (Planned giving),2024-12-17,Educator-led session
 D04166,Officer D (Planned giving),2025-11-18,Personal note
 D04199,Officer B (Major gifts),2023-01-23,Call
 D04199,Officer B (Major gifts),2023-09-07,Visit
@@ -1625,15 +1625,15 @@ D04199,Officer B (Major gifts),2024-08-13,Call
 D04199,Officer B (Major gifts),2025-06-24,Call
 D04199,Officer B (Major gifts),2025-11-08,Call
 D04207,Officer B (Major gifts),2023-06-04,Visit
-D04207,Officer B (Major gifts),2023-10-18,Missioner-hosted visit
+D04207,Officer B (Major gifts),2023-10-18,Educator-led session
 D04207,Officer B (Major gifts),2023-12-15,Visit
 D04207,Officer B (Major gifts),2024-03-07,Call
 D04207,Officer B (Major gifts),2024-12-17,Call
-D04207,Officer B (Major gifts),2025-03-16,Missioner-hosted visit
+D04207,Officer B (Major gifts),2025-03-16,Educator-led session
 D04207,Officer B (Major gifts),2025-07-08,Personal note
 D04207,Officer B (Major gifts),2025-09-12,Call
 D04211,Officer B (Major gifts),2023-01-19,Visit
-D04211,Officer B (Major gifts),2023-10-08,Missioner-hosted visit
+D04211,Officer B (Major gifts),2023-10-08,Educator-led session
 D04211,Officer B (Major gifts),2023-10-26,Visit
 D04211,Officer B (Major gifts),2023-12-26,Call
 D04211,Officer B (Major gifts),2025-02-08,Video call
@@ -1642,21 +1642,21 @@ D04211,Officer B (Major gifts),2025-11-08,Personal note
 D04220,Officer A (Major gifts),2023-06-14,Call
 D04220,Officer A (Major gifts),2023-06-27,Personal note
 D04220,Officer A (Major gifts),2023-11-10,Call
-D04220,Officer A (Major gifts),2024-01-03,Missioner-hosted visit
+D04220,Officer A (Major gifts),2024-01-03,Educator-led session
 D04220,Officer A (Major gifts),2024-10-23,Call
 D04220,Officer A (Major gifts),2025-06-22,Visit
 D04220,Officer A (Major gifts),2025-07-06,Video call
 D04224,Officer D (Planned giving),2023-10-10,Personal note
 D04224,Officer D (Planned giving),2024-04-03,Call
 D04224,Officer D (Planned giving),2024-07-06,Call
-D04224,Officer D (Planned giving),2024-10-01,Missioner-hosted visit
+D04224,Officer D (Planned giving),2024-10-01,Educator-led session
 D04264,Officer A (Major gifts),2024-01-04,Call
 D04264,Officer A (Major gifts),2024-09-22,Call
 D04264,Officer A (Major gifts),2024-10-01,Visit
 D04264,Officer A (Major gifts),2025-01-06,Call
 D04264,Officer A (Major gifts),2025-03-14,Personal note
 D04264,Officer A (Major gifts),2025-05-09,Call
-D04264,Officer A (Major gifts),2025-10-21,Missioner-hosted visit
+D04264,Officer A (Major gifts),2025-10-21,Educator-led session
 D04283,Officer B (Major gifts),2024-06-15,Video call
 D04283,Officer B (Major gifts),2024-06-16,Call
 D04283,Officer B (Major gifts),2024-07-22,Call
@@ -1667,7 +1667,7 @@ D04292,Officer D (Planned giving),2024-05-03,Visit
 D04292,Officer D (Planned giving),2024-05-24,Video call
 D04299,Officer A (Major gifts),2024-01-06,Visit
 D04299,Officer A (Major gifts),2024-07-13,Personal note
-D04299,Officer A (Major gifts),2024-11-10,Missioner-hosted visit
+D04299,Officer A (Major gifts),2024-11-10,Educator-led session
 D04299,Officer A (Major gifts),2025-02-08,Visit
 D04299,Officer A (Major gifts),2025-02-14,Personal note
 D04302,Officer C (Mid-level),2023-07-21,Call
@@ -1690,13 +1690,13 @@ D04347,Officer B (Major gifts),2025-11-08,Personal note
 D04347,Officer B (Major gifts),2025-11-09,Call
 D04347,Officer B (Major gifts),2025-12-05,Personal note
 D04371,Officer C (Mid-level),2023-01-27,Visit
-D04371,Officer C (Mid-level),2025-07-02,Missioner-hosted visit
+D04371,Officer C (Mid-level),2025-07-02,Educator-led session
 D04371,Officer C (Mid-level),2025-10-17,Personal note
 D04371,Officer C (Mid-level),2025-10-19,Call
 D04378,Officer D (Planned giving),2024-09-16,Personal note
 D04378,Officer D (Planned giving),2024-09-24,Personal note
 D04378,Officer D (Planned giving),2025-01-27,Call
-D04378,Officer D (Planned giving),2025-09-16,Missioner-hosted visit
+D04378,Officer D (Planned giving),2025-09-16,Educator-led session
 D04419,Officer D (Planned giving),2024-01-07,Personal note
 D04419,Officer D (Planned giving),2024-02-19,Visit
 D04439,Officer C (Mid-level),2023-06-13,Visit
@@ -1710,17 +1710,17 @@ D04441,Officer C (Mid-level),2023-10-22,Call
 D04441,Officer C (Mid-level),2023-12-05,Visit
 D04441,Officer C (Mid-level),2023-12-14,Call
 D04441,Officer C (Mid-level),2023-12-19,Visit
-D04441,Officer C (Mid-level),2024-01-23,Missioner-hosted visit
+D04441,Officer C (Mid-level),2024-01-23,Educator-led session
 D04441,Officer C (Mid-level),2024-06-20,Visit
 D04441,Officer C (Mid-level),2024-07-05,Visit
 D04441,Officer C (Mid-level),2024-07-11,Video call
 D04441,Officer C (Mid-level),2024-10-01,Call
 D04441,Officer C (Mid-level),2025-06-27,Visit
-D04447,Officer D (Planned giving),2023-02-07,Missioner-hosted visit
+D04447,Officer D (Planned giving),2023-02-07,Educator-led session
 D04447,Officer D (Planned giving),2024-01-20,Video call
 D04447,Officer D (Planned giving),2024-09-06,Visit
 D04447,Officer D (Planned giving),2024-10-06,Visit
-D04447,Officer D (Planned giving),2024-11-25,Missioner-hosted visit
+D04447,Officer D (Planned giving),2024-11-25,Educator-led session
 D04447,Officer D (Planned giving),2025-05-15,Visit
 D04447,Officer D (Planned giving),2025-05-23,Personal note
 D04447,Officer D (Planned giving),2025-06-01,Video call
@@ -1738,17 +1738,17 @@ D04482,Officer C (Mid-level),2025-10-18,Personal note
 D04489,Officer D (Planned giving),2023-06-15,Video call
 D04489,Officer D (Planned giving),2023-09-09,Visit
 D04489,Officer D (Planned giving),2023-09-21,Visit
-D04489,Officer D (Planned giving),2023-10-07,Missioner-hosted visit
-D04536,Officer C (Mid-level),2023-11-05,Missioner-hosted visit
+D04489,Officer D (Planned giving),2023-10-07,Educator-led session
+D04536,Officer C (Mid-level),2023-11-05,Educator-led session
 D04536,Officer C (Mid-level),2025-06-26,Personal note
 D04536,Officer C (Mid-level),2025-11-26,Personal note
 D04536,Officer C (Mid-level),2025-12-10,Visit
 D04559,Officer D (Planned giving),2023-01-23,Personal note
 D04559,Officer D (Planned giving),2023-02-11,Visit
 D04559,Officer D (Planned giving),2023-03-02,Personal note
-D04559,Officer D (Planned giving),2023-03-17,Missioner-hosted visit
+D04559,Officer D (Planned giving),2023-03-17,Educator-led session
 D04559,Officer D (Planned giving),2025-01-02,Video call
-D04559,Officer D (Planned giving),2025-01-24,Missioner-hosted visit
+D04559,Officer D (Planned giving),2025-01-24,Educator-led session
 D04559,Officer D (Planned giving),2025-03-18,Personal note
 D04595,Officer B (Major gifts),2023-01-11,Call
 D04595,Officer B (Major gifts),2024-01-07,Personal note
@@ -1766,17 +1766,17 @@ D04599,Officer B (Major gifts),2023-06-07,Personal note
 D04599,Officer B (Major gifts),2023-12-02,Video call
 D04599,Officer B (Major gifts),2025-01-22,Personal note
 D04599,Officer B (Major gifts),2025-03-09,Video call
-D04599,Officer B (Major gifts),2025-04-08,Missioner-hosted visit
+D04599,Officer B (Major gifts),2025-04-08,Educator-led session
 D04602,Officer B (Major gifts),2023-07-22,Visit
 D04602,Officer B (Major gifts),2024-05-13,Call
 D04602,Officer B (Major gifts),2024-12-23,Call
-D04640,Officer D (Planned giving),2024-01-08,Missioner-hosted visit
+D04640,Officer D (Planned giving),2024-01-08,Educator-led session
 D04640,Officer D (Planned giving),2024-06-17,Personal note
 D04640,Officer D (Planned giving),2024-07-09,Call
 D04674,Officer B (Major gifts),2024-12-05,Call
 D04674,Officer B (Major gifts),2025-02-07,Personal note
 D04674,Officer B (Major gifts),2025-08-17,Personal note
-D04694,Officer C (Mid-level),2023-01-12,Missioner-hosted visit
+D04694,Officer C (Mid-level),2023-01-12,Educator-led session
 D04694,Officer C (Mid-level),2023-11-22,Video call
 D04694,Officer C (Mid-level),2024-05-26,Personal note
 D04694,Officer C (Mid-level),2024-07-20,Call
@@ -1788,10 +1788,10 @@ D04711,Officer C (Mid-level),2024-05-27,Call
 D04711,Officer C (Mid-level),2024-09-24,Video call
 D04719,Officer C (Mid-level),2023-05-27,Visit
 D04719,Officer C (Mid-level),2024-02-08,Video call
-D04719,Officer C (Mid-level),2024-11-25,Missioner-hosted visit
+D04719,Officer C (Mid-level),2024-11-25,Educator-led session
 D04719,Officer C (Mid-level),2025-05-21,Visit
 D04719,Officer C (Mid-level),2025-07-13,Visit
-D04719,Officer C (Mid-level),2025-09-21,Missioner-hosted visit
+D04719,Officer C (Mid-level),2025-09-21,Educator-led session
 D04719,Officer C (Mid-level),2025-12-06,Personal note
 D04729,Officer C (Mid-level),2023-01-19,Call
 D04729,Officer C (Mid-level),2023-04-04,Video call
@@ -1806,7 +1806,7 @@ D04742,Officer D (Planned giving),2025-03-20,Visit
 D04742,Officer D (Planned giving),2025-07-23,Call
 D04742,Officer D (Planned giving),2025-08-15,Visit
 D04742,Officer D (Planned giving),2025-11-02,Video call
-D04761,Officer D (Planned giving),2023-05-25,Missioner-hosted visit
+D04761,Officer D (Planned giving),2023-05-25,Educator-led session
 D04761,Officer D (Planned giving),2023-11-14,Personal note
 D04761,Officer D (Planned giving),2025-04-12,Visit
 D04761,Officer D (Planned giving),2025-09-15,Call
@@ -1823,7 +1823,7 @@ D04809,Officer C (Mid-level),2023-11-07,Call
 D04843,Officer C (Mid-level),2023-01-05,Call
 D04843,Officer C (Mid-level),2023-06-22,Call
 D04843,Officer C (Mid-level),2023-11-02,Visit
-D04843,Officer C (Mid-level),2023-11-12,Missioner-hosted visit
+D04843,Officer C (Mid-level),2023-11-12,Educator-led session
 D04843,Officer C (Mid-level),2024-01-19,Personal note
 D04843,Officer C (Mid-level),2024-05-17,Visit
 D04843,Officer C (Mid-level),2024-08-07,Visit
@@ -1832,16 +1832,16 @@ D04843,Officer C (Mid-level),2025-04-18,Visit
 D04870,Officer D (Planned giving),2024-01-01,Call
 D04870,Officer D (Planned giving),2024-05-14,Personal note
 D04870,Officer D (Planned giving),2024-08-18,Call
-D04912,Officer D (Planned giving),2023-06-16,Missioner-hosted visit
-D04912,Officer D (Planned giving),2023-10-04,Missioner-hosted visit
+D04912,Officer D (Planned giving),2023-06-16,Educator-led session
+D04912,Officer D (Planned giving),2023-10-04,Educator-led session
 D04912,Officer D (Planned giving),2023-10-06,Call
 D04912,Officer D (Planned giving),2023-10-07,Call
 D04912,Officer D (Planned giving),2023-11-17,Visit
 D04912,Officer D (Planned giving),2023-11-23,Video call
 D04912,Officer D (Planned giving),2024-04-15,Visit
 D04912,Officer D (Planned giving),2024-06-09,Call
-D04912,Officer D (Planned giving),2025-04-27,Missioner-hosted visit
-D04912,Officer D (Planned giving),2025-07-08,Missioner-hosted visit
+D04912,Officer D (Planned giving),2025-04-27,Educator-led session
+D04912,Officer D (Planned giving),2025-07-08,Educator-led session
 D04944,Officer A (Major gifts),2024-01-08,Personal note
 D04944,Officer A (Major gifts),2024-11-24,Personal note
 D04944,Officer A (Major gifts),2025-07-01,Visit
@@ -1852,14 +1852,14 @@ D04949,Officer D (Planned giving),2023-03-03,Video call
 D04949,Officer D (Planned giving),2023-07-11,Personal note
 D04949,Officer D (Planned giving),2025-05-19,Personal note
 D04949,Officer D (Planned giving),2025-06-18,Video call
-D04949,Officer D (Planned giving),2025-09-17,Missioner-hosted visit
+D04949,Officer D (Planned giving),2025-09-17,Educator-led session
 D04954,Officer D (Planned giving),2025-02-14,Call
 D04954,Officer D (Planned giving),2025-08-06,Video call
 D04954,Officer D (Planned giving),2025-11-11,Video call
 D04987,Officer B (Major gifts),2023-01-26,Call
 D04987,Officer B (Major gifts),2023-05-14,Personal note
-D04987,Officer B (Major gifts),2024-04-05,Missioner-hosted visit
-D04987,Officer B (Major gifts),2024-05-27,Missioner-hosted visit
+D04987,Officer B (Major gifts),2024-04-05,Educator-led session
+D04987,Officer B (Major gifts),2024-05-27,Educator-led session
 D04987,Officer B (Major gifts),2025-01-16,Video call
 D04987,Officer B (Major gifts),2025-01-25,Video call
 D04990,Officer D (Planned giving),2023-08-17,Visit
@@ -1876,9 +1876,9 @@ D04993,Officer C (Mid-level),2024-11-08,Personal note
 D04996,Officer A (Major gifts),2023-05-13,Call
 D04996,Officer A (Major gifts),2023-06-09,Video call
 D04996,Officer A (Major gifts),2023-07-02,Visit
-D04996,Officer A (Major gifts),2024-03-05,Missioner-hosted visit
+D04996,Officer A (Major gifts),2024-03-05,Educator-led session
 D04996,Officer A (Major gifts),2024-12-04,Visit
-D04996,Officer A (Major gifts),2024-12-05,Missioner-hosted visit
+D04996,Officer A (Major gifts),2024-12-05,Educator-led session
 D04996,Officer A (Major gifts),2024-12-17,Visit
 D04996,Officer A (Major gifts),2025-03-09,Call
 D04996,Officer A (Major gifts),2025-05-23,Personal note
@@ -1886,7 +1886,7 @@ D05003,Officer A (Major gifts),2023-01-16,Visit
 D05003,Officer A (Major gifts),2023-02-02,Personal note
 D05003,Officer A (Major gifts),2023-02-07,Video call
 D05003,Officer A (Major gifts),2023-06-21,Call
-D05003,Officer A (Major gifts),2023-12-12,Missioner-hosted visit
+D05003,Officer A (Major gifts),2023-12-12,Educator-led session
 D05003,Officer A (Major gifts),2024-05-09,Visit
 D05003,Officer A (Major gifts),2024-11-09,Personal note
 D05003,Officer A (Major gifts),2025-04-12,Visit
@@ -1901,7 +1901,7 @@ D05015,Officer A (Major gifts),2023-08-06,Video call
 D05015,Officer A (Major gifts),2024-04-22,Personal note
 D05015,Officer A (Major gifts),2024-07-17,Personal note
 D05022,Officer B (Major gifts),2024-07-25,Visit
-D05022,Officer B (Major gifts),2025-03-21,Missioner-hosted visit
+D05022,Officer B (Major gifts),2025-03-21,Educator-led session
 D05022,Officer B (Major gifts),2025-04-21,Visit
 D05056,Officer D (Planned giving),2023-05-14,Personal note
 D05056,Officer D (Planned giving),2023-07-21,Call
@@ -1909,7 +1909,7 @@ D05056,Officer D (Planned giving),2024-01-25,Personal note
 D05056,Officer D (Planned giving),2025-02-27,Video call
 D05056,Officer D (Planned giving),2025-03-23,Video call
 D05073,Officer C (Mid-level),2023-02-10,Personal note
-D05073,Officer C (Mid-level),2024-07-08,Missioner-hosted visit
+D05073,Officer C (Mid-level),2024-07-08,Educator-led session
 D05073,Officer C (Mid-level),2024-08-21,Visit
 D05073,Officer C (Mid-level),2024-11-21,Call
 D05073,Officer C (Mid-level),2025-12-02,Visit
@@ -1926,8 +1926,8 @@ D05108,Officer D (Planned giving),2025-10-02,Call
 D05108,Officer D (Planned giving),2025-11-24,Video call
 D05113,Officer C (Mid-level),2024-10-23,Call
 D05113,Officer C (Mid-level),2025-09-12,Call
-D05129,Officer B (Major gifts),2023-07-03,Missioner-hosted visit
-D05129,Officer B (Major gifts),2023-07-23,Missioner-hosted visit
+D05129,Officer B (Major gifts),2023-07-03,Educator-led session
+D05129,Officer B (Major gifts),2023-07-23,Educator-led session
 D05129,Officer B (Major gifts),2024-01-14,Call
 D05129,Officer B (Major gifts),2024-05-04,Personal note
 D05129,Officer B (Major gifts),2024-08-23,Call
@@ -1941,8 +1941,8 @@ D05188,Officer D (Planned giving),2024-09-08,Call
 D05235,Officer C (Mid-level),2023-01-07,Call
 D05235,Officer C (Mid-level),2024-04-10,Call
 D05263,Officer C (Mid-level),2025-08-06,Visit
-D05263,Officer C (Mid-level),2025-11-08,Missioner-hosted visit
-D05263,Officer C (Mid-level),2025-11-12,Missioner-hosted visit
+D05263,Officer C (Mid-level),2025-11-08,Educator-led session
+D05263,Officer C (Mid-level),2025-11-12,Educator-led session
 D05279,Officer B (Major gifts),2023-06-23,Video call
 D05279,Officer B (Major gifts),2024-02-24,Call
 D05279,Officer B (Major gifts),2024-06-05,Video call
@@ -1951,11 +1951,11 @@ D05279,Officer B (Major gifts),2024-06-17,Call
 D05279,Officer B (Major gifts),2025-08-08,Visit
 D05296,Officer B (Major gifts),2023-01-25,Personal note
 D05296,Officer B (Major gifts),2023-02-23,Video call
-D05296,Officer B (Major gifts),2023-10-19,Missioner-hosted visit
+D05296,Officer B (Major gifts),2023-10-19,Educator-led session
 D05296,Officer B (Major gifts),2024-07-27,Call
 D05301,Officer D (Planned giving),2023-02-19,Personal note
 D05301,Officer D (Planned giving),2023-07-18,Visit
-D05301,Officer D (Planned giving),2023-07-20,Missioner-hosted visit
+D05301,Officer D (Planned giving),2023-07-20,Educator-led session
 D05301,Officer D (Planned giving),2023-11-22,Video call
 D05301,Officer D (Planned giving),2023-12-23,Call
 D05301,Officer D (Planned giving),2024-03-15,Personal note
@@ -1964,7 +1964,7 @@ D05301,Officer D (Planned giving),2024-08-03,Video call
 D05301,Officer D (Planned giving),2025-02-15,Call
 D05301,Officer D (Planned giving),2025-08-15,Call
 D05301,Officer D (Planned giving),2025-10-10,Personal note
-D05301,Officer D (Planned giving),2025-11-26,Missioner-hosted visit
+D05301,Officer D (Planned giving),2025-11-26,Educator-led session
 D05301,Officer D (Planned giving),2025-11-27,Personal note
 D05302,Officer D (Planned giving),2023-04-23,Call
 D05302,Officer D (Planned giving),2024-04-04,Visit
@@ -1987,8 +1987,8 @@ D05306,Officer C (Mid-level),2025-09-14,Call
 D05306,Officer C (Mid-level),2025-09-27,Personal note
 D05306,Officer C (Mid-level),2025-12-06,Video call
 D05306,Officer C (Mid-level),2025-12-20,Personal note
-D05308,Officer D (Planned giving),2023-05-26,Missioner-hosted visit
-D05308,Officer D (Planned giving),2024-08-20,Missioner-hosted visit
+D05308,Officer D (Planned giving),2023-05-26,Educator-led session
+D05308,Officer D (Planned giving),2024-08-20,Educator-led session
 D05310,Officer A (Major gifts),2023-05-13,Video call
 D05310,Officer A (Major gifts),2023-10-12,Video call
 D05310,Officer A (Major gifts),2025-02-27,Video call
@@ -1998,10 +1998,10 @@ D05310,Officer A (Major gifts),2025-11-27,Visit
 D05312,Officer D (Planned giving),2023-02-26,Call
 D05312,Officer D (Planned giving),2023-03-15,Call
 D05312,Officer D (Planned giving),2023-07-16,Call
-D05312,Officer D (Planned giving),2023-11-02,Missioner-hosted visit
+D05312,Officer D (Planned giving),2023-11-02,Educator-led session
 D05312,Officer D (Planned giving),2023-12-03,Call
 D05312,Officer D (Planned giving),2024-05-02,Call
-D05312,Officer D (Planned giving),2024-10-10,Missioner-hosted visit
+D05312,Officer D (Planned giving),2024-10-10,Educator-led session
 D05322,Officer D (Planned giving),2023-03-02,Visit
 D05322,Officer D (Planned giving),2023-08-24,Call
 D05322,Officer D (Planned giving),2024-12-01,Visit
@@ -2018,7 +2018,7 @@ D05330,Officer B (Major gifts),2023-03-27,Personal note
 D05330,Officer B (Major gifts),2024-05-27,Visit
 D05330,Officer B (Major gifts),2024-10-21,Call
 D05330,Officer B (Major gifts),2025-04-27,Personal note
-D05330,Officer B (Major gifts),2025-09-03,Missioner-hosted visit
+D05330,Officer B (Major gifts),2025-09-03,Educator-led session
 D05349,Officer D (Planned giving),2024-01-09,Personal note
 D05349,Officer D (Planned giving),2024-06-14,Personal note
 D05349,Officer D (Planned giving),2024-07-06,Visit
@@ -2027,21 +2027,21 @@ D05358,Officer A (Major gifts),2023-05-02,Visit
 D05358,Officer A (Major gifts),2023-05-11,Call
 D05358,Officer A (Major gifts),2024-05-19,Visit
 D05358,Officer A (Major gifts),2024-07-21,Personal note
-D05358,Officer A (Major gifts),2024-09-04,Missioner-hosted visit
+D05358,Officer A (Major gifts),2024-09-04,Educator-led session
 D05358,Officer A (Major gifts),2024-11-16,Visit
 D05358,Officer A (Major gifts),2025-04-15,Visit
 D05358,Officer A (Major gifts),2025-04-20,Personal note
 D05358,Officer A (Major gifts),2025-05-07,Call
 D05358,Officer A (Major gifts),2025-06-22,Personal note
-D05358,Officer A (Major gifts),2025-08-14,Missioner-hosted visit
+D05358,Officer A (Major gifts),2025-08-14,Educator-led session
 D05358,Officer A (Major gifts),2025-11-26,Visit
 D05362,Officer D (Planned giving),2023-04-12,Personal note
 D05362,Officer D (Planned giving),2023-05-21,Visit
 D05368,Officer B (Major gifts),2023-07-25,Personal note
-D05368,Officer B (Major gifts),2024-04-14,Missioner-hosted visit
-D05368,Officer B (Major gifts),2024-05-08,Missioner-hosted visit
+D05368,Officer B (Major gifts),2024-04-14,Educator-led session
+D05368,Officer B (Major gifts),2024-05-08,Educator-led session
 D05368,Officer B (Major gifts),2024-06-25,Visit
-D05368,Officer B (Major gifts),2025-09-27,Missioner-hosted visit
+D05368,Officer B (Major gifts),2025-09-27,Educator-led session
 D05372,Officer D (Planned giving),2023-09-22,Call
 D05372,Officer D (Planned giving),2024-05-13,Personal note
 D05372,Officer D (Planned giving),2024-06-26,Call
@@ -2052,7 +2052,7 @@ D05372,Officer D (Planned giving),2025-11-20,Personal note
 D05417,Officer C (Mid-level),2023-01-20,Call
 D05417,Officer C (Mid-level),2023-01-23,Call
 D05417,Officer C (Mid-level),2023-08-18,Visit
-D05417,Officer C (Mid-level),2023-11-11,Missioner-hosted visit
+D05417,Officer C (Mid-level),2023-11-11,Educator-led session
 D05417,Officer C (Mid-level),2024-02-19,Video call
 D05417,Officer C (Mid-level),2025-01-19,Call
 D05425,Officer D (Planned giving),2023-03-21,Video call
@@ -2066,7 +2066,7 @@ D05484,Officer D (Planned giving),2025-03-12,Video call
 D05484,Officer D (Planned giving),2025-06-17,Call
 D05484,Officer D (Planned giving),2025-11-16,Personal note
 D05496,Officer C (Mid-level),2023-02-09,Personal note
-D05496,Officer C (Mid-level),2023-08-19,Missioner-hosted visit
+D05496,Officer C (Mid-level),2023-08-19,Educator-led session
 D05496,Officer C (Mid-level),2024-01-26,Personal note
 D05496,Officer C (Mid-level),2024-03-24,Call
 D05496,Officer C (Mid-level),2024-04-11,Call
@@ -2091,11 +2091,11 @@ D05515,Officer B (Major gifts),2025-12-26,Visit
 D05517,Officer B (Major gifts),2023-05-01,Call
 D05517,Officer B (Major gifts),2023-07-24,Personal note
 D05517,Officer B (Major gifts),2024-08-26,Video call
-D05517,Officer B (Major gifts),2025-06-03,Missioner-hosted visit
+D05517,Officer B (Major gifts),2025-06-03,Educator-led session
 D05517,Officer B (Major gifts),2025-06-05,Call
 D05518,Officer A (Major gifts),2023-01-24,Video call
 D05518,Officer A (Major gifts),2023-06-18,Visit
-D05518,Officer A (Major gifts),2023-11-04,Missioner-hosted visit
+D05518,Officer A (Major gifts),2023-11-04,Educator-led session
 D05518,Officer A (Major gifts),2023-11-19,Visit
 D05518,Officer A (Major gifts),2024-12-02,Personal note
 D05518,Officer A (Major gifts),2025-09-11,Personal note
@@ -2109,7 +2109,7 @@ D05530,Officer C (Mid-level),2024-02-18,Visit
 D05530,Officer C (Mid-level),2025-04-07,Call
 D05530,Officer C (Mid-level),2025-09-07,Personal note
 D05535,Officer D (Planned giving),2023-09-24,Personal note
-D05535,Officer D (Planned giving),2024-06-21,Missioner-hosted visit
+D05535,Officer D (Planned giving),2024-06-21,Educator-led session
 D05535,Officer D (Planned giving),2024-08-20,Visit
 D05535,Officer D (Planned giving),2024-08-27,Video call
 D05535,Officer D (Planned giving),2025-05-25,Personal note
@@ -2118,7 +2118,7 @@ D05553,Officer A (Major gifts),2023-03-13,Visit
 D05553,Officer A (Major gifts),2023-08-11,Visit
 D05553,Officer A (Major gifts),2023-08-25,Personal note
 D05553,Officer A (Major gifts),2023-10-04,Personal note
-D05553,Officer A (Major gifts),2025-03-21,Missioner-hosted visit
+D05553,Officer A (Major gifts),2025-03-21,Educator-led session
 D05553,Officer A (Major gifts),2025-10-18,Visit
 D05562,Officer A (Major gifts),2023-04-23,Video call
 D05562,Officer A (Major gifts),2023-04-24,Call
@@ -2145,7 +2145,7 @@ D05596,Officer D (Planned giving),2023-01-22,Video call
 D05596,Officer D (Planned giving),2023-08-17,Call
 D05596,Officer D (Planned giving),2024-04-19,Video call
 D05596,Officer D (Planned giving),2024-05-14,Video call
-D05599,Officer D (Planned giving),2023-01-05,Missioner-hosted visit
+D05599,Officer D (Planned giving),2023-01-05,Educator-led session
 D05599,Officer D (Planned giving),2023-06-19,Personal note
 D05599,Officer D (Planned giving),2023-10-07,Personal note
 D05599,Officer D (Planned giving),2023-11-01,Call
@@ -2156,7 +2156,7 @@ D05602,Officer C (Mid-level),2025-04-19,Video call
 D05602,Officer C (Mid-level),2025-06-27,Personal note
 D05602,Officer C (Mid-level),2025-07-20,Call
 D05602,Officer C (Mid-level),2025-10-18,Call
-D05603,Officer D (Planned giving),2024-06-09,Missioner-hosted visit
+D05603,Officer D (Planned giving),2024-06-09,Educator-led session
 D05603,Officer D (Planned giving),2024-07-19,Call
 D05603,Officer D (Planned giving),2024-08-03,Call
 D05603,Officer D (Planned giving),2025-06-21,Video call
@@ -2174,7 +2174,7 @@ D05619,Officer B (Major gifts),2025-11-12,Visit
 D05619,Officer B (Major gifts),2025-11-15,Visit
 D05619,Officer B (Major gifts),2025-12-25,Call
 D05629,Officer C (Mid-level),2024-04-19,Visit
-D05629,Officer C (Mid-level),2024-08-04,Missioner-hosted visit
+D05629,Officer C (Mid-level),2024-08-04,Educator-led session
 D05629,Officer C (Mid-level),2025-03-16,Visit
 D05629,Officer C (Mid-level),2025-03-20,Call
 D05629,Officer C (Mid-level),2025-03-23,Call
@@ -2199,7 +2199,7 @@ D05667,Officer A (Major gifts),2023-09-10,Call
 D05667,Officer A (Major gifts),2024-02-22,Call
 D05667,Officer A (Major gifts),2024-04-13,Video call
 D05667,Officer A (Major gifts),2024-07-09,Visit
-D05667,Officer A (Major gifts),2024-08-08,Missioner-hosted visit
+D05667,Officer A (Major gifts),2024-08-08,Educator-led session
 D05667,Officer A (Major gifts),2024-08-23,Video call
 D05667,Officer A (Major gifts),2024-12-11,Personal note
 D05667,Officer A (Major gifts),2025-01-15,Call
@@ -2214,7 +2214,7 @@ D05690,Officer B (Major gifts),2024-01-14,Video call
 D05690,Officer B (Major gifts),2024-02-04,Call
 D05690,Officer B (Major gifts),2024-09-12,Call
 D05690,Officer B (Major gifts),2025-02-26,Visit
-D05690,Officer B (Major gifts),2025-11-23,Missioner-hosted visit
+D05690,Officer B (Major gifts),2025-11-23,Educator-led session
 D05691,Officer A (Major gifts),2023-04-27,Personal note
 D05691,Officer A (Major gifts),2024-11-23,Call
 D05691,Officer A (Major gifts),2024-12-26,Call
@@ -2231,7 +2231,7 @@ D05733,Officer A (Major gifts),2025-03-16,Call
 D05733,Officer A (Major gifts),2025-09-10,Visit
 D05837,Officer C (Mid-level),2023-04-21,Video call
 D05837,Officer C (Mid-level),2023-09-15,Call
-D05837,Officer C (Mid-level),2023-11-07,Missioner-hosted visit
+D05837,Officer C (Mid-level),2023-11-07,Educator-led session
 D05837,Officer C (Mid-level),2023-12-15,Call
 D05837,Officer C (Mid-level),2025-07-22,Visit
 D05851,Officer C (Mid-level),2023-05-09,Video call
@@ -2245,7 +2245,7 @@ D05852,Officer C (Mid-level),2023-12-20,Visit
 D05852,Officer C (Mid-level),2024-06-18,Call
 D05852,Officer C (Mid-level),2025-02-05,Video call
 D05852,Officer C (Mid-level),2025-07-11,Video call
-D05872,Officer B (Major gifts),2024-05-17,Missioner-hosted visit
+D05872,Officer B (Major gifts),2024-05-17,Educator-led session
 D05872,Officer B (Major gifts),2025-01-23,Visit
 D05872,Officer B (Major gifts),2025-03-27,Video call
 D05872,Officer B (Major gifts),2025-06-11,Visit
@@ -2267,7 +2267,7 @@ D05935,Officer C (Mid-level),2025-07-15,Call
 D05935,Officer C (Mid-level),2025-12-05,Call
 D05964,Officer D (Planned giving),2025-01-23,Video call
 D05964,Officer D (Planned giving),2025-08-07,Video call
-D05965,Officer C (Mid-level),2023-07-07,Missioner-hosted visit
+D05965,Officer C (Mid-level),2023-07-07,Educator-led session
 D05965,Officer C (Mid-level),2023-08-19,Video call
 D05965,Officer C (Mid-level),2025-04-02,Visit
 D05965,Officer C (Mid-level),2025-04-13,Call
@@ -2277,7 +2277,7 @@ D05965,Officer C (Mid-level),2025-11-03,Call
 D05972,Officer B (Major gifts),2023-10-01,Video call
 D05972,Officer B (Major gifts),2023-11-06,Visit
 D05972,Officer B (Major gifts),2024-06-06,Call
-D05972,Officer B (Major gifts),2024-09-17,Missioner-hosted visit
+D05972,Officer B (Major gifts),2024-09-17,Educator-led session
 D05972,Officer B (Major gifts),2025-03-05,Personal note
 D05972,Officer B (Major gifts),2025-06-14,Visit
 D05972,Officer B (Major gifts),2025-10-01,Call
@@ -2295,9 +2295,9 @@ D05981,Officer B (Major gifts),2024-10-18,Personal note
 D05981,Officer B (Major gifts),2024-10-23,Call
 D05981,Officer B (Major gifts),2024-11-14,Video call
 D05981,Officer B (Major gifts),2025-01-16,Call
-D05981,Officer B (Major gifts),2025-02-24,Missioner-hosted visit
+D05981,Officer B (Major gifts),2025-02-24,Educator-led session
 D05985,Officer B (Major gifts),2023-06-11,Call
-D05985,Officer B (Major gifts),2023-09-22,Missioner-hosted visit
+D05985,Officer B (Major gifts),2023-09-22,Educator-led session
 D05985,Officer B (Major gifts),2023-10-02,Personal note
 D05985,Officer B (Major gifts),2024-04-10,Visit
 D05990,Officer D (Planned giving),2024-01-01,Call
@@ -2319,10 +2319,10 @@ D06034,Officer C (Mid-level),2025-08-07,Call
 D06034,Officer C (Mid-level),2025-09-21,Call
 D06034,Officer C (Mid-level),2025-10-22,Visit
 D06048,Officer D (Planned giving),2023-01-17,Visit
-D06048,Officer D (Planned giving),2023-06-08,Missioner-hosted visit
+D06048,Officer D (Planned giving),2023-06-08,Educator-led session
 D06063,Officer D (Planned giving),2024-06-15,Video call
 D06063,Officer D (Planned giving),2024-07-13,Video call
-D06063,Officer D (Planned giving),2024-11-13,Missioner-hosted visit
+D06063,Officer D (Planned giving),2024-11-13,Educator-led session
 D06063,Officer D (Planned giving),2025-10-16,Call
 D06069,Officer C (Mid-level),2023-12-23,Visit
 D06069,Officer C (Mid-level),2024-09-03,Personal note
@@ -2356,7 +2356,7 @@ D06108,Officer B (Major gifts),2024-01-18,Video call
 D06108,Officer B (Major gifts),2024-08-07,Personal note
 D06108,Officer B (Major gifts),2024-08-23,Call
 D06108,Officer B (Major gifts),2024-10-16,Call
-D06108,Officer B (Major gifts),2024-12-22,Missioner-hosted visit
+D06108,Officer B (Major gifts),2024-12-22,Educator-led session
 D06108,Officer B (Major gifts),2025-05-08,Personal note
 D06108,Officer B (Major gifts),2025-12-27,Call
 D06117,Officer D (Planned giving),2023-09-07,Call
@@ -2380,7 +2380,7 @@ D06140,Officer C (Mid-level),2023-09-11,Call
 D06140,Officer C (Mid-level),2023-10-06,Call
 D06140,Officer C (Mid-level),2024-06-10,Call
 D06140,Officer C (Mid-level),2024-06-16,Personal note
-D06140,Officer C (Mid-level),2024-10-22,Missioner-hosted visit
+D06140,Officer C (Mid-level),2024-10-22,Educator-led session
 D06140,Officer C (Mid-level),2025-05-02,Visit
 D06143,Officer D (Planned giving),2023-04-10,Call
 D06143,Officer D (Planned giving),2023-04-22,Visit
@@ -2414,9 +2414,9 @@ D06169,Officer A (Major gifts),2025-10-24,Personal note
 D06177,Officer D (Planned giving),2024-06-24,Call
 D06177,Officer D (Planned giving),2024-07-11,Call
 D06177,Officer D (Planned giving),2025-05-18,Personal note
-D06177,Officer D (Planned giving),2025-08-17,Missioner-hosted visit
+D06177,Officer D (Planned giving),2025-08-17,Educator-led session
 D06177,Officer D (Planned giving),2025-10-08,Visit
-D06179,Officer A (Major gifts),2023-05-01,Missioner-hosted visit
+D06179,Officer A (Major gifts),2023-05-01,Educator-led session
 D06179,Officer A (Major gifts),2023-07-25,Visit
 D06179,Officer A (Major gifts),2023-11-23,Video call
 D06179,Officer A (Major gifts),2024-09-24,Video call
@@ -2456,8 +2456,8 @@ D06258,Officer C (Mid-level),2025-01-17,Call
 D06258,Officer C (Mid-level),2025-09-21,Personal note
 D06258,Officer C (Mid-level),2025-12-04,Visit
 D06267,Officer B (Major gifts),2023-02-11,Personal note
-D06267,Officer B (Major gifts),2023-09-18,Missioner-hosted visit
-D06267,Officer B (Major gifts),2024-02-19,Missioner-hosted visit
+D06267,Officer B (Major gifts),2023-09-18,Educator-led session
+D06267,Officer B (Major gifts),2024-02-19,Educator-led session
 D06267,Officer B (Major gifts),2024-09-27,Video call
 D06274,Officer D (Planned giving),2025-03-18,Personal note
 D06274,Officer D (Planned giving),2025-07-10,Visit
@@ -2472,23 +2472,23 @@ D06320,Officer B (Major gifts),2024-01-23,Visit
 D06320,Officer B (Major gifts),2024-02-15,Visit
 D06320,Officer B (Major gifts),2025-08-16,Personal note
 D06320,Officer B (Major gifts),2025-09-17,Visit
-D06320,Officer B (Major gifts),2025-10-05,Missioner-hosted visit
+D06320,Officer B (Major gifts),2025-10-05,Educator-led session
 D06336,Officer A (Major gifts),2023-07-24,Visit
 D06336,Officer A (Major gifts),2023-09-26,Call
 D06336,Officer A (Major gifts),2023-10-19,Visit
-D06336,Officer A (Major gifts),2025-04-06,Missioner-hosted visit
+D06336,Officer A (Major gifts),2025-04-06,Educator-led session
 D06336,Officer A (Major gifts),2025-05-21,Call
 D06339,Officer A (Major gifts),2023-08-03,Video call
-D06339,Officer A (Major gifts),2023-11-25,Missioner-hosted visit
+D06339,Officer A (Major gifts),2023-11-25,Educator-led session
 D06339,Officer A (Major gifts),2024-12-21,Video call
 D06339,Officer A (Major gifts),2025-07-23,Call
 D06339,Officer A (Major gifts),2025-08-12,Call
 D06365,Officer A (Major gifts),2023-01-22,Visit
 D06365,Officer A (Major gifts),2023-01-27,Call
 D06365,Officer A (Major gifts),2024-01-05,Personal note
-D06365,Officer A (Major gifts),2024-03-08,Missioner-hosted visit
+D06365,Officer A (Major gifts),2024-03-08,Educator-led session
 D06365,Officer A (Major gifts),2025-01-23,Personal note
-D06365,Officer A (Major gifts),2025-02-16,Missioner-hosted visit
+D06365,Officer A (Major gifts),2025-02-16,Educator-led session
 D06365,Officer A (Major gifts),2025-10-01,Call
 D06371,Officer C (Mid-level),2023-09-05,Call
 D06371,Officer C (Mid-level),2023-12-18,Call
@@ -2502,8 +2502,8 @@ D06406,Officer A (Major gifts),2025-02-16,Visit
 D06406,Officer A (Major gifts),2025-06-01,Call
 D06406,Officer A (Major gifts),2025-09-07,Call
 D06406,Officer A (Major gifts),2025-09-14,Call
-D06413,Officer A (Major gifts),2023-08-12,Missioner-hosted visit
-D06413,Officer A (Major gifts),2023-11-07,Missioner-hosted visit
+D06413,Officer A (Major gifts),2023-08-12,Educator-led session
+D06413,Officer A (Major gifts),2023-11-07,Educator-led session
 D06413,Officer A (Major gifts),2023-12-06,Call
 D06413,Officer A (Major gifts),2024-09-04,Call
 D06413,Officer A (Major gifts),2024-09-11,Visit
@@ -2513,12 +2513,12 @@ D06413,Officer A (Major gifts),2025-02-22,Call
 D06413,Officer A (Major gifts),2025-10-07,Call
 D06413,Officer A (Major gifts),2025-11-11,Call
 D06480,Officer C (Mid-level),2023-07-20,Visit
-D06480,Officer C (Mid-level),2024-07-05,Missioner-hosted visit
+D06480,Officer C (Mid-level),2024-07-05,Educator-led session
 D06480,Officer C (Mid-level),2025-05-08,Visit
 D06480,Officer C (Mid-level),2025-06-25,Visit
-D06480,Officer C (Mid-level),2025-11-12,Missioner-hosted visit
+D06480,Officer C (Mid-level),2025-11-12,Educator-led session
 D06480,Officer C (Mid-level),2025-12-01,Video call
-D06501,Officer B (Major gifts),2023-03-10,Missioner-hosted visit
+D06501,Officer B (Major gifts),2023-03-10,Educator-led session
 D06501,Officer B (Major gifts),2023-06-19,Call
 D06501,Officer B (Major gifts),2023-09-24,Call
 D06501,Officer B (Major gifts),2024-07-23,Visit
@@ -2535,8 +2535,8 @@ D06514,Officer C (Mid-level),2025-02-03,Call
 D06515,Officer B (Major gifts),2023-04-22,Call
 D06515,Officer B (Major gifts),2023-07-10,Call
 D06515,Officer B (Major gifts),2023-08-20,Video call
-D06515,Officer B (Major gifts),2024-05-21,Missioner-hosted visit
-D06555,Officer C (Mid-level),2023-03-04,Missioner-hosted visit
+D06515,Officer B (Major gifts),2024-05-21,Educator-led session
+D06555,Officer C (Mid-level),2023-03-04,Educator-led session
 D06555,Officer C (Mid-level),2024-02-10,Visit
 D06555,Officer C (Mid-level),2024-09-17,Visit
 D06555,Officer C (Mid-level),2025-05-23,Call
@@ -2580,7 +2580,7 @@ D06741,Officer C (Mid-level),2024-11-10,Video call
 D06741,Officer C (Mid-level),2025-04-15,Visit
 D06741,Officer C (Mid-level),2025-12-24,Visit
 D06800,Officer B (Major gifts),2024-01-20,Personal note
-D06835,Officer C (Mid-level),2023-07-16,Missioner-hosted visit
+D06835,Officer C (Mid-level),2023-07-16,Educator-led session
 D06835,Officer C (Mid-level),2024-01-08,Personal note
 D06835,Officer C (Mid-level),2024-03-27,Video call
 D06835,Officer C (Mid-level),2024-06-14,Visit
@@ -2588,11 +2588,11 @@ D06835,Officer C (Mid-level),2024-08-13,Visit
 D06835,Officer C (Mid-level),2025-04-03,Call
 D06835,Officer C (Mid-level),2025-09-15,Call
 D06835,Officer C (Mid-level),2025-09-22,Call
-D06835,Officer C (Mid-level),2025-11-16,Missioner-hosted visit
-D06863,Officer B (Major gifts),2023-03-20,Missioner-hosted visit
-D06863,Officer B (Major gifts),2023-05-10,Missioner-hosted visit
+D06835,Officer C (Mid-level),2025-11-16,Educator-led session
+D06863,Officer B (Major gifts),2023-03-20,Educator-led session
+D06863,Officer B (Major gifts),2023-05-10,Educator-led session
 D06931,Officer A (Major gifts),2023-02-19,Call
-D06931,Officer A (Major gifts),2023-03-17,Missioner-hosted visit
+D06931,Officer A (Major gifts),2023-03-17,Educator-led session
 D06931,Officer A (Major gifts),2025-03-25,Call
 D06931,Officer A (Major gifts),2025-04-20,Personal note
 D06961,Officer B (Major gifts),2023-04-04,Visit
@@ -2603,7 +2603,7 @@ D06961,Officer B (Major gifts),2024-06-15,Visit
 D06961,Officer B (Major gifts),2024-07-26,Call
 D06961,Officer B (Major gifts),2025-03-19,Video call
 D06961,Officer B (Major gifts),2025-06-10,Call
-D06961,Officer B (Major gifts),2025-11-08,Missioner-hosted visit
+D06961,Officer B (Major gifts),2025-11-08,Educator-led session
 D07006,Officer C (Mid-level),2023-01-15,Video call
 D07006,Officer C (Mid-level),2023-07-04,Call
 D07006,Officer C (Mid-level),2023-07-20,Visit
@@ -2614,7 +2614,7 @@ D07015,Officer B (Major gifts),2023-01-07,Video call
 D07015,Officer B (Major gifts),2023-03-06,Visit
 D07015,Officer B (Major gifts),2023-08-24,Visit
 D07015,Officer B (Major gifts),2023-10-11,Visit
-D07015,Officer B (Major gifts),2023-11-27,Missioner-hosted visit
+D07015,Officer B (Major gifts),2023-11-27,Educator-led session
 D07015,Officer B (Major gifts),2024-09-16,Personal note
 D07015,Officer B (Major gifts),2024-11-08,Call
 D07015,Officer B (Major gifts),2025-09-18,Personal note
@@ -2628,15 +2628,15 @@ D07111,Officer B (Major gifts),2024-03-10,Call
 D07111,Officer B (Major gifts),2024-09-03,Call
 D07111,Officer B (Major gifts),2025-04-16,Personal note
 D07111,Officer B (Major gifts),2025-06-01,Video call
-D07111,Officer B (Major gifts),2025-08-14,Missioner-hosted visit
+D07111,Officer B (Major gifts),2025-08-14,Educator-led session
 D07111,Officer B (Major gifts),2025-10-02,Call
 D07150,Officer C (Mid-level),2023-01-07,Video call
-D07150,Officer C (Mid-level),2023-07-18,Missioner-hosted visit
-D07150,Officer C (Mid-level),2024-01-08,Missioner-hosted visit
+D07150,Officer C (Mid-level),2023-07-18,Educator-led session
+D07150,Officer C (Mid-level),2024-01-08,Educator-led session
 D07150,Officer C (Mid-level),2024-04-26,Visit
 D07150,Officer C (Mid-level),2024-09-17,Call
 D07150,Officer C (Mid-level),2024-10-26,Call
-D07150,Officer C (Mid-level),2025-01-15,Missioner-hosted visit
+D07150,Officer C (Mid-level),2025-01-15,Educator-led session
 D07150,Officer C (Mid-level),2025-07-15,Visit
 D07187,Officer B (Major gifts),2024-04-24,Visit
 D07187,Officer B (Major gifts),2024-11-25,Video call
@@ -2652,19 +2652,19 @@ D07206,Officer B (Major gifts),2025-06-25,Visit
 D07260,Officer B (Major gifts),2023-03-11,Personal note
 D07260,Officer B (Major gifts),2023-08-09,Personal note
 D07260,Officer B (Major gifts),2025-03-19,Visit
-D07260,Officer B (Major gifts),2025-08-19,Missioner-hosted visit
+D07260,Officer B (Major gifts),2025-08-19,Educator-led session
 D07260,Officer B (Major gifts),2025-08-20,Call
 D07260,Officer B (Major gifts),2025-10-15,Personal note
-D07260,Officer B (Major gifts),2025-12-24,Missioner-hosted visit
+D07260,Officer B (Major gifts),2025-12-24,Educator-led session
 D07278,Officer B (Major gifts),2023-02-22,Call
-D07278,Officer B (Major gifts),2023-03-23,Missioner-hosted visit
+D07278,Officer B (Major gifts),2023-03-23,Educator-led session
 D07278,Officer B (Major gifts),2024-07-11,Personal note
-D07278,Officer B (Major gifts),2024-09-26,Missioner-hosted visit
+D07278,Officer B (Major gifts),2024-09-26,Educator-led session
 D07278,Officer B (Major gifts),2024-11-25,Visit
 D07278,Officer B (Major gifts),2024-12-10,Video call
 D07278,Officer B (Major gifts),2025-07-09,Visit
 D07309,Officer C (Mid-level),2023-01-16,Personal note
-D07309,Officer C (Mid-level),2023-09-12,Missioner-hosted visit
+D07309,Officer C (Mid-level),2023-09-12,Educator-led session
 D07309,Officer C (Mid-level),2024-01-19,Call
 D07309,Officer C (Mid-level),2024-03-13,Call
 D07309,Officer C (Mid-level),2025-05-20,Video call
@@ -2684,23 +2684,23 @@ D07393,Officer A (Major gifts),2024-11-03,Video call
 D07393,Officer A (Major gifts),2025-08-27,Video call
 D07393,Officer A (Major gifts),2025-11-27,Personal note
 D07447,Officer B (Major gifts),2024-10-22,Visit
-D07447,Officer B (Major gifts),2025-09-26,Missioner-hosted visit
+D07447,Officer B (Major gifts),2025-09-26,Educator-led session
 D07551,Officer A (Major gifts),2023-01-16,Call
 D07551,Officer A (Major gifts),2023-04-14,Personal note
-D07551,Officer A (Major gifts),2023-08-13,Missioner-hosted visit
+D07551,Officer A (Major gifts),2023-08-13,Educator-led session
 D07551,Officer A (Major gifts),2024-04-07,Visit
 D07551,Officer A (Major gifts),2024-10-07,Personal note
 D07551,Officer A (Major gifts),2025-02-20,Call
 D07551,Officer A (Major gifts),2025-10-20,Visit
 D07610,Officer C (Mid-level),2023-03-10,Video call
-D07610,Officer C (Mid-level),2023-04-26,Missioner-hosted visit
+D07610,Officer C (Mid-level),2023-04-26,Educator-led session
 D07610,Officer C (Mid-level),2023-12-21,Video call
 D07610,Officer C (Mid-level),2024-02-10,Visit
 D07610,Officer C (Mid-level),2024-05-16,Call
 D07610,Officer C (Mid-level),2024-10-11,Personal note
 D07647,Officer B (Major gifts),2023-01-27,Personal note
 D07647,Officer B (Major gifts),2023-02-05,Video call
-D07647,Officer B (Major gifts),2023-07-21,Missioner-hosted visit
+D07647,Officer B (Major gifts),2023-07-21,Educator-led session
 D07647,Officer B (Major gifts),2024-08-01,Call
 D07647,Officer B (Major gifts),2024-12-11,Call
 D07647,Officer B (Major gifts),2025-02-24,Visit
@@ -2710,13 +2710,13 @@ D07647,Officer B (Major gifts),2025-10-02,Video call
 D07647,Officer B (Major gifts),2025-12-03,Call
 D07679,Officer A (Major gifts),2023-03-25,Personal note
 D07679,Officer A (Major gifts),2023-07-25,Call
-D07679,Officer A (Major gifts),2024-02-20,Missioner-hosted visit
+D07679,Officer A (Major gifts),2024-02-20,Educator-led session
 D07679,Officer A (Major gifts),2024-05-03,Call
-D07687,Officer C (Mid-level),2024-01-25,Missioner-hosted visit
+D07687,Officer C (Mid-level),2024-01-25,Educator-led session
 D07687,Officer C (Mid-level),2024-08-03,Visit
 D07687,Officer C (Mid-level),2024-12-24,Call
 D07687,Officer C (Mid-level),2025-01-07,Visit
-D07687,Officer C (Mid-level),2025-02-06,Missioner-hosted visit
+D07687,Officer C (Mid-level),2025-02-06,Educator-led session
 D07694,Officer B (Major gifts),2023-11-11,Call
 D07694,Officer B (Major gifts),2024-03-08,Visit
 D07694,Officer B (Major gifts),2024-07-03,Visit
@@ -2728,9 +2728,9 @@ D07705,Officer C (Mid-level),2025-04-06,Visit
 D07705,Officer C (Mid-level),2025-12-25,Personal note
 D07716,Officer B (Major gifts),2023-06-22,Visit
 D07716,Officer B (Major gifts),2023-07-08,Personal note
-D07716,Officer B (Major gifts),2024-03-25,Missioner-hosted visit
+D07716,Officer B (Major gifts),2024-03-25,Educator-led session
 D07716,Officer B (Major gifts),2024-09-16,Call
-D07793,Officer C (Mid-level),2023-03-22,Missioner-hosted visit
+D07793,Officer C (Mid-level),2023-03-22,Educator-led session
 D07793,Officer C (Mid-level),2023-06-04,Call
 D07793,Officer C (Mid-level),2023-06-12,Visit
 D07793,Officer C (Mid-level),2023-08-07,Visit
@@ -2744,7 +2744,7 @@ D07871,Officer C (Mid-level),2023-09-06,Call
 D08029,Officer B (Major gifts),2023-07-20,Call
 D08029,Officer B (Major gifts),2023-08-22,Call
 D08029,Officer B (Major gifts),2024-01-09,Video call
-D08029,Officer B (Major gifts),2025-04-18,Missioner-hosted visit
+D08029,Officer B (Major gifts),2025-04-18,Educator-led session
 D08029,Officer B (Major gifts),2025-11-09,Call
 D08047,Officer A (Major gifts),2023-06-14,Call
 D08047,Officer A (Major gifts),2023-09-27,Call
@@ -2756,7 +2756,7 @@ D08065,Officer A (Major gifts),2023-12-08,Visit
 D08065,Officer A (Major gifts),2024-07-11,Visit
 D08065,Officer A (Major gifts),2024-12-10,Visit
 D08065,Officer A (Major gifts),2025-05-08,Call
-D08065,Officer A (Major gifts),2025-05-12,Missioner-hosted visit
+D08065,Officer A (Major gifts),2025-05-12,Educator-led session
 D08065,Officer A (Major gifts),2025-11-02,Visit
 D08194,Officer B (Major gifts),2023-05-02,Video call
 D08194,Officer B (Major gifts),2023-07-11,Personal note
@@ -2767,19 +2767,19 @@ D08194,Officer B (Major gifts),2024-04-07,Video call
 D08194,Officer B (Major gifts),2024-10-04,Visit
 D08194,Officer B (Major gifts),2025-06-25,Visit
 D08194,Officer B (Major gifts),2025-08-16,Visit
-D08194,Officer B (Major gifts),2025-11-27,Missioner-hosted visit
+D08194,Officer B (Major gifts),2025-11-27,Educator-led session
 D08239,Officer A (Major gifts),2023-08-03,Call
 D08244,Officer A (Major gifts),2023-04-16,Visit
-D08244,Officer A (Major gifts),2023-05-03,Missioner-hosted visit
+D08244,Officer A (Major gifts),2023-05-03,Educator-led session
 D08244,Officer A (Major gifts),2023-11-21,Call
 D08244,Officer A (Major gifts),2024-02-10,Video call
 D08244,Officer A (Major gifts),2024-10-16,Video call
-D08244,Officer A (Major gifts),2025-01-24,Missioner-hosted visit
-D08244,Officer A (Major gifts),2025-06-19,Missioner-hosted visit
+D08244,Officer A (Major gifts),2025-01-24,Educator-led session
+D08244,Officer A (Major gifts),2025-06-19,Educator-led session
 D08244,Officer A (Major gifts),2025-11-03,Video call
 D08244,Officer A (Major gifts),2025-11-13,Personal note
 D08305,Officer A (Major gifts),2023-12-24,Video call
-D08305,Officer A (Major gifts),2024-07-04,Missioner-hosted visit
+D08305,Officer A (Major gifts),2024-07-04,Educator-led session
 D08305,Officer A (Major gifts),2024-11-09,Call
 D08305,Officer A (Major gifts),2025-05-10,Video call
 D08305,Officer A (Major gifts),2025-12-15,Personal note
@@ -2789,9 +2789,9 @@ D08346,Officer B (Major gifts),2024-03-24,Visit
 D08346,Officer B (Major gifts),2024-11-17,Visit
 D08346,Officer B (Major gifts),2025-04-23,Video call
 D08346,Officer B (Major gifts),2025-07-23,Video call
-D08346,Officer B (Major gifts),2025-08-13,Missioner-hosted visit
+D08346,Officer B (Major gifts),2025-08-13,Educator-led session
 D08497,Officer A (Major gifts),2023-05-18,Video call
-D08497,Officer A (Major gifts),2023-09-23,Missioner-hosted visit
+D08497,Officer A (Major gifts),2023-09-23,Educator-led session
 D08497,Officer A (Major gifts),2023-10-02,Personal note
 D08497,Officer A (Major gifts),2025-03-02,Visit
 D08497,Officer A (Major gifts),2025-11-20,Personal note
@@ -2801,7 +2801,7 @@ D08499,Officer C (Mid-level),2024-01-03,Personal note
 D08499,Officer C (Mid-level),2024-03-02,Personal note
 D08499,Officer C (Mid-level),2024-09-06,Visit
 D08499,Officer C (Mid-level),2024-10-10,Call
-D08499,Officer C (Mid-level),2025-01-17,Missioner-hosted visit
+D08499,Officer C (Mid-level),2025-01-17,Educator-led session
 D08499,Officer C (Mid-level),2025-05-15,Visit
 D08499,Officer C (Mid-level),2025-06-21,Personal note
 D08499,Officer C (Mid-level),2025-10-03,Visit
@@ -2810,15 +2810,15 @@ D08557,Officer A (Major gifts),2023-04-15,Call
 D08557,Officer A (Major gifts),2023-05-19,Visit
 D08557,Officer A (Major gifts),2023-06-18,Personal note
 D08557,Officer A (Major gifts),2023-12-23,Visit
-D08557,Officer A (Major gifts),2024-10-09,Missioner-hosted visit
-D08557,Officer A (Major gifts),2025-03-09,Missioner-hosted visit
+D08557,Officer A (Major gifts),2024-10-09,Educator-led session
+D08557,Officer A (Major gifts),2025-03-09,Educator-led session
 D08563,Officer B (Major gifts),2023-01-10,Call
 D08563,Officer B (Major gifts),2023-03-03,Video call
 D08563,Officer B (Major gifts),2024-04-07,Video call
 D08563,Officer B (Major gifts),2024-06-22,Call
-D08563,Officer B (Major gifts),2024-11-17,Missioner-hosted visit
+D08563,Officer B (Major gifts),2024-11-17,Educator-led session
 D08563,Officer B (Major gifts),2025-01-05,Visit
-D08563,Officer B (Major gifts),2025-07-12,Missioner-hosted visit
+D08563,Officer B (Major gifts),2025-07-12,Educator-led session
 D08563,Officer B (Major gifts),2025-08-02,Personal note
 D08618,Officer A (Major gifts),2023-08-16,Call
 D08618,Officer A (Major gifts),2023-09-25,Visit
@@ -2830,13 +2830,13 @@ D08618,Officer A (Major gifts),2025-01-16,Call
 D08618,Officer A (Major gifts),2025-07-13,Personal note
 D08618,Officer A (Major gifts),2025-08-22,Video call
 D08642,Officer B (Major gifts),2023-05-01,Visit
-D08642,Officer B (Major gifts),2023-07-03,Missioner-hosted visit
+D08642,Officer B (Major gifts),2023-07-03,Educator-led session
 D08642,Officer B (Major gifts),2023-07-23,Call
 D08642,Officer B (Major gifts),2023-10-20,Call
 D08642,Officer B (Major gifts),2023-12-17,Visit
 D08642,Officer B (Major gifts),2024-03-19,Personal note
 D08642,Officer B (Major gifts),2024-05-07,Video call
-D08642,Officer B (Major gifts),2025-04-25,Missioner-hosted visit
+D08642,Officer B (Major gifts),2025-04-25,Educator-led session
 D08642,Officer B (Major gifts),2025-06-11,Personal note
 D08642,Officer B (Major gifts),2025-07-04,Call
 D08791,Officer B (Major gifts),2024-01-11,Video call
@@ -2846,7 +2846,7 @@ D08791,Officer B (Major gifts),2025-06-03,Call
 D08791,Officer B (Major gifts),2025-07-14,Visit
 D08791,Officer B (Major gifts),2025-12-27,Personal note
 D08796,Officer B (Major gifts),2023-02-05,Visit
-D08796,Officer B (Major gifts),2023-06-08,Missioner-hosted visit
+D08796,Officer B (Major gifts),2023-06-08,Educator-led session
 D08796,Officer B (Major gifts),2024-03-22,Call
 D08796,Officer B (Major gifts),2024-05-23,Visit
 D08796,Officer B (Major gifts),2024-08-12,Call

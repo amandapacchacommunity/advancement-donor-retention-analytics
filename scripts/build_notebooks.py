@@ -42,9 +42,9 @@ nb1 = [
     md("""
 # 01 · Data validation and preparation
 
-**Scenario.** This notebook uses synthetic data for a fictional, unnamed Catholic lay mission organization with about $5M in annual revenue.
-Its lay missioners serve in Africa, South America, Asia and North America. From FY2021 to FY2025 it moved from print-magazine fundraising
-to web and email appeals, donor relationships with individual missioners, and family referrals across generations.
+**Scenario.** This notebook uses synthetic data for a fictional, unnamed human rights education nonprofit with about $5M in annual revenue.
+Its field educators run human rights awareness workshops in Africa, South America, Asia and North America. From FY2021 to FY2025 it moved from print-magazine fundraising
+to web and email appeals, donor relationships with individual field educators, and family referrals across generations.
 
 **Why synthetic?** Using synthetic data keeps every donor's information private. The data comes from `scripts/generate_synthetic_data.py`
 (random seed 2025), and each assumption in that script is documented on the project site.
@@ -58,9 +58,9 @@ gifts = pd.read_csv(RAW + "gifts.csv", parse_dates=["gift_date"])
 pledges = pd.read_csv(RAW + "pledges.csv")
 contacts = pd.read_csv(RAW + "officer_contacts.csv")
 org = pd.read_csv(RAW + "org_revenue.csv")
-missioners = pd.read_csv(RAW + "missioners.csv")
+educators = pd.read_csv(RAW + "educators.csv")
 for name, df in [("donors", donors), ("gifts", gifts), ("pledges", pledges), ("contacts", contacts),
-                 ("org_revenue", org), ("missioners", missioners)]:
+                 ("org_revenue", org), ("educators", educators)]:
     print(f"{name:12s} {df.shape[0]:>7,} rows  {df.shape[1]:>3} columns")
 '''),
     md("## Structure and keys"),
@@ -84,7 +84,7 @@ checks = {
 pd.Series(checks, name="passed").to_frame()
 '''),
     code('''
-# Missing values: blanks are expected for optional attributes (e.g., employer, missioner_region)
+# Missing values: blanks are expected for optional attributes (e.g., employer, educator_region)
 donors.isna().mean().mul(100).round(1).sort_values(ascending=False).to_frame("% blank")
 '''),
     md("## Sample records"),
@@ -141,9 +141,9 @@ ch = pd.read_csv(P + "revenue_by_appeal_channel.csv", index_col=0)
 plt.ylabel("$M"); plt.title("Revenue by appeal channel"); plt.legend(bbox_to_anchor=(1, 1)); plt.show()
 (ch / 1000).round(0)
 '''),
-    md("## 4. Mission Partners by region and intergenerational referrals"),
+    md("## 4. Educator Partners by region and intergenerational referrals"),
     code('''
-display(pd.read_csv(P + "mission_partners_by_region.csv"))
+display(pd.read_csv(P + "educator_partners_by_region.csv"))
 ref = pd.read_csv(P + "intergenerational_referrals.csv").set_index("fiscal_year")
 ref
 '''),
@@ -164,11 +164,11 @@ pd.read_csv(P + "matching_eligibility_by_source.csv")
     md("""
 ## Findings
 
-1. **Relationships retain donors better than publications.** Mission Partners kept giving at about 73%, compared with about 61% for other donors.
+1. **Relationships retain donors better than publications.** Educator Partners kept giving at about 73%, compared with about 61% for other donors.
 2. **Family referrals are now the best source of new donors.** About 85% of them gave again, and they are making family pledges on behalf of parents and grandparents.
 3. **Matching gifts are under-claimed.** In FY2025 about $427K in available matches went unclaimed. Referral donors, who are still working, account for most of the eligible money.
 4. **Many top donors have no gift officer.** Only about 39% of donors giving $2.5K+ are in a portfolio. Donors who were contacted retained about 14 points better.
-5. **First-year retention, now 40%, is the number to watch.** Moving new donors into monthly giving or a missioner connection is the main way to raise it.
+5. **First-year retention, now 40%, is the number to watch.** Moving new donors into monthly giving or an Educator Partner connection is the main way to raise it.
 
 *All effects are assumptions built into the synthetic data. The notebook shows how to detect and size them; it does not show that they exist in real data.*
 """),

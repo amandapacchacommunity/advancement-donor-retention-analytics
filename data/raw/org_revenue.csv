@@ -2,35 +2,35 @@ fiscal_year,revenue_line,amount,source
 2021,Individual gifts (incl. recurring & pledge payments),3251936.66,gifts.csv
 2021,Bequests,279700.0,gifts.csv
 2021,Corporate matching gifts,12860.0,gifts.csv
-2021,"Foundation, parish & diocesan grants",720000.0,org budget (synthetic)
+2021,Foundation & institutional grants,720000.0,org budget (synthetic)
 2021,PPP loan forgiveness (pandemic relief),318000.0,org budget (synthetic)
 2021,Investment & other income,120000.0,org budget (synthetic)
 2021,Events (net),0.0,org budget (synthetic)
 2022,Individual gifts (incl. recurring & pledge payments),2596341.66,gifts.csv
 2022,Bequests,452600.0,gifts.csv
 2022,Corporate matching gifts,13105.0,gifts.csv
-2022,"Foundation, parish & diocesan grants",640000.0,org budget (synthetic)
+2022,Foundation & institutional grants,640000.0,org budget (synthetic)
 2022,PPP loan forgiveness (pandemic relief),0.0,org budget (synthetic)
 2022,Investment & other income,-60000.0,org budget (synthetic)
 2022,Events (net),28000.0,org budget (synthetic)
 2023,Individual gifts (incl. recurring & pledge payments),2819240.01,gifts.csv
 2023,Bequests,1274700.0,gifts.csv
 2023,Corporate matching gifts,42705.0,gifts.csv
-2023,"Foundation, parish & diocesan grants",610000.0,org budget (synthetic)
+2023,Foundation & institutional grants,610000.0,org budget (synthetic)
 2023,PPP loan forgiveness (pandemic relief),0.0,org budget (synthetic)
 2023,Investment & other income,150000.0,org budget (synthetic)
 2023,Events (net),52000.0,org budget (synthetic)
 2024,Individual gifts (incl. recurring & pledge payments),2942085.03,gifts.csv
 2024,Bequests,738800.0,gifts.csv
 2024,Corporate matching gifts,115835.0,gifts.csv
-2024,"Foundation, parish & diocesan grants",625000.0,org budget (synthetic)
+2024,Foundation & institutional grants,625000.0,org budget (synthetic)
 2024,PPP loan forgiveness (pandemic relief),0.0,org budget (synthetic)
 2024,Investment & other income,175000.0,org budget (synthetic)
 2024,Events (net),61000.0,org budget (synthetic)
 2025,Individual gifts (incl. recurring & pledge payments),3254138.36,gifts.csv
 2025,Bequests,793100.0,gifts.csv
 2025,Corporate matching gifts,214160.0,gifts.csv
-2025,"Foundation, parish & diocesan grants",640000.0,org budget (synthetic)
+2025,Foundation & institutional grants,640000.0,org budget (synthetic)
 2025,PPP loan forgiveness (pandemic relief),0.0,org budget (synthetic)
 2025,Investment & other income,165000.0,org budget (synthetic)
 2025,Events (net),66000.0,org budget (synthetic)
