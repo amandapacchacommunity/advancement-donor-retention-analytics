@@ -37,7 +37,7 @@ The site ends with **findings and recommendations**, and the **Methods** section
 ```
 index.html                      GitHub Pages site
 assets/site-data.js             numbers for the site's charts (generated, do not edit)
-assets/site.js                  draws the charts and tables; shows data tables if Chart.js cannot load
+assets/site.js                  draws every chart as plain SVG (no chart library) with tooltips and data tables
 scripts/generate_synthetic_data.py   simulates the donor file year by year (seed 2025)
 scripts/analyze.py              retention, segmentation, coverage, matching and pledge analysis
 scripts/build_notebooks.py      writes the notebooks

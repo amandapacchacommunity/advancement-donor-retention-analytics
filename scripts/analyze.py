@@ -305,6 +305,93 @@ print_share = {y: pct(rev_chan.loc[["Print magazine", "Direct mail"], y].sum(),
                for y in YEARS}
 
 # ---------------------------------------------------------------------------
+# 11. Cohort retention: share of each acquisition-year cohort giving N years later
+# ---------------------------------------------------------------------------
+cohort_rows = []
+for c in [2020] + YEARS:
+    ids = {i for i in givers[c] if first_year[i] == c}
+    row = dict(cohort=c, size=len(ids))
+    for k in range(1, 6):
+        y = c + k
+        row[f"year_{k}"] = pct(len(ids & givers[y]), len(ids)) if y <= 2025 else None
+    cohort_rows.append(row)
+cohorts = pd.DataFrame(cohort_rows)
+cohorts.to_csv(PROC / "cohort_retention.csv", index=False)
+
+# ---------------------------------------------------------------------------
+# 12. Donors gained vs. lost each year (lost = lapsed while living + died)
+# ---------------------------------------------------------------------------
+flow_rows = []
+for y in YEARS:
+    prev_all = givers[y - 1]
+    died = {i for i in prev_all if deceased.get(i) == y}
+    living_prev = prev_all - died
+    new_now = {i for i in givers[y] if first_year[i] == y}
+    flow_rows.append(dict(fiscal_year=y, new=len(new_now), reactivated=len(givers[y] - prev_all - new_now),
+                          lapsed=-len(living_prev - givers[y]), died=-len(died),
+                          net_change=len(givers[y]) - len(prev_all)))
+flows = pd.DataFrame(flow_rows)
+flows.to_csv(PROC / "donor_flows.csv", index=False)
+
+# ---------------------------------------------------------------------------
+# 13. Age shift of the active donor base
+# ---------------------------------------------------------------------------
+age_bands = ["Under 40", "40-54", "55-69", "70-84", "85+"]
+
+
+def band_of(a):
+    return "Under 40" if a < 40 else "40-54" if a < 55 else "55-69" if a < 70 else "70-84" if a < 85 else "85+"
+
+
+age_shift = {}
+for y in [2021, 2025]:
+    ages = (y - donors.set_index("donor_id").loc[list(givers[y])].birth_year).map(band_of)
+    age_shift[y] = [pct((ages == b).sum(), len(ages)) for b in age_bands]
+pd.DataFrame(age_shift, index=age_bands).to_csv(PROC / "age_shift.csv")
+
+# ---------------------------------------------------------------------------
+# 14. Revenue bridge FY2021 -> FY2025
+# ---------------------------------------------------------------------------
+bridge_groups = {
+    "Individual gifts": ["Individual gifts (incl. recurring & pledge payments)"],
+    "Bequests": ["Bequests"],
+    "Matching gifts": ["Corporate matching gifts"],
+    "Grants": ["Foundation, parish & diocesan grants"],
+    "PPP relief": ["PPP loan forgiveness (pandemic relief)"],
+    "Investments & events": ["Investment & other income", "Events (net)"],
+}
+bridge = [dict(label="FY2021 revenue", value=round(total_rev[2021]), kind="total")]
+for name, lines in bridge_groups.items():
+    bridge.append(dict(label=name, value=round(rev.loc[lines, 2025].sum() - rev.loc[lines, 2021].sum()), kind="delta"))
+bridge.append(dict(label="FY2025 revenue", value=round(total_rev[2025]), kind="total"))
+pd.DataFrame(bridge).to_csv(PROC / "revenue_bridge_2021_2025.csv", index=False)
+
+# ---------------------------------------------------------------------------
+# 15. Money at stake (uncaptured or at-risk revenue, FY2025)
+# ---------------------------------------------------------------------------
+live_pl = pledges[pledges.status != "Written off"]
+overdue = float((live_pl.amount_due_through_fy2025 - live_pl.amount_paid).clip(lower=0).sum())
+stake = [
+    dict(label="Top donors with no gift officer", value=round(cov["unassigned_qualifying_revenue"] / 2),
+         note=f"Average yearly giving from {len(qual - assigned):,} donors giving $2.5K+ who are not in a portfolio. At risk; not new money."),
+    dict(label="Lapsed last-year donors (LYBUNT)", value=round(lybunt_value),
+         note=f"What {len(lybunt):,} living FY2024 donors gave before skipping FY2025."),
+    dict(label="Unclaimed matching gifts", value=round(unclaimed_2025),
+         note="Eligible FY2025 matches that employers would have paid but no one requested."),
+    dict(label="Overdue pledge payments", value=round(overdue),
+         note="Pledge installments due by the end of FY2025 but not yet paid."),
+]
+pd.DataFrame(stake).to_csv(PROC / "money_at_stake_fy2025.csv", index=False)
+
+pl_risk = []
+for t in ["Family pledge", "Missioner sponsorship", "Major gift pledge"]:
+    s = live_pl[live_pl.pledge_type == t]
+    paid_ = s.amount_paid.sum()
+    due_ = s.amount_due_through_fy2025.sum()
+    pl_risk.append(dict(type=t, paid=round(paid_), overdue=round(max(due_ - paid_, 0)),
+                        not_yet_due=round(s.pledge_amount.sum() - due_)))
+
+# ---------------------------------------------------------------------------
 # Site data
 # ---------------------------------------------------------------------------
 r25 = retention.set_index("fiscal_year").loc[2025]
@@ -373,6 +460,13 @@ site = dict(
     pledges=dict(types=pl.index.tolist(), count=[int(x) for x in pl.pledges], committed=[round(x) for x in pl.committed], paid=[round(x) for x in pl.paid],
                  fulfillment=pl.fulfillment_vs_due.tolist(), outstanding=[round(x) for x in pl.outstanding_balance],
                  status_labels=pledge_status.index.tolist(), status_counts=[int(x) for x in pledge_status]),
+    cohorts=dict(cohort=cohorts.cohort.tolist(), size=cohorts["size"].tolist(),
+                 years=[[cohorts.loc[i, f"year_{k}"] for k in range(1, 6)] for i in cohorts.index]),
+    flows={c: flows[c].tolist() for c in flows.columns},
+    age_shift=dict(bands=age_bands, fy2021=age_shift[2021], fy2025=age_shift[2025]),
+    bridge=bridge,
+    stake=stake,
+    pledge_risk=pl_risk,
 )
 
 
