@@ -1,0 +1,44 @@
+missioner_id,region,country,in_field_fy2021,in_field_fy2022,in_field_fy2023,in_field_fy2024,in_field_fy2025
+M01,Africa,Kenya,True,True,True,True,True
+M02,Africa,Tanzania,True,True,True,True,True
+M03,Africa,Kenya,True,True,True,True,True
+M04,Africa,Tanzania,True,True,True,True,True
+M05,Africa,Kenya,True,True,True,True,True
+M06,Africa,Tanzania,True,True,True,True,True
+M07,Africa,Kenya,True,True,True,True,True
+M08,Africa,Tanzania,False,True,True,True,True
+M09,Africa,Kenya,False,True,True,True,True
+M10,Africa,Tanzania,False,True,True,True,True
+M11,Africa,Kenya,False,False,True,True,True
+M12,Africa,Tanzania,False,False,True,True,True
+M13,Africa,Kenya,False,False,True,True,True
+M14,Africa,Tanzania,False,False,False,True,True
+M15,South America,Bolivia,True,True,True,True,True
+M16,South America,Brazil,True,True,True,True,True
+M17,South America,Bolivia,True,True,True,True,True
+M18,South America,Brazil,True,True,True,True,True
+M19,South America,Bolivia,True,True,True,True,True
+M20,South America,Brazil,True,True,True,True,True
+M21,South America,Bolivia,True,True,True,True,True
+M22,South America,Brazil,False,True,True,True,True
+M23,South America,Bolivia,False,True,True,True,True
+M24,South America,Brazil,False,False,True,True,True
+M25,South America,Bolivia,False,False,True,True,True
+M26,South America,Brazil,False,False,False,True,True
+M27,Asia,Cambodia,True,True,True,True,True
+M28,Asia,Cambodia,True,True,True,True,True
+M29,Asia,Cambodia,True,True,True,True,True
+M30,Asia,Cambodia,False,True,True,True,True
+M31,Asia,Cambodia,False,True,True,True,True
+M32,Asia,Cambodia,False,False,True,True,True
+M33,Asia,Cambodia,False,False,True,True,True
+M34,Asia,Cambodia,False,False,False,True,True
+M35,North America,U.S.-Mexico border,True,True,True,True,True
+M36,North America,U.S.-Mexico border,True,True,True,True,True
+M37,North America,U.S.-Mexico border,True,True,True,True,True
+M38,North America,U.S.-Mexico border,True,True,True,True,True
+M39,North America,U.S.-Mexico border,True,True,True,True,True
+M40,North America,U.S.-Mexico border,True,True,True,True,True
+M41,North America,U.S.-Mexico border,True,True,True,True,True
+M42,North America,U.S.-Mexico border,False,True,True,True,True
+M43,North America,U.S.-Mexico border,False,False,False,False,True
