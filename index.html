@@ -5,149 +5,227 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Advancement Portfolio and Donor Retention Analysis, FY2021–FY2025</title>
   <meta name="description" content="Synthetic donor retention, segmentation, portfolio coverage and matching-gift analysis for a $5M lay mission organization moving from print to relationship-based fundraising after the pandemic." />
-  <!-- Chart.js is pinned to a version so the charts do not break when the library updates. -->
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
   <script src="assets/site-data.js" defer></script>
   <script src="assets/site.js" defer></script>
   <style>
     :root {
-      --bg: #f7f8fb; --card: #ffffff; --text: #1f2937; --muted: #5b6472; --accent: #2563eb;
-      --border: #e5e7eb; --green: #15803d; --red: #b91c1c; --navy: #1d3557;
+      --page: #ded0c8;       /* greige from the artwork */
+      --paper: #ece3dc;
+      --ink: #1d0b0e;
+      --muted: #5e4744;
+      --line: #c9b8ae;
+      --red: #ef371d;
+      --red-text: #b3190d;
+      --pink: #e070b8;
+      --amber: #cf8f2c;
+      --cream: #f3e9b8;
+      --panel: #1d0b0e;
+      --panel-muted: #c4aaa3;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    .hero { background: linear-gradient(135deg, #1d4ed8, #0f172a); color: white; padding: 64px 20px 48px; }
-    .wrap { max-width: 1100px; margin: 0 auto; }
-    h1, h2, h3 { margin: 0 0 12px; line-height: 1.25; }
-    h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
-    h2 { font-size: 1.5rem; margin-bottom: 8px; }
-    h3 { font-size: 1.1rem; }
+    body { margin: 0; font-family: Inter, "Helvetica Neue", Arial, sans-serif; background: var(--page); color: var(--ink); line-height: 1.6; }
+    h1, h2, h3 { margin: 0 0 10px; line-height: 1.15; letter-spacing: -0.01em; }
+    h1 { font-size: clamp(2rem, 5.2vw, 3.4rem); font-weight: 800; letter-spacing: -0.03em; }
+    h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); font-weight: 800; letter-spacing: -0.02em; }
+    h3 { font-size: 1.05rem; font-weight: 700; }
     p { margin: 0 0 14px; }
-    .sub { font-size: 1.1rem; max-width: 780px; color: rgba(255,255,255,.92); }
-    .eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; color: #bfdbfe; margin-bottom: 8px; }
-    .btn { display: inline-block; margin: 12px 10px 0 0; background: white; color: #1d4ed8; text-decoration: none; font-weight: 700; padding: 11px 16px; border-radius: 12px; }
-    .btn.ghost { background: transparent; color: white; border: 1px solid rgba(255,255,255,.6); }
-    nav.toc { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--border); backdrop-filter: blur(6px); }
-    nav.toc .wrap { display: flex; gap: 4px; overflow-x: auto; padding: 8px 20px; white-space: nowrap; }
-    nav.toc a { color: var(--navy); text-decoration: none; font-size: .9rem; padding: 6px 10px; border-radius: 8px; }
-    nav.toc a:hover { background: #eff6ff; }
-    .section { padding: 36px 20px; }
-    .lede { color: var(--muted); max-width: 820px; margin-bottom: 20px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
-    .card, .chart-card, .table-card, .metric-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; box-shadow: 0 8px 24px rgba(15,23,42,.05); }
+    a { color: var(--red-text); }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+    /* ---------- hero ---------- */
+    .hero { position: relative; overflow: hidden; background: var(--ink); color: var(--cream); padding: 72px 0 64px; }
+    .hero .art { position: absolute; right: -40px; top: -30px; width: min(620px, 70vw); height: 130%; pointer-events: none; }
+    .hero .wrap { position: relative; }
+    .hero-copy { max-width: 640px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 700; color: #fb699a; margin-bottom: 12px; }
+    .sub { font-size: 1.08rem; color: rgba(243,233,184,.9); max-width: 600px; }
+    .btn { display: inline-block; margin: 14px 10px 0 0; background: var(--cream); color: var(--ink); text-decoration: none; font-weight: 700; padding: 11px 18px; border-radius: 999px; }
+    .btn.ghost { background: transparent; color: var(--cream); border: 1.5px solid rgba(243,233,184,.55); }
+    .hero-stat { margin-top: 34px; display: inline-block; background: rgba(29,11,14,.78); border: 1px solid rgba(243,233,184,.18); border-radius: 18px; padding: 16px 20px; backdrop-filter: blur(4px); }
+    .hero-stat b { display: block; font-size: clamp(2rem, 6vw, 3rem); line-height: 1; color: var(--cream); letter-spacing: -0.03em; }
+    .hero-stat span { font-size: .92rem; color: var(--panel-muted); }
+    @media (max-width: 760px) { .hero .art { opacity: .32; width: 120vw; right: -40vw; } }
+
+    nav.toc { position: sticky; top: 0; z-index: 10; background: rgba(222,208,200,.94); border-bottom: 1px solid var(--line); backdrop-filter: blur(8px); }
+    nav.toc .wrap { display: flex; gap: 2px; overflow-x: auto; padding-top: 8px; padding-bottom: 8px; white-space: nowrap; scrollbar-width: none; }
+    nav.toc a { color: var(--ink); text-decoration: none; font-size: .88rem; font-weight: 600; padding: 6px 11px; border-radius: 999px; }
+    nav.toc a:hover { background: var(--ink); color: var(--cream); }
+
+    .section { padding: 44px 0; }
+    .lede { color: var(--muted); max-width: 820px; margin-bottom: 22px; font-size: 1.02rem; }
+    .note { background: var(--paper); border-left: 4px solid var(--red); border-radius: 0 14px 14px 0; padding: 16px 20px; font-size: .95rem; }
+
+    /* ---------- KPI tiles ---------- */
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 14px; margin: 20px 0 26px; }
+    .kpi { background: var(--paper); border-radius: 16px; padding: 16px 18px; }
+    .kpi .label { font-size: .86rem; color: var(--muted); font-weight: 600; }
+    .kpi .value { font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; margin: 4px 0; }
+    .kpi .sub2 { font-size: .85rem; color: var(--muted); }
+    .up { color: #13723a; font-weight: 700; }
+    .down { color: var(--red-text); font-weight: 700; }
+
+    /* ---------- chart panels ---------- */
+    .viz-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 500px), 1fr)); gap: 18px; }
+    .viz { margin: 0; background: var(--panel); color: var(--cream); border-radius: 20px; padding: 22px 22px 18px; box-shadow: 0 18px 40px rgba(29,11,14,.18); min-width: 0; }
+    .viz.wide { grid-column: 1 / -1; }
+    .viz .kicker { font-size: .74rem; text-transform: uppercase; letter-spacing: .12em; color: #fb699a; font-weight: 700; margin-bottom: 6px; }
+    .viz h3 { font-size: 1.22rem; color: var(--cream); margin-bottom: 4px; }
+    .viz .dek { color: var(--panel-muted); font-size: .92rem; margin-bottom: 10px; }
+    .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .84rem; color: var(--cream); margin: 4px 0 10px; min-height: 4px; }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+    .legend .ramp { gap: 0; padding-right: 6px; }
+    .legend .ramp i { width: 22px; border-radius: 0; margin: 0 1px; }
+    .plot { width: 100%; min-height: 60px; }
+    .plot svg { display: block; overflow: visible; }
+    .plot .hit { cursor: crosshair; }
+    .viz .takeaway { color: var(--cream); font-size: .93rem; margin: 12px 0 0; padding-top: 12px; border-top: 1px solid rgba(243,233,184,.14); }
+    .viz .takeaway b { color: #fb699a; }
+    .viz details { margin-top: 10px; font-size: .86rem; }
+    .viz summary { cursor: pointer; color: var(--panel-muted); font-weight: 600; }
+    .viz table { color: var(--cream); }
+    .viz th { color: var(--panel-muted); }
+    .viz td, .viz th { border-bottom-color: rgba(243,233,184,.12); }
+    .chart-error { color: var(--panel-muted); font-style: italic; }
+    .tscroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+    th, td { text-align: left; padding: 7px 9px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 700; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    tr.total td { font-weight: 700; }
+    table.heat { border-collapse: separate; border-spacing: 3px; font-size: .95rem; }
+    table.heat th, table.heat td { border: none; padding: 10px 8px; }
+    table.heat td.cell { border-radius: 6px; font-weight: 700; text-align: center; cursor: crosshair; }
+    table.heat td.empty { text-align: center; color: rgba(243,233,184,.25); }
+    .tip { position: fixed; z-index: 50; pointer-events: none; opacity: 0; transition: opacity .12s; max-width: 280px; background: var(--cream); color: var(--ink); border-radius: 10px; padding: 9px 12px; font-size: .84rem; line-height: 1.45; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+    .tip i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; outline: 1px solid rgba(29,11,14,.25); }
+
+    /* ---------- light cards & text blocks ---------- */
+    .card { background: var(--paper); border-radius: 18px; padding: 20px 22px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
     .muted { color: var(--muted); }
     ul, ol { margin: 8px 0 0 20px; padding: 0; }
     li { margin-bottom: 6px; }
-    .note { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 14px; padding: 16px 18px; }
-    .note.warn { background: #fffbeb; border-color: #fde68a; }
-    .dashboard { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin: 20px 0; }
-    .metric-label { font-size: .92rem; color: var(--muted); margin-bottom: 6px; }
-    .metric-value { font-size: 1.9rem; font-weight: 700; color: var(--navy); line-height: 1.2; }
-    .metric-sub { margin-top: 6px; font-size: .88rem; color: var(--muted); }
-    .up { color: var(--green); font-weight: 700; }
-    .down { color: var(--red); font-weight: 700; }
-    .chart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 20px; margin-top: 16px; }
-    .chart-box { position: relative; height: 300px; }
-    .chart-card .takeaway { margin: 12px 0 0; font-size: .95rem; }
-    .chart-card details { margin-top: 10px; font-size: .9rem; }
-    .chart-card summary { cursor: pointer; color: var(--accent); }
-    .chart-fallback { display: none; color: var(--muted); font-size: .9rem; }
-    .no-charts .chart-box { display: none; }
-    .no-charts .chart-fallback { display: block; }
-    .table-card { margin-top: 20px; overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; font-size: .93rem; }
-    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
-    th { color: var(--muted); font-weight: 700; }
-    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
-    .timeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-top: 16px; }
-    .tl { border-top: 4px solid var(--accent); }
-    .tl .yr { font-weight: 700; color: var(--accent); }
-    .tl ul { font-size: .92rem; }
-    .findings ol > li { margin-bottom: 14px; }
-    .findings strong { color: var(--navy); }
-    .pill { display: inline-block; background: #dbeafe; color: #1d4ed8; padding: 5px 10px; border-radius: 999px; font-size: .85rem; margin: 4px 6px 0 0; }
-    code { background: #f1f5f9; padding: 1px 5px; border-radius: 5px; font-size: .9em; }
-    .footer { padding: 28px 20px 50px; color: var(--muted); text-align: center; }
+    .timeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    .tl { background: var(--paper); border-radius: 16px; padding: 16px 18px; border-top: 5px solid var(--red); }
+    .tl:nth-child(2) { border-top-color: #8c1a14; } .tl:nth-child(3) { border-top-color: var(--pink); }
+    .tl:nth-child(4) { border-top-color: var(--amber); } .tl:nth-child(5) { border-top-color: var(--ink); }
+    .tl .yr { font-weight: 800; margin-bottom: 4px; }
+    .tl ul { font-size: .9rem; margin-left: 16px; }
+    .findings ol { counter-reset: f; list-style: none; margin: 0; }
+    .findings ol > li { counter-increment: f; position: relative; padding: 18px 20px 18px 64px; background: var(--paper); border-radius: 16px; margin-bottom: 12px; }
+    .findings ol > li::before { content: counter(f); position: absolute; left: 18px; top: 16px; width: 32px; height: 32px; border-radius: 50%; background: var(--ink); color: var(--cream); font-weight: 800; display: grid; place-items: center; }
+    .findings strong { display: block; font-size: 1.06rem; margin-bottom: 4px; }
+    .findings em { font-style: normal; font-weight: 700; color: var(--red-text); }
+    .table-card { background: var(--paper); border-radius: 18px; padding: 18px 20px; overflow-x: auto; min-width: 0; }
+    .pill { display: inline-block; background: var(--ink); color: var(--cream); padding: 4px 11px; border-radius: 999px; font-size: .82rem; margin: 6px 6px 0 0; }
+    code { background: rgba(29,11,14,.08); padding: 1px 5px; border-radius: 5px; font-size: .88em; }
+    .footer { padding: 30px 0 50px; color: var(--muted); text-align: center; font-size: .9rem; }
   </style>
 </head>
 <body>
   <header class="hero">
+    <svg class="art" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="drip" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0e010f"/><stop offset=".22" stop-color="#6d1812"/><stop offset=".5" stop-color="#cd2214"/>
+          <stop offset=".74" stop-color="#fb699a"/><stop offset=".92" stop-color="#f2acde"/><stop offset="1" stop-color="#f3e9b8"/>
+        </linearGradient>
+        <linearGradient id="drip2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#2e1112"/><stop offset=".3" stop-color="#ef371d"/><stop offset=".7" stop-color="#fb699a"/><stop offset="1" stop-color="#f3e9b8"/>
+        </linearGradient>
+      </defs>
+      <g fill="url(#drip2)">
+        <rect x="40" y="-60" width="74" height="360" rx="37"/><rect x="112" y="-90" width="70" height="330" rx="35"/>
+        <rect x="178" y="-40" width="80" height="380" rx="40"/><rect x="254" y="-80" width="72" height="350" rx="36"/>
+        <rect x="322" y="-50" width="78" height="370" rx="39"/><rect x="396" y="-90" width="70" height="340" rx="35"/>
+        <rect x="462" y="-60" width="80" height="365" rx="40"/><rect x="538" y="-80" width="74" height="350" rx="37"/>
+      </g>
+      <g fill="url(#drip)">
+        <rect x="10" y="250" width="80" height="470" rx="40"/><rect x="84" y="290" width="72" height="440" rx="36"/>
+        <rect x="150" y="240" width="84" height="480" rx="42"/><rect x="228" y="300" width="70" height="420" rx="35"/>
+        <rect x="292" y="260" width="82" height="460" rx="41"/><rect x="368" y="285" width="72" height="440" rx="36"/>
+        <rect x="434" y="250" width="84" height="470" rx="42"/><rect x="512" y="290" width="76" height="430" rx="38"/>
+      </g>
+    </svg>
     <div class="wrap">
-      <div class="eyebrow">Synthetic case study · FY2021–FY2025</div>
-      <h1>Advancement Portfolio and Donor Retention Analysis</h1>
-      <p class="sub">
-        How a $5M Catholic lay mission organization kept its donors after the pandemic, moving from a print magazine
-        to web and email appeals, donor relationships with lay missioners serving overseas, and family referrals across generations.
-        This page measures donor retention, segments the donor base, checks how many top donors are assigned to gift officers, and finds untapped matching gifts.
-      </p>
-      <a class="btn" href="https://github.com/amandapacchacommunity/advancement-donor-retention-analytics" target="_blank" rel="noreferrer">View GitHub Repository</a>
-      <a class="btn ghost" href="#findings">Jump to findings</a>
+      <div class="hero-copy">
+        <div class="eyebrow">Synthetic case study · FY2021–FY2025</div>
+        <h1>Advancement Portfolio and Donor Retention Analysis</h1>
+        <p class="sub">
+          This case study follows a $5M Catholic lay mission organization through the pandemic. It moved from fundraising through a print magazine to
+          web and email appeals, donor relationships with its lay missioners, and family referrals that carry giving from one generation to the next.
+          The analysis measures donor retention, segments the donor base, checks which top donors have a gift officer, and finds unclaimed matching gifts.
+        </p>
+        <a class="btn" href="#stakes">See what's at stake</a>
+        <a class="btn ghost" href="https://github.com/amandapacchacommunity/advancement-donor-retention-analytics" target="_blank" rel="noreferrer">GitHub repository</a>
+        <div class="hero-stat"><b data-stake-total>$2.13M</b><span>in FY2025 revenue that is unclaimed or at risk</span></div>
+      </div>
     </div>
   </header>
 
   <nav class="toc" aria-label="Sections">
     <div class="wrap">
-      <a href="#dashboard">Dashboard</a><a href="#pandemic">Pandemic context</a><a href="#retention">Retention</a>
+      <a href="#stakes">At stake</a><a href="#pandemic">Pandemic</a><a href="#retention">Retention</a>
       <a href="#channels">Print to digital</a><a href="#relationships">Missioners &amp; families</a><a href="#matching">Matching gifts</a>
-      <a href="#segments">Segments</a><a href="#portfolio">Portfolio coverage</a><a href="#pledges">Pledges</a>
+      <a href="#segments">Segments</a><a href="#portfolio">Portfolio</a><a href="#pledges">Pledges</a>
       <a href="#findings">Findings</a><a href="#methods">Methods</a>
     </div>
   </nav>
 
   <main>
-    <section class="section" id="about">
+    <section class="section" id="about" style="padding-bottom:0">
       <div class="wrap">
         <div class="note">
           <strong>About the data.</strong> Every record is synthetic so that no donor's privacy is exposed. The organization is fictional and unnamed,
           and it is modeled on the size and structure of a U.S. Catholic lay mission organization. The data has 12,925 donor records, 70,631 gifts, 332 pledges,
-          2,851 gift-officer contacts and 43 missioners, generated by a reproducible script (random seed 2025).
-          Each effect described below, such as the higher retention of donors connected to a missioner, is a modeling assumption written into that script.
-          The analysis shows how a real team would detect and size each effect; it is not evidence that the effects exist.
-          <a href="#methods">See methods and assumptions.</a>
+          2,851 gift-officer contacts and 43 missioners, generated by a reproducible script. The effects shown, such as higher retention for donors connected to a missioner,
+          are assumptions written into that script. The analysis shows how to detect and size each effect; it is not evidence that the effects exist. <a href="#methods">See methods and assumptions.</a>
         </div>
       </div>
     </section>
 
-    <!-- ===================== DASHBOARD ===================== -->
-    <section class="section" id="dashboard">
+    <!-- ===================== AT STAKE ===================== -->
+    <section class="section" id="stakes">
       <div class="wrap">
-        <h2>Executive Dashboard, FY2025</h2>
-        <p class="lede">Fiscal years run January–December. FY2020 is used only as the baseline for measuring FY2021 retention.</p>
-        <div class="dashboard">
-          <div class="metric-card"><div class="metric-label">Total revenue</div><div class="metric-value" data-k="kpis.total_revenue_2025" data-f="money"></div>
-            <div class="metric-sub">FY2021: <span data-k="kpis.total_revenue_2021" data-f="money"></span>; low point of $3.67M in FY2022</div></div>
-          <div class="metric-card"><div class="metric-label">Active donors</div><div class="metric-value" data-k="kpis.donors_2025" data-f="int"></div>
-            <div class="metric-sub">FY2020 baseline: <span data-k="kpis.donors_2020" data-f="int"></span>; low of 3,649 in FY2022</div></div>
-          <div class="metric-card"><div class="metric-label">Donor retention</div><div class="metric-value" data-k="kpis.retention_2025" data-f="pct"></div>
-            <div class="metric-sub">Up from 53.6% in FY2022; dollar retention <span data-k="kpis.dollar_retention_2025" data-f="pct"></span></div></div>
-          <div class="metric-card"><div class="metric-label">First-year donor retention</div><div class="metric-value" data-k="kpis.first_year_retention_2025" data-f="pct"></div>
-            <div class="metric-sub"><span class="up">▲</span> from 26.9% in FY2021</div></div>
-          <div class="metric-card"><div class="metric-label">Mission Partner retention</div><div class="metric-value" data-k="kpis.partner_retention" data-f="pct"></div>
-            <div class="metric-sub">vs <span data-k="kpis.nonpartner_retention" data-f="pct"></span> for all other donors (FY2024→FY2025)</div></div>
-          <div class="metric-card"><div class="metric-label">Corporate matching gifts</div><div class="metric-value" data-k="kpis.matching_2025" data-f="money"></div>
-            <div class="metric-sub"><span class="up">▲</span> from <span data-k="kpis.matching_2022" data-f="money"></span> in FY2022</div></div>
-          <div class="metric-card"><div class="metric-label">Pledge fulfillment</div><div class="metric-value" data-k="kpis.pledge_fulfillment" data-f="pct"></div>
-            <div class="metric-sub">Paid ÷ amount due to date; <span data-k="kpis.pledge_outstanding" data-f="money"></span> not yet due or unpaid</div></div>
-          <div class="metric-card"><div class="metric-label">Portfolio coverage</div><div class="metric-value" data-k="kpis.coverage.coverage_rate" data-f="pct"></div>
-            <div class="metric-sub"><span class="down">Gap:</span> share of the 601 donors giving $2.5K+ (FY2024–25) who are assigned to a gift officer</div></div>
+        <h2>Revenue at stake in FY2025</h2>
+        <p class="lede">Fiscal years run January to December. FY2020 is used only as the baseline for measuring FY2021 retention.</p>
+        <div class="kpis">
+          <div class="kpi"><div class="label">Total revenue</div><div class="value" data-k="kpis.total_revenue_2025" data-f="money"></div><div class="sub2">The low point was $3.67M in FY2022</div></div>
+          <div class="kpi"><div class="label">Active donors</div><div class="value" data-k="kpis.donors_2025" data-f="int"></div><div class="sub2">Down from <span data-k="kpis.donors_2020" data-f="int"></span> in FY2020</div></div>
+          <div class="kpi"><div class="label">Donor retention</div><div class="value" data-k="kpis.retention_2025" data-f="pct"></div><div class="sub2"><span class="up">▲</span> from 53.6% in FY2022</div></div>
+          <div class="kpi"><div class="label">First-year donor retention</div><div class="value" data-k="kpis.first_year_retention_2025" data-f="pct"></div><div class="sub2"><span class="up">▲</span> from 26.9% in FY2021</div></div>
+          <div class="kpi"><div class="label">Matching gifts received</div><div class="value" data-k="kpis.matching_2025" data-f="money"></div><div class="sub2">Only <span data-k="kpis.match_capture_2025" data-f="pct"></span> of available matches claimed</div></div>
+          <div class="kpi"><div class="label">Top donors with a gift officer</div><div class="value" data-k="kpis.coverage.coverage_rate" data-f="pct"></div><div class="sub2"><span class="down">Gap:</span> of 601 donors giving $2.5K+</div></div>
         </div>
 
-        <div class="chart-grid">
-          <div class="chart-card">
-            <h3>Where the revenue came from</h3>
-            <div class="chart-box"><canvas id="revenueLines" aria-label="Stacked bar chart of revenue by source, FY2021 to FY2025"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">Individual gifts make up about 63% of revenue. In FY2021, pandemic relief (PPP forgiveness and relief grants) kept revenue up, and bequests from the generation of donors lost during the pandemic peaked in FY2023.</p>
-            <details><summary>View data</summary><div data-table="revenueLines"></div></details>
-          </div>
-          <div class="chart-card">
-            <h3>Missioners in the field</h3>
-            <div class="chart-box"><canvas id="missioners" aria-label="Bar chart of missioners in the field by region and year"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">Only 24 missioners were in the field in FY2021, after repatriations and delayed placements, compared with 43 in FY2025. Fewer missioners meant fewer stories to share, so missioner-linked giving was only $51K in FY2021.</p>
-            <details><summary>View data</summary><div data-table="missioners"></div></details>
-          </div>
+        <div class="viz-grid">
+          <figure class="viz wide">
+            <div class="kicker">The headline</div>
+            <h3><span data-stake-total>$2.13M</span> is unclaimed or at risk, about 41% of the budget</h3>
+            <p class="dek">Four sources of revenue that already exist on the donor file but are not being collected or managed. Hover over or tap a bar for the definition.</p>
+            <div class="legend"></div>
+            <div class="plot" data-chart="stake" data-label="Bar chart of FY2025 revenue that is unclaimed or at risk, by source"></div>
+            <p class="takeaway">Two of these do not depend on finding new donors. <b>Requesting the matches employers would already pay</b> and <b>calling lapsed donors from last year</b> together are worth about $1.1M.</p>
+            <details><summary>View data</summary><div data-table="stake"></div></details>
+          </figure>
+          <figure class="viz">
+            <div class="kicker">Revenue bridge, FY2021 → FY2025</div>
+            <h3>Growth came from bequests and matching gifts; individual giving only got back to where it was</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="bridge" data-label="Waterfall chart from FY2021 to FY2025 revenue"></div>
+            <p class="takeaway">Individual gifts were <b>flat (+$2K)</b> over five years, even though the donor base changed almost completely. Bequests (+$513K) and matching gifts (+$201K) more than replaced the PPP relief (−$318K) that ran out.</p>
+            <details><summary>View data</summary><div data-table="bridge"></div></details>
+          </figure>
+          <figure class="viz">
+            <div class="kicker">Revenue mix</div>
+            <h3>Revenue hit bottom in FY2022 and reached $5.13M in FY2025</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="revenueMix" data-label="Stacked bar chart of revenue by source and year"></div>
+            <p class="takeaway">In FY2021, pandemic relief (PPP forgiveness and relief grants) kept revenue up. Bequests from donors who died during the pandemic peaked at $1.27M in FY2023, as their estates were settled.</p>
+            <details><summary>View data</summary><div data-table="revenueMix"></div></details>
+          </figure>
         </div>
       </div>
     </section>
@@ -155,40 +233,48 @@
     <!-- ===================== PANDEMIC ===================== -->
     <section class="section" id="pandemic">
       <div class="wrap">
-        <h2>Pandemic context: what happened to a $5M mission organization</h2>
-        <p class="lede">
-          This scenario places the organization in the years right after COVID-19. The organization was hit from several directions at once.
-          Its donors were older and depended on mail. Its stories came from missioners who could not travel. Its costs depended on paper and postage.
-        </p>
+        <h2>What the pandemic did to a $5M mission organization</h2>
+        <p class="lede">The organization was hit from several directions at once. Its donors were older and gave by mail. Its stories came from missioners who could not travel. Its costs depended on paper and postage.</p>
         <div class="timeline">
-          <div class="card tl"><div class="yr">FY2021: Shock</div><ul>
-            <li>Missioners in the field fell to 24 because of repatriations and delayed placements.</li>
-            <li>Parish talks and in-person events were cancelled; events brought in $0 net.</li>
-            <li>Mortality was higher in a donor base whose median age was 72 and in which 57% were 70 or older; 374 donors died.</li>
-            <li>PPP loan forgiveness of $318K and relief grants offset lost giving.</li>
-          </ul></div>
-          <div class="card tl"><div class="yr">FY2022: Trough</div><ul>
-            <li>Active donors fell 18% to 3,649, the low point.</li>
+          <div class="tl"><div class="yr">FY2021: Shock</div><ul>
+            <li>Only 24 missioners were in the field after repatriations and delayed placements.</li>
+            <li>Parish talks and events were cancelled; events brought in $0 net.</li>
+            <li>The median donor was 72 years old; 278 of the previous year's donors died.</li>
+            <li>PPP loan forgiveness of $318K and relief grants offset lost giving.</li></ul></div>
+          <div class="tl"><div class="yr">FY2022: Bottom</div><ul>
+            <li>1,968 donors lapsed and active donors fell 18% to 3,649.</li>
             <li>Inflation squeezed mid-level donors, and investments lost money.</li>
-            <li>Paper and postage costs rose, so the magazine was cut to two issues.</li>
-            <li>Total revenue fell to $3.67M.</li>
-          </ul></div>
-          <div class="card tl"><div class="yr">FY2023: Pivot</div><ul>
-            <li>The last print issue went out, and the magazine was replaced by web and email story campaigns.</li>
+            <li>Paper and postage costs rose, so the magazine was cut to two issues.</li></ul></div>
+          <div class="tl"><div class="yr">FY2023: Pivot</div><ul>
+            <li>The last print issue went out; web and email story campaigns replaced it.</li>
             <li>The Mission Partner program launched, connecting each donor with one missioner.</li>
-            <li>Gift-officer portfolios were rebuilt, and outreach to donors' families began.</li>
-            <li>Bequests peaked at $1.27M as estates of donors who died in the pandemic years were settled.</li>
-          </ul></div>
-          <div class="card tl"><div class="yr">FY2024: Rebuild</div><ul>
-            <li>This was the first year with no print magazine.</li>
-            <li>Web and email raised $1.45M, more than direct mail and the magazine combined.</li>
-            <li>Matching-gift outreach, built on employer data from referral donors, raised $116K.</li>
-          </ul></div>
-          <div class="card tl"><div class="yr">FY2025: Recovery</div><ul>
-            <li>Revenue reached $5.13M and active donors rose to 4,025.</li>
-            <li>The donor base got younger: median age fell from 72 to 61, and the share of donors under 55 rose from 13% to 36%.</li>
-            <li>First-year donor retention reached 40%.</li>
-          </ul></div>
+            <li>Gift-officer portfolios were rebuilt, and outreach to donors' families began.</li></ul></div>
+          <div class="tl"><div class="yr">FY2024: Rebuild</div><ul>
+            <li>This was the first year without a magazine.</li>
+            <li>Web and email raised $1.45M.</li>
+            <li>Matching-gift outreach, built on the employers of referral donors, raised $116K.</li></ul></div>
+          <div class="tl"><div class="yr">FY2025: Recovery</div><ul>
+            <li>Revenue reached $5.13M and active donors grew to 4,025.</li>
+            <li>Median donor age fell from 72 to 61.</li>
+            <li>First-year donor retention reached 40%.</li></ul></div>
+        </div>
+        <div class="viz-grid" style="margin-top:18px">
+          <figure class="viz">
+            <div class="kicker">Field presence</div>
+            <h3>Fewer missioners in the field meant fewer stories to tell donors</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="missioners" data-label="Bar chart of missioners in the field by year"></div>
+            <p class="takeaway">With only 24 missioners in the field in FY2021, giving tied to missioner relationships was just <b>$51K</b>. By FY2025, 43 missioners were in the field and that giving reached <b>$729K</b>.</p>
+            <details><summary>View data by region</summary><div data-table="missioners"></div></details>
+          </figure>
+          <figure class="viz">
+            <div class="kicker">Who the donors are</div>
+            <h3>The donor base got 11 years younger in four years</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="ageShift" data-label="Grouped bar chart of donor age distribution, FY2021 vs FY2025"></div>
+            <p class="takeaway">Donors 70 and older fell from <b>57% to 31%</b> of the base. Donors under 55 grew from 13% to 36%. These are mostly family referrals and web donors, and many are still working.</p>
+            <details><summary>View data</summary><div data-table="ageShift"></div></details>
+          </figure>
         </div>
       </div>
     </section>
@@ -197,42 +283,50 @@
     <section class="section" id="retention">
       <div class="wrap">
         <h2>Donor retention</h2>
-        <p class="lede">
-          Retention is the share of the previous year's living donors who gave again. Bequests and corporate matches are left out of donor counts.
-          Donors who died are removed from the denominator, which matters for a base that lost 1,827 donors in five years.
-        </p>
-        <div class="chart-grid">
-          <div class="chart-card">
-            <h3>Retention rate by donor type</h3>
-            <div class="chart-box"><canvas id="retentionRates" aria-label="Line chart of overall, first-year and repeat donor retention"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">Overall retention bottomed out at 53.6% in FY2022 and recovered to 63.1%. Most of the gain came from first-year donors, whose retention rose from 26.9% to 40.1%. Donors who came through missioners and families stay at much higher rates than donors who answered a mailing.</p>
+        <p class="lede">Retention is the share of last year's living donors who gave again this year. Bequests and corporate matches are left out of donor counts, and donors who died are removed from the base.</p>
+        <div class="viz-grid">
+          <figure class="viz wide">
+            <div class="kicker">Donors gained and lost</div>
+            <h3>The organization lost donors faster than it gained them until FY2023</h3>
+            <p class="dek">Bars above zero are donors gained; bars below zero are donors lost. The white bar marks the net change.</p>
+            <div class="legend"></div>
+            <div class="plot" data-chart="flows" data-label="Diverging bar chart of donors gained and lost per year"></div>
+            <p class="takeaway">In FY2022 alone, <b>1,968 donors lapsed</b> and the donor base shrank by 797. Two things turned it around after FY2023: deaths fell back toward normal, and more lapsed donors came back. Only in FY2025 did gains clearly outpace losses (+287).</p>
+            <details><summary>View data</summary><div data-table="flows"></div></details>
+          </figure>
+          <figure class="viz">
+            <div class="kicker">Retention rates</div>
+            <h3>First-year donor retention rose from 27% to 40%</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="retentionRates" data-label="Line chart of retention for all, first-year and repeat donors"></div>
+            <p class="takeaway">Overall retention bottomed out at 53.6% in FY2022. Most of the recovery came from first-year donors. A first-year donor who gives a second gift is the start of a long-term donor.</p>
             <details><summary>View data</summary><div data-table="retentionRates"></div></details>
-          </div>
-          <div class="chart-card">
-            <h3>Where each year's donors came from</h3>
-            <div class="chart-box"><canvas id="donorFlow" aria-label="Stacked bar chart of retained, reactivated and new donors"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">About a third of each year's donors are new, so recovering the donor count depended on keeping them. Lapsed donors who returned rose from 103 to 315 a year after missioner stories resumed.</p>
-            <details><summary>View data</summary><div data-table="donorFlow"></div></details>
-          </div>
-          <div class="chart-card">
-            <h3>Retention by how the donor was acquired (FY2024→FY2025)</h3>
-            <div class="chart-box"><canvas id="retentionAcq" aria-label="Bar chart of retention by acquisition channel"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">Donors referred by family keep giving at 85%, and memorial donors at 69%. Donors acquired through the magazine retain at 73%, but they are long-tenured and aging: they are the largest source of deaths and of future bequests, not of growth.</p>
+          </figure>
+          <figure class="viz">
+            <div class="kicker">Cohorts</div>
+            <h3>Each new group of donors stayed longer than the one before</h3>
+            <p class="dek">The share of each year's new donors who are still giving in later years.</p>
+            <div class="legend"></div>
+            <div class="plot" data-chart="cohorts" data-label="Heatmap of cohort retention by years since first gift"></div>
+            <p class="takeaway">Of donors who started in FY2021, 28% gave in their second year. Of those who started in FY2024, <b>39% did</b>. The FY2023 group was still at 37% in its third year, so the improvement lasts and is not limited to one year.</p>
+          </figure>
+          <figure class="viz wide">
+            <div class="kicker">Where loyal donors come from</div>
+            <h3>Family-referred donors keep giving at 85%; donors acquired at parish events keep giving at 49%</h3>
+            <p class="dek">FY2024 donors who gave again in FY2025, by how each donor was first acquired. The dashed line is the rate for all donors.</p>
+            <div class="legend"></div>
+            <div class="plot" data-chart="retentionAcq" data-label="Bar chart of retention by acquisition channel"></div>
+            <p class="takeaway">Donors acquired through the magazine retain at 73% because they have given for many years. But <b>23% of them died between FY2021 and FY2025</b>, so they are the source of future bequests, not of growth.</p>
             <details><summary>View data</summary><div data-table="retentionAcq"></div></details>
-          </div>
-          <div class="chart-card">
-            <h3>Lapsed donors to win back</h3>
-            <div class="table-wrap">
-              <table>
-                <tr><th>Group</th><th class="num">Donors</th><th>What it means</th></tr>
-                <tr><td>LYBUNT (gave Last Year But Unfortunately Not This year)</td><td class="num" data-k="kpis.lybunt" data-f="int"></td><td>They gave <span data-k="kpis.lybunt_value" data-f="money"></span> in FY2024. These are the cheapest donors to win back; reach them by email or through a missioner in the first quarter.</td></tr>
-                <tr><td>SYBUNT (gave Some Year But Unfortunately Not This year or last; FY2020–FY2023)</td><td class="num" data-k="kpis.sybunt" data-f="int"></td><td>Mostly older donors acquired through the magazine. Send one reactivation mailing with a missioner story, then stop mailing those who don't respond.</td></tr>
-              </table>
-            </div>
-          </div>
+          </figure>
+        </div>
+        <div class="table-card" style="margin-top:18px">
+          <h3>Lapsed donors to win back</h3>
+          <table>
+            <tr><th>Group</th><th class="num">Donors</th><th>What to do</th></tr>
+            <tr><td>LYBUNT (gave Last Year But Unfortunately Not This year)</td><td class="num" data-k="kpis.lybunt" data-f="int"></td><td>They gave <span data-k="kpis.lybunt_value" data-f="money"></span> in FY2024. Reach them by email and with a missioner story in the first quarter; they are the cheapest donors to win back.</td></tr>
+            <tr><td>SYBUNT (gave Some Year But Unfortunately Not This year or last; FY2020–FY2023)</td><td class="num" data-k="kpis.sybunt" data-f="int"></td><td>Mostly older donors acquired through the magazine. Send one reactivation mailing, then stop mailing those who don't respond.</td></tr>
+          </table>
         </div>
       </div>
     </section>
@@ -241,26 +335,24 @@
     <section class="section" id="channels">
       <div class="wrap">
         <h2>From magazine publisher to relationship fundraiser</h2>
-        <p class="lede">
-          Before the pandemic, the organization was mostly a publisher: the print magazine brought in donors and its reply envelope brought in gifts.
-          Between FY2021 and FY2025, gifts tied to print and direct mail fell from 68% to 18% of appeal revenue,
-          while web, email and missioner-relationship gifts rose from 31% to 77%.
-        </p>
-        <div class="chart-grid">
-          <div class="chart-card">
-            <h3>Revenue by the channel that brought in the gift</h3>
-            <div class="chart-box"><canvas id="channelRevenue" aria-label="Stacked bar chart of revenue by appeal channel"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">Magazine revenue went from $1.14M to $0. Web and email (+$535K) and missioner relationships (+$678K) more than replaced it. Gifts managed by gift officers and corporate matches added about another $500K.</p>
-            <details><summary>View data</summary><div data-table="channelRevenue"></div></details>
-          </div>
-          <div class="chart-card">
-            <h3>New donors by acquisition channel</h3>
-            <div class="chart-box"><canvas id="newByAcq" aria-label="Stacked bar chart of new donors by acquisition channel"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">By FY2025, most new donors came through web and email, missioner relationships, or family and memorial referrals. In FY2021, the magazine and direct mail brought in most of them.</p>
-            <details><summary>View data</summary><div data-table="newByAcq"></div></details>
-          </div>
+        <p class="lede">Before the pandemic, the organization was mostly a publisher: the magazine brought in donors, and its reply envelope brought in gifts. In five years, that model disappeared.</p>
+        <div class="viz-grid">
+          <figure class="viz">
+            <div class="kicker">Share of gift revenue by channel</div>
+            <h3>Magazine and direct mail fell from 61% of gift revenue to 12%</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="channelShare" data-label="100 percent stacked area chart of revenue share by channel"></div>
+            <p class="takeaway">Missioners and gift officers grew from <b>3% to 26%</b> of gift revenue, the fastest-growing source. Web and email now bring in more than a third.</p>
+            <details><summary>View data (all channels, $)</summary><div data-table="channelShare"></div></details>
+          </figure>
+          <figure class="viz">
+            <div class="kicker">New donors by acquisition channel</div>
+            <h3>Three in four new donors now come through the web or a relationship</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="newDonors" data-label="Stacked bar chart of new donors by acquisition channel"></div>
+            <p class="takeaway">Missioners, family referrals and memorial gifts went from a quarter of new donors to a third. Those donors also keep giving at the highest rates.</p>
+            <details><summary>View data</summary><div data-table="newDonors"></div></details>
+          </figure>
         </div>
       </div>
     </section>
@@ -269,25 +361,25 @@
     <section class="section" id="relationships">
       <div class="wrap">
         <h2>Missioners and families: the relationships behind the gifts</h2>
-        <p class="lede">
-          Donors now give to support people they know. Mission Partners each follow one lay missioner in Africa, South America, Asia or North America.
-          Families give across generations: a parent or grandparent leaves a bequest, the family makes memorial gifts, and children or grandchildren make pledges on the family's behalf and become donors themselves.
-        </p>
-        <div class="chart-grid">
-          <div class="chart-card">
-            <h3>Active Mission Partners and their giving by region (FY2025)</h3>
-            <div class="chart-box"><canvas id="partnerRegions" aria-label="Bar chart of Mission Partners by region"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">930 active Mission Partners gave about 32% of FY2025 revenue, excluding bequests. Africa and South America have the most missioners and the most partners. Asia has fewer partners, but each one gives the most on average.</p>
+        <p class="lede">Mission Partners each follow one lay missioner in Africa, South America, Asia or North America. Families give across generations: a parent or grandparent leaves a bequest, the family makes memorial gifts, and children or grandchildren make pledges on the family's behalf and become donors themselves.</p>
+        <div class="viz-grid">
+          <figure class="viz">
+            <div class="kicker">Handing giving to the next generation</div>
+            <h3>Next-generation donors now give 70% as much as bequests bring in</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="handoff" data-label="Line chart of bequest revenue and revenue from referred next-generation donors"></div>
+            <p class="takeaway">Bequests are one-time gifts; the children and grandchildren of those donors can give for decades. Giving from referred donors grew <b>4.6×</b>, from $120K to $555K, and their family pledges total $1.22M.</p>
+            <details><summary>View data</summary><div data-table="handoff"></div></details>
+          </figure>
+          <figure class="viz">
+            <div class="kicker">Mission Partners, FY2025</div>
+            <h3>930 Mission Partners gave 32% of FY2025 gift revenue</h3>
+            <p class="dek">Giving by region. Under each region: active partners and giving per partner.</p>
+            <div class="legend"></div>
+            <div class="plot" data-chart="partnerRegions" data-label="Bar chart of Mission Partner giving by region"></div>
+            <p class="takeaway">Mission Partners keep giving at <b>72.5%</b>, compared with 60.6% for other donors. Asia has the fewest partners but the highest giving per partner, so it is the region to grow.</p>
             <details><summary>View data</summary><div data-table="partnerRegions"></div></details>
-          </div>
-          <div class="chart-card">
-            <h3>Donors gained through family connections, and bequest revenue</h3>
-            <div class="chart-box"><canvas id="referrals" aria-label="Bar and line chart of family referrals, memorial donors and bequest revenue"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">The pandemic years brought many memorial gifts (245 new memorial donors in FY2021). After family outreach began in FY2023, those memorial donors were followed by a steady 79 family referrals a year. Gifts from donors who came through family connections rose from $120K to $555K.</p>
-            <details><summary>View data</summary><div data-table="referrals"></div></details>
-          </div>
+          </figure>
         </div>
       </div>
     </section>
@@ -295,28 +387,25 @@
     <!-- ===================== MATCHING ===================== -->
     <section class="section" id="matching">
       <div class="wrap">
-        <h2>Matching gifts: finding corporate money through referral donors' employers</h2>
-        <p class="lede">
-          Donors acquired through the magazine are mostly retired, so their employers were never recorded and matching gifts barely came up.
-          Family and memorial referrals brought in younger donors who are still working, and recording their employers revealed something new.
-          68% of active referral donors are employed, and 44% work for an employer with a matching-gift program, compared with 5% of donors from print and mail.
-          The organization began matching-gift outreach late in FY2023, by adding the employer question to the referral and pledge forms and sending reminders after each gift.
-        </p>
-        <div class="chart-grid">
-          <div class="chart-card">
-            <h3>Matching gifts received vs. available</h3>
-            <div class="chart-box"><canvas id="matchingChart" aria-label="Bar chart of realized and potential matching gifts with capture rate"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">The share of available matches actually claimed rose from 6% to 33%, and matching revenue grew from $13K to $214K. Even so, $427K in eligible FY2025 matches went unclaimed, the single largest untapped source of revenue in the file.</p>
-            <details><summary>View data</summary><div data-table="matchingChart"></div></details>
-          </div>
-          <div class="chart-card">
-            <h3>Share of active donors eligible for an employer match, by donor source</h3>
-            <div class="chart-box"><canvas id="matchElig" aria-label="Bar chart of employment and match eligibility by donor source"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">Referral donors are eight times as likely as donors from print and mail to work for an employer that matches gifts. The largest matches came from healthcare, financial services and technology employers, which are fictional here.</p>
+        <h2>Matching gifts: corporate money found through referral donors' employers</h2>
+        <p class="lede">Donors acquired through the magazine are mostly retired, so their employers were never recorded and matching gifts barely came up. Family and memorial referrals brought in younger donors who are still working. Late in FY2023, the organization started asking for employers on referral and pledge forms and sending a match reminder after each gift.</p>
+        <div class="viz-grid">
+          <figure class="viz">
+            <div class="kicker">Received vs. available</div>
+            <h3>Matching gifts grew 16×, yet two-thirds are still unclaimed</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="matching" data-label="Bullet chart of matching gifts received vs available by year"></div>
+            <p class="takeaway">The share of available matches claimed rose from 6% to 33%. In FY2025, <b>$427K in available matches went unclaimed</b>, more than the organization raises from events and parish appeals combined.</p>
+            <details><summary>View data</summary><div data-table="matching"></div></details>
+          </figure>
+          <figure class="viz">
+            <div class="kicker">Who could be matched</div>
+            <h3>Referral donors are 8× as likely to work for an employer that matches gifts</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="matchElig" data-label="Bar chart of employer data and match eligibility by donor source"></div>
+            <p class="takeaway">44% of active family and memorial referrals work for an employer that matches gifts, compared with 5% of donors from print and mail. <b>Asking every referral donor for their employer is the step that finds this money.</b></p>
             <details><summary>View data</summary><div data-table="matchElig"></div></details>
-          </div>
+          </figure>
         </div>
       </div>
     </section>
@@ -325,16 +414,22 @@
     <section class="section" id="segments">
       <div class="wrap">
         <h2>Donor segmentation (FY2025)</h2>
-        <p class="lede">Each donor is placed in the first segment that fits, in table order. The retention column is the share of donors in that segment in FY2024 who gave again in FY2025.</p>
-        <div class="table-card">
-          <table id="segTable">
-            <thead><tr><th>Segment</th><th class="num">Donors</th><th class="num">% of donors</th><th class="num">Revenue</th><th class="num">% of revenue</th><th class="num">Median annual giving</th><th class="num">Retention</th></tr></thead>
-            <tbody></tbody>
-          </table>
-          <p class="takeaway muted" style="margin-top:12px">
-            Mid-level donors are 21% of donors but give 61% of revenue. Monthly sustainers keep giving at 92% and Mission Partners at 79%, compared with 65% for core annual donors.
-            Moving core donors into monthly giving or a missioner connection is the cheapest way to raise retention.
-          </p>
+        <p class="lede">Each donor is placed in the first segment that fits, in table order. Retention is the share of the segment's FY2024 donors who gave again in FY2025.</p>
+        <div class="viz-grid">
+          <figure class="viz">
+            <div class="kicker">Share of donors vs. share of revenue</div>
+            <h3>21% of donors give 61% of the money</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="segShare" data-label="Paired bar chart of donor share and revenue share by segment"></div>
+            <p class="takeaway">Mid-level donors ($1K–$9.9K) carry the budget, which makes them the group where a missed gift-officer contact costs the most.</p>
+          </figure>
+          <div class="table-card" style="grid-column:1/-1">
+            <table id="segTable">
+              <thead><tr><th>Segment</th><th class="num">Donors</th><th class="num">% donors</th><th class="num">Revenue</th><th class="num">% revenue</th><th class="num">Median</th><th class="num">Retention</th></tr></thead>
+              <tbody></tbody>
+            </table>
+            <p class="muted" style="margin:12px 0 0;font-size:.92rem">Monthly sustainers keep giving at 92% and Mission Partners at 79%, compared with 65% for core annual donors. Moving core donors into monthly giving or a missioner connection is the cheapest way to raise retention.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -343,31 +438,28 @@
     <section class="section" id="portfolio">
       <div class="wrap">
         <h2>Portfolio coverage</h2>
-        <p class="lede">
-          Four gift officers (two for major gifts, one for mid-level and one for planned giving) have managed about 500 donors since portfolios were rebuilt in FY2023.
-          A donor qualifies for a portfolio by giving $2,500 or more over FY2024–FY2025.
-        </p>
-        <div class="dashboard">
-          <div class="metric-card"><div class="metric-label">Qualifying donors in a portfolio</div><div class="metric-value"><span data-k="kpis.coverage.qualifying_assigned" data-f="int"></span> / <span data-k="kpis.coverage.qualifying_donors" data-f="int"></span></div><div class="metric-sub">Coverage of <span data-k="kpis.coverage.coverage_rate" data-f="pct"></span></div></div>
-          <div class="metric-card"><div class="metric-label">Giving from qualifying donors not in a portfolio</div><div class="metric-value" data-k="kpis.coverage.unassigned_qualifying_revenue" data-f="money"></div><div class="metric-sub">FY2024–FY2025; mostly donors who arrived after FY2023</div></div>
-          <div class="metric-card"><div class="metric-label">Portfolio donors contacted in FY2025</div><div class="metric-value" data-k="kpis.coverage.contact_rate" data-f="pct"></div><div class="metric-sub"><span data-k="kpis.coverage.assigned_contacted_fy2025" data-f="int"></span> of <span data-k="kpis.coverage.assigned_total" data-f="int"></span> donors in a portfolio</div></div>
-        </div>
-        <div class="chart-grid">
-          <div class="chart-card">
-            <h3>Retention of $1K+ donors by gift-officer coverage (FY2024→FY2025)</h3>
-            <div class="chart-box"><canvas id="coverageRet" aria-label="Bar chart of retention by coverage group"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">Donors who are in a portfolio and were contacted kept giving at 88.6%, compared with 74.5% for donors not in a portfolio, about 14 points higher. Donors in a portfolio who were not contacted retained about as well as unassigned donors, so the contact is what matters, not the assignment.</p>
+        <p class="lede">Four gift officers (two for major gifts, one for mid-level and one for planned giving) have managed about 500 donors since portfolios were rebuilt in FY2023. A donor qualifies for a portfolio by giving $2,500 or more over FY2024–FY2025.</p>
+        <div class="viz-grid">
+          <figure class="viz">
+            <div class="kicker">Each square is one qualifying donor</div>
+            <h3>Six in ten top donors have no gift officer</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="coverage" data-label="Waffle chart of qualifying donors assigned vs not assigned"></div>
+            <p class="takeaway">Donors giving $2.5K+ who have no gift officer gave <b><span data-k="kpis.coverage.unassigned_qualifying_revenue" data-f="money"></span></b> over two years. 58% of them first gave in FY2023 or later, after portfolios were rebuilt, and were never added.</p>
+          </figure>
+          <figure class="viz">
+            <div class="kicker">Does contact help?</div>
+            <h3>Donors who were contacted kept giving at 89%, compared with 75% for donors with no officer</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="coverageRet" data-label="Bar chart of retention by gift-officer coverage"></div>
+            <p class="takeaway">Donors in a portfolio who were not contacted retained about as well as unassigned donors. <b>The contact is what matters, not the assignment.</b> This is a correlation; gift officers may contact the donors most likely to give anyway.</p>
             <details><summary>View data</summary><div data-table="coverageRet"></div></details>
-          </div>
-          <div class="chart-card">
-            <h3>Portfolios by officer (FY2025)</h3>
-            <table id="officerTable">
-              <thead><tr><th>Officer</th><th class="num">Donors</th><th class="num">Contacted</th><th class="num">FY2025 revenue</th></tr></thead>
-              <tbody></tbody>
-            </table>
-            <p class="takeaway muted">The planned giving officer contacts the fewest donors (58%). The donors in that portfolio are the oldest on file and the most likely to have made a bequest intention, so this is where a missed contact costs the most.</p>
-          </div>
+          </figure>
+        </div>
+        <div class="table-card" style="margin-top:18px">
+          <h3>Portfolios by officer (FY2025)</h3>
+          <table id="officerTable"><thead><tr><th>Officer</th><th class="num">Donors</th><th class="num">Contacted</th><th class="num">FY2025 revenue</th></tr></thead><tbody></tbody></table>
+          <p class="muted" style="margin:12px 0 0;font-size:.92rem">The planned giving officer contacts the fewest donors (58%), even though that portfolio holds the oldest donors and those most likely to leave a bequest.</p>
         </div>
       </div>
     </section>
@@ -376,25 +468,20 @@
     <section class="section" id="pledges">
       <div class="wrap">
         <h2>Pledges</h2>
-        <p class="lede">
-          Fulfillment is measured as the amount paid divided by the amount due so far under each pledge's schedule.
-          Comparing paid with the full pledge would wrongly count payments that are not yet due as unpaid.
-        </p>
-        <div class="chart-grid">
-          <div class="table-card" style="margin-top:0">
+        <p class="lede">Fulfillment is the amount paid divided by the amount due so far under each pledge's schedule. Comparing paid with the full pledge would count payments that aren't due yet as unpaid.</p>
+        <div class="viz-grid">
+          <figure class="viz">
+            <div class="kicker">Where pledge money stands</div>
+            <h3>$119K in pledge payments is overdue; missioner sponsorships fall behind the most</h3>
+            <div class="legend"></div>
+            <div class="plot" data-chart="pledgeRisk" data-label="Stacked bar chart of pledge dollars paid, overdue and not yet due"></div>
+            <p class="takeaway">Missioner sponsorships have the lowest fulfillment (86%). The fix is cheap: send each payment reminder with a fresh update from the missioner.</p>
+            <details><summary>View data</summary><div data-table="pledgeRisk"></div></details>
+          </figure>
+          <div class="table-card">
             <h3>Fulfillment by pledge type (FY2021–FY2025 pledges)</h3>
-            <table id="pledgeTable">
-              <thead><tr><th>Type</th><th class="num">Pledges</th><th class="num">Committed</th><th class="num">Paid</th><th class="num">Paid vs. due</th><th class="num">Balance</th></tr></thead>
-              <tbody></tbody>
-            </table>
-            <p class="takeaway muted" style="margin-top:12px">Family pledges are the largest type, and most are made in memory of, or on behalf of, a parent or grandparent. Missioner sponsorships have the lowest fulfillment (86%). Sending payment reminders with an update from the missioner is the obvious fix.</p>
-          </div>
-          <div class="chart-card">
-            <h3>Pledge status at the end of FY2025</h3>
-            <div class="chart-box"><canvas id="pledgeStatus" aria-label="Doughnut chart of pledge status"></canvas></div>
-            <p class="chart-fallback">Charts could not load. The numbers are in the table below.</p>
-            <p class="takeaway">45 pledges are behind schedule, so the stewardship team should review them each month.</p>
-            <details><summary>View data</summary><div data-table="pledgeStatus"></div></details>
+            <table id="pledgeTable"><thead><tr><th>Type</th><th class="num">Pledges</th><th class="num">Committed</th><th class="num">Paid</th><th class="num">Paid vs. due</th><th class="num">Balance</th></tr></thead><tbody></tbody></table>
+            <p class="muted" style="margin:12px 0 0;font-size:.92rem">Family pledges are the largest type. Most are made in memory of, or on behalf of, a parent or grandparent.</p>
           </div>
         </div>
       </div>
@@ -404,22 +491,20 @@
     <section class="section findings" id="findings">
       <div class="wrap">
         <h2>Findings and recommendations</h2>
-        <div class="card">
-          <ol>
-            <li><strong>Relationships retain donors better than publications.</strong> Mission Partners retained at 72.5%, compared with 60.6% for other donors. New donors who became Mission Partners kept giving at 50%, compared with 37% for other new donors.
-              <br><em>Recommendation:</em> within 90 days, invite every new donor to follow a specific missioner. Report Mission Partner conversion as a monthly KPI.</li>
-            <li><strong>Family referrals are now the best source of new donors.</strong> Family-referred donors kept giving at 85%, the highest of any acquisition source. They are younger, they make family pledges ($1.22M committed), and they link the bequest generation to the next one.
-              <br><em>Recommendation:</em> make a formal family stewardship plan part of every bequest settlement and memorial gift, with an introduction to a missioner and an invitation to a family pledge.</li>
-            <li><strong>Matching gifts are the largest untapped source of revenue.</strong> Of $641K in available FY2025 matches, only $214K was claimed. Most of the eligible money comes from referral donors, who are still working.
-              <br><em>Recommendation:</em> record the employer on every referral, pledge and online gift. Send a match reminder within 7 days of each gift, and start with the six employers that send the most matches.</li>
-            <li><strong>Many top donors have no gift officer.</strong> Only 39% of donors giving $2.5K+ are in a portfolio, and those left out gave $1.79M over two years. Contact, not assignment, is what goes with higher retention.
-              <br><em>Recommendation:</em> add donors acquired after FY2023 to portfolios, reassign donors who have not been contacted in 12 months, and raise the planned giving officer's contact rate from 58% to at least 75%.</li>
-            <li><strong>The magazine's donors are the past and the source of future bequests.</strong> Donors acquired through the magazine still retain well because they have given for many years. But 23% of them died between FY2021 and FY2025, the highest rate of any group, and the $1.14M a year that came back in magazine reply envelopes disappeared when print ended.
-              <br><em>Recommendation:</em> treat them as prospects for planned gifts and family referrals, not for growth in annual giving. Reach them with a print-on-demand missioner letter, not a magazine.</li>
-            <li><strong>First-year retention is the key number to watch.</strong> It rose from 27% to 40%, but 60% of new donors still do not give a second gift.
-              <br><em>Recommendation:</em> welcome each new donor with a series of messages from a missioner, and ask them to become monthly donors at the second gift. Monthly sustainers keep giving at 92%.</li>
-          </ol>
-        </div>
+        <ol>
+          <li><strong>Claim the $427K in matching gifts employers would already pay.</strong>Only a third of available FY2025 matches were requested, and referral donors hold most of the eligible money.
+            <br><em>Do:</em> ask every referral, pledge and online donor for their employer, send a match reminder within 7 days of each gift, and start with the six employers that send the most matches.</li>
+          <li><strong>Assign the 369 top donors who have no gift officer.</strong>They gave $1.79M over two years with no one managing the relationship. Contact, not assignment, goes with higher retention.
+            <br><em>Do:</em> add qualifying donors acquired since FY2023 to portfolios, reassign donors who haven't been contacted in 12 months, and raise the planned giving officer's contact rate from 58% to at least 75%.</li>
+          <li><strong>Relationships keep donors better than publications.</strong>Mission Partners retained at 72.5%, compared with 60.6% for other donors. New donors who became partners kept giving at 50%, compared with 37% for other new donors.
+            <br><em>Do:</em> invite every new donor to follow a specific missioner within 90 days, and report the share who do as a monthly KPI.</li>
+          <li><strong>Family referrals are now the best source of new donors.</strong>Family-referred donors keep giving at 85%, they make family pledges ($1.22M committed), and they link the bequest generation to the next one.
+            <br><em>Do:</em> include a family stewardship plan with every bequest settlement and memorial gift, with an introduction to a missioner and an invitation to make a family pledge.</li>
+          <li><strong>Individual giving is flat; first-year retention will decide whether it grows.</strong>It took five years and an almost entirely new donor base just to get individual gifts back to $3.25M. 60% of new donors still don't give a second gift.
+            <br><em>Do:</em> welcome each new donor with a series of messages from a missioner, and ask them to become monthly donors at the second gift. Monthly sustainers keep giving at 92%.</li>
+          <li><strong>Donors acquired through the magazine are the source of future bequests, not of growth.</strong>23% of them died between FY2021 and FY2025, and the $1.14M a year from magazine reply envelopes disappeared when print ended.
+            <br><em>Do:</em> treat them as planned-giving and family-referral prospects, and stay in touch through printed letters from missioners instead of a magazine.</li>
+        </ol>
       </div>
     </section>
 
@@ -435,29 +520,29 @@
               <li>The starting donor base is 6,300 donors acquired from 1995 to 2020, 74% of them through the magazine. Median birth year is 1946.</li>
               <li>Annual giving amounts follow a skewed (lognormal) distribution, so a few donors give large amounts. Gifts cluster in November and December.</li>
               <li>Mortality rises with age and was set 25% higher in FY2021 and 10% higher in FY2022. Bequests settle one to two years after a death.</li>
-              <li>Each year's chance that a donor gives again depends on segment: 28% for first-year donors, 66% for repeat donors, 74% for mid-level, 82% for major and 90% for monthly sustainers. These rates are adjusted for Mission Partners (+14 points), family and memorial referrals (+8), donors age 85+ (−7), magazine donors after print ended (−6), and contact by a gift officer (+12).</li>
+              <li>Each year's chance that a donor gives again depends on segment: 28% for first-year donors, 66% for repeat, 74% for mid-level, 82% for major and 90% for monthly sustainers. These rates are adjusted for Mission Partners (+14 points), referrals (+8), donors age 85+ (−7), magazine donors after print ended (−6), and contact by a gift officer (+12).</li>
               <li>Each matching employer has a match ratio. Before the FY2023 outreach, 6–8% of eligible gifts were matched; afterward, 33–44% were.</li>
             </ul>
           </div>
           <div class="card">
             <h3>How the metrics are defined</h3>
             <ul class="muted">
-              <li><strong>Donor:</strong> a living donor who made a gift in the year. Bequests and corporate matches are excluded from donor counts.</li>
-              <li><strong>Retention:</strong> donors who gave in both the prior year and this year, divided by the prior year's donors who were still living.</li>
-              <li><strong>Dollar retention:</strong> this year's giving from last year's donors, divided by those donors' giving last year.</li>
-              <li><strong>Pledge fulfillment:</strong> amount paid divided by amount due to date under the payment schedule.</li>
-              <li><strong>Portfolio coverage:</strong> share of donors giving $2,500+ over FY2024–25 who are assigned to a gift officer.</li>
+              <li><strong>Retention:</strong> donors who gave in both the prior year and this year, divided by the prior year's donors who were still living. Bequests and corporate matches are excluded.</li>
+              <li><strong>Cohort retention:</strong> the share of a year's new donors who gave in each later year.</li>
+              <li><strong>Donors lost:</strong> last year's donors who didn't give this year, split into those who lapsed while living and those who died.</li>
+              <li><strong>Pledge fulfillment:</strong> amount paid divided by amount due to date.</li>
+              <li><strong>Portfolio coverage:</strong> share of donors giving $2,500+ over FY2024–FY2025 who are assigned to a gift officer.</li>
               <li><strong>Unclaimed matches:</strong> each eligible gift times the employer's match ratio (capped at $10K), minus matches actually received.</li>
-              <li>Matching gifts are credited to the employee who gave the original gift, but they count as corporate revenue.</li>
+              <li><strong>At stake:</strong> unclaimed matches, plus FY2024 giving from LYBUNT donors, plus half of two-year giving from qualifying donors with no gift officer, plus overdue pledge payments.</li>
             </ul>
           </div>
           <div class="card">
-            <h3>How the numbers fit together</h3>
+            <h3>Charts and color</h3>
             <ul class="muted">
-              <li>Revenue from individual gifts, bequests and corporate matches is the sum of <code>gifts.csv</code>.</li>
-              <li>Grants, PPP loan forgiveness, investment income and events are budget lines in <code>org_revenue.csv</code>.</li>
-              <li>All of these lines add up to the total revenue shown on the dashboard.</li>
-              <li>The "campaign revenue" figure from earlier versions of this page has been removed. Every dollar now comes from one source and is counted once.</li>
+              <li>Charts are drawn as plain SVG by <code>assets/site.js</code>, with no outside chart library, so they always load. Every chart has a data table and hover or tap tooltips.</li>
+              <li>The palette comes from the project artwork: red, pink and amber for series, warm gray for "other," and a maroon-to-cream ramp for magnitude.</li>
+              <li>The series colors were checked with a colorblind-simulation validator against the dark chart background. Red and amber are close for some colorblind readers, so charts that use both also label them directly.</li>
+              <li>No chart uses two y-axes, and the waterfall's broken axis is marked with a zigzag.</li>
             </ul>
           </div>
           <div class="card">
@@ -468,10 +553,7 @@
               <li><code>python scripts/analyze.py</code> regenerates <code>data/processed/</code> and <code>assets/site-data.js</code></li>
               <li>Open the notebooks in <code>notebooks/</code> for validation and charts.</li>
             </ol>
-            <div>
-              <span class="pill">Python</span><span class="pill">pandas</span><span class="pill">NumPy</span><span class="pill">Matplotlib</span>
-              <span class="pill">Jupyter / Colab</span><span class="pill">Chart.js</span><span class="pill">GitHub Pages</span>
-            </div>
+            <div><span class="pill">Python</span><span class="pill">pandas</span><span class="pill">NumPy</span><span class="pill">Matplotlib</span><span class="pill">SVG</span><span class="pill">GitHub Pages</span></div>
           </div>
         </div>
       </div>
@@ -479,9 +561,7 @@
   </main>
 
   <footer class="footer">
-    <div class="wrap">
-      <p>Created by Amanda Paccha · Institutional Strategy, Governance &amp; Decision Support · All data synthetic</p>
-    </div>
+    <div class="wrap"><p>Created by Amanda Paccha · Institutional Strategy, Governance &amp; Decision Support · All data synthetic</p></div>
   </footer>
 </body>
 </html>

@@ -688,5 +688,218 @@ window.SITE_DATA = {
    45,
    2
   ]
- }
+ },
+ "cohorts": {
+  "cohort": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "size": [
+   193,
+   1420,
+   1171,
+   1277,
+   1332,
+   1425
+  ],
+  "years": [
+   [
+    25.9,
+    18.7,
+    18.1,
+    12.4,
+    11.9
+   ],
+   [
+    28.0,
+    30.0,
+    26.6,
+    24.6,
+    null
+   ],
+   [
+    32.5,
+    30.2,
+    27.8,
+    null,
+    null
+   ],
+   [
+    35.8,
+    36.9,
+    null,
+    null,
+    null
+   ],
+   [
+    39.3,
+    null,
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  ]
+ },
+ "flows": {
+  "fiscal_year": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "new": [
+   1420,
+   1171,
+   1277,
+   1332,
+   1425
+  ],
+  "reactivated": [
+   103,
+   200,
+   341,
+   265,
+   314
+  ],
+  "lapsed": [
+   -1635,
+   -1968,
+   -1416,
+   -1480,
+   -1336
+  ],
+  "died": [
+   -278,
+   -201,
+   -132,
+   -99,
+   -117
+  ],
+  "net_change": [
+   -390,
+   -797,
+   71,
+   18,
+   287
+  ]
+ },
+ "age_shift": {
+  "bands": [
+   "Under 40",
+   "40-54",
+   "55-69",
+   "70-84",
+   "85+"
+  ],
+  "fy2021": [
+   4.3,
+   8.6,
+   30.1,
+   47.8,
+   9.2
+  ],
+  "fy2025": [
+   10.6,
+   25.4,
+   33.3,
+   26.4,
+   4.2
+  ]
+ },
+ "bridge": [
+  {
+   "label": "FY2021 revenue",
+   "value": 4702497,
+   "kind": "total"
+  },
+  {
+   "label": "Individual gifts",
+   "value": 2202,
+   "kind": "delta"
+  },
+  {
+   "label": "Bequests",
+   "value": 513400,
+   "kind": "delta"
+  },
+  {
+   "label": "Matching gifts",
+   "value": 201300,
+   "kind": "delta"
+  },
+  {
+   "label": "Grants",
+   "value": -80000,
+   "kind": "delta"
+  },
+  {
+   "label": "PPP relief",
+   "value": -318000,
+   "kind": "delta"
+  },
+  {
+   "label": "Investments & events",
+   "value": 111000,
+   "kind": "delta"
+  },
+  {
+   "label": "FY2025 revenue",
+   "value": 5132398,
+   "kind": "total"
+  }
+ ],
+ "stake": [
+  {
+   "label": "Top donors with no gift officer",
+   "value": 893196,
+   "note": "Average yearly giving from 369 donors giving $2.5K+ who are not in a portfolio. At risk; not new money."
+  },
+  {
+   "label": "Lapsed last-year donors (LYBUNT)",
+   "value": 689125,
+   "note": "What 1,336 living FY2024 donors gave before skipping FY2025."
+  },
+  {
+   "label": "Unclaimed matching gifts",
+   "value": 426560,
+   "note": "Eligible FY2025 matches that employers would have paid but no one requested."
+  },
+  {
+   "label": "Overdue pledge payments",
+   "value": 119460,
+   "note": "Pledge installments due by the end of FY2025 but not yet paid."
+  }
+ ],
+ "pledge_risk": [
+  {
+   "type": "Family pledge",
+   "paid": 742983,
+   "overdue": 63000,
+   "not_yet_due": 403017
+  },
+  {
+   "type": "Missioner sponsorship",
+   "paid": 256600,
+   "overdue": 40600,
+   "not_yet_due": 86800
+  },
+  {
+   "type": "Major gift pledge",
+   "paid": 285113,
+   "overdue": 15860,
+   "not_yet_due": 143227
+  }
+ ]
 };
