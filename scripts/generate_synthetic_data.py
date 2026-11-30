@@ -3,23 +3,24 @@ Generate the synthetic donor universe for the Advancement Portfolio & Donor Rete
 
 Scenario (fictional, unnamed organization)
 -----------------------------------------
-A Catholic lay mission association with an annual budget of roughly $5M. Lay missioners
-serve in Africa (Kenya, Tanzania), South America (Bolivia, Brazil), Asia (Cambodia) and
-North America (U.S.-Mexico border). Historically, most donors came in through a print
-magazine. Between FY2021 and FY2025 the organization:
+A human rights education nonprofit with an annual budget of roughly $5M. Field educators
+run human rights awareness workshops with schools, community groups and local partners in
+Africa (Ghana, Uganda), South America (Peru, Colombia), Asia (the Philippines) and North
+America (Mexico). Historically, most donors came in through a print magazine. Between
+FY2021 and FY2025 the organization:
 
-  * absorbed pandemic shocks (missioner repatriation and delayed placements, cancelled
-    events, elevated mortality in an older donor base, postage and paper cost spikes,
-    PPP loan forgiveness in FY2021);
+  * absorbed pandemic shocks (field educators brought home and in-person workshops
+    suspended, cancelled events, elevated mortality in an older donor base, postage and
+    paper cost spikes, PPP loan forgiveness in FY2021);
   * cut the print magazine to two issues (FY2022), printed its last issue (FY2023) and
-    moved to web/email appeals and missioner story campaigns;
-  * launched a Mission Partner program (FY2023) that ties donors to a specific missioner;
+    moved to web/email appeals and field-story campaigns;
+  * launched an Educator Partner program (FY2023) that ties each donor to one field educator;
   * leaned on intergenerational family referrals: bequests, memorial/tribute gifts and
     family pledges made on behalf of a parent or grandparent;
   * used employer data from those younger referral donors to launch matching-gift
     outreach (late FY2023).
 
-Every number is synthetic. No real donor, missioner, employer or organization is
+Every number is synthetic. No real donor, educator, employer or organization is
 represented. Fiscal years run January-December. FY2020 is generated only as a
 baseline so FY2021 retention can be measured.
 
@@ -62,17 +63,17 @@ YEAR_SHOCK = {2021: -0.03, 2022: -0.05, 2023: -0.01, 2024: 0.0, 2025: 0.01}
 # New donors acquired through appeal channels each year (referral and memorial donors
 # are generated separately from relationships, see below).
 NEW_DONORS = {2021: 1150, 2022: 960, 2023: 1040, 2024: 1140, 2025: 1220}
-ACQ_MIX = {  # print magazine, direct mail, web/email, missioner relationship, parish/event
+ACQ_MIX = {  # print magazine, direct mail, web/email, educator relationship, community events
     2021: [0.38, 0.27, 0.25, 0.07, 0.03],
     2022: [0.28, 0.28, 0.30, 0.09, 0.05],
     2023: [0.14, 0.27, 0.36, 0.15, 0.08],
     2024: [0.00, 0.25, 0.42, 0.22, 0.11],
     2025: [0.00, 0.22, 0.44, 0.24, 0.10],
 }
-ACQ_CHANNELS = ["Print magazine", "Direct mail", "Web & email", "Missioner relationship", "Parish & events"]
+ACQ_CHANNELS = ["Print magazine", "Direct mail", "Web & email", "Educator relationship", "Community events"]
 
 # Channel that solicited each gift, by year (before donor-specific adjustments).
-GIFT_CHANNEL_MIX = {  # magazine reply, direct mail, web & email, parish & events
+GIFT_CHANNEL_MIX = {  # magazine reply, direct mail, web & email, community events
     2020: [0.40, 0.38, 0.21, 0.01],
     2021: [0.34, 0.38, 0.27, 0.01],
     2022: [0.24, 0.40, 0.32, 0.04],
@@ -80,16 +81,16 @@ GIFT_CHANNEL_MIX = {  # magazine reply, direct mail, web & email, parish & event
     2024: [0.00, 0.38, 0.54, 0.08],
     2025: [0.00, 0.34, 0.58, 0.08],
 }
-GIFT_CHANNELS = ["Print magazine", "Direct mail", "Web & email", "Parish & events"]
+GIFT_CHANNELS = ["Print magazine", "Direct mail", "Web & email", "Community events"]
 
-# Missioners in the field by region and year (FY2021 reflects repatriation/delays).
+# Field educators active by region and year (FY2021 reflects programs suspended during the pandemic).
 REGIONS = {
-    "Africa": ["Kenya", "Tanzania"],
-    "South America": ["Bolivia", "Brazil"],
-    "Asia": ["Cambodia"],
-    "North America": ["U.S.-Mexico border"],
+    "Africa": ["Ghana", "Uganda"],
+    "South America": ["Peru", "Colombia"],
+    "Asia": ["Philippines"],
+    "North America": ["Mexico"],
 }
-MISSIONERS_IN_FIELD = {
+EDUCATORS_IN_FIELD = {
     2021: {"Africa": 7, "South America": 7, "Asia": 3, "North America": 7},
     2022: {"Africa": 10, "South America": 9, "Asia": 5, "North America": 8},
     2023: {"Africa": 13, "South America": 11, "Asia": 7, "North America": 8},
@@ -154,8 +155,8 @@ def new_donor(first_year, channel, birth_year, base_amount, *, region=None, refe
         birth_year=int(birth_year),
         base_annual_amount=float(base_amount),
         is_sustainer=False,
-        missioner_region=region,
-        mission_partner_since=(first_year if region else None),
+        educator_region=region,
+        partner_since=(first_year if region else None),
         referred_by_donor_id=referred_by,
         referral_type=referral_type,
         employer=employer,
@@ -180,7 +181,7 @@ def draw_amount(n, median=150.0, sigma=1.25):
 N_LEGACY = 6300
 legacy_first = rng.integers(1995, 2021, N_LEGACY)
 legacy_birth = np.clip(rng.normal(1946, 9, N_LEGACY).round(), 1920, 1990)
-legacy_channel = rng.choice(["Print magazine", "Direct mail", "Parish & events"], N_LEGACY, p=[0.74, 0.20, 0.06])
+legacy_channel = rng.choice(["Print magazine", "Direct mail", "Community events"], N_LEGACY, p=[0.74, 0.20, 0.06])
 legacy_amt = draw_amount(N_LEGACY, 400, 1.2)
 for i in range(N_LEGACY):
     did = new_donor(int(legacy_first[i]), legacy_channel[i], legacy_birth[i], legacy_amt[i])
@@ -224,7 +225,7 @@ def add_gift(donor, year, amount, gift_type, channel, *, region=None, employer=N
         amount=round(float(amount), 2),
         gift_type=gift_type,
         appeal_channel=channel,
-        missioner_region=region,
+        educator_region=region,
         matching_employer=employer,
         pledge_id=pledge_id,
     ))
@@ -248,9 +249,9 @@ def gift_channel(donor, year):
         mix[2] *= 1.8
     mix = mix / mix.sum()
     ch = rng.choice(GIFT_CHANNELS, p=mix)
-    # Mission Partners give most gifts in response to their missioner's stories.
-    if donor["missioner_region"] and rng.random() < 0.65:
-        ch = "Missioner relationship"
+    # Educator Partners give most gifts in response to their educator's field stories.
+    if donor["educator_region"] and rng.random() < 0.65:
+        ch = "Educator relationship"
     return ch
 
 
@@ -259,14 +260,14 @@ def give_year(donor, year):
     base = donor["base_annual_amount"]
     noise = rng.lognormal(0, 0.28)
     infl = 0.95 if (year == 2022 and 1000 <= base < 10000) else 1.0
-    partner_lift = 1.25 if donor["missioner_region"] else 1.0
+    partner_lift = 1.25 if donor["educator_region"] else 1.0
     total = base * noise * infl * partner_lift
-    region = donor["missioner_region"]
+    region = donor["educator_region"]
     if donor["is_sustainer"]:
         monthly = max(10, round(total / 12 / 5) * 5)
         start = 1 if donor["first_gift_year"] < year else int(rng.integers(1, 12))
         for m in range(start, 13):
-            ch = "Missioner relationship" if region else "Web & email"
+            ch = "Educator relationship" if region else "Web & email"
             add_gift(donor, year, monthly, "Recurring (monthly)", ch, region=region, month=m)
             maybe_match(donor, year, monthly, m)
         return monthly * (13 - start)
@@ -276,7 +277,7 @@ def give_year(donor, year):
         amt = max(10, round(p / 5) * 5)
         ch = gift_channel(donor, year)
         month = int(rng.choice(range(1, 13), p=[.06, .05, .06, .07, .06, .05, .05, .05, .06, .09, .14, .26]))
-        add_gift(donor, year, amt, "One-time", ch, region=region if ch == "Missioner relationship" else None, month=month)
+        add_gift(donor, year, amt, "One-time", ch, region=region if ch == "Educator relationship" else None, month=month)
         maybe_match(donor, year, amt, month)
     return total
 
@@ -306,11 +307,11 @@ def retention_p(d, year):
             p += YEAR_SHOCK[year]
     else:
         p = REACTIVATE[1] if d["years_since_gift"] == 1 else REACTIVATE[2]
-    if d["missioner_region"]:
+    if d["educator_region"]:
         p += 0.14
     if d["referral_type"] in ("Family referral", "Memorial / tribute"):
         p += 0.08
-    if d["acquisition_channel"] == "Print magazine" and year >= 2024 and not d["missioner_region"]:
+    if d["acquisition_channel"] == "Print magazine" and year >= 2024 and not d["educator_region"]:
         p -= 0.06  # lost their main touchpoint when print ended
     age = year - d["birth_year"]
     if age >= 85:
@@ -358,7 +359,7 @@ def assign_portfolios(year):
 def make_pledge(d, year, ptype, amount, term, region=None):
     pid = f"P{len(pledge_rows) + 1:05d}"
     pledge_rows.append(dict(pledge_id=pid, donor_id=d["donor_id"], pledge_year=year, pledge_type=ptype,
-                            pledge_amount=round(amount, -1), term_years=term, missioner_region=region,
+                            pledge_amount=round(amount, -1), term_years=term, educator_region=region,
                             on_behalf_of=d.get("_honoree"), _paid=0.0, _due=0.0, _writeoff=False))
     return pledge_rows[-1]
 
@@ -371,7 +372,7 @@ def pay_pledges(year, living_ids):
         p["_due"] += inst
         donor = donor_lookup[p["donor_id"]]
         alive = p["donor_id"] in living_ids
-        pay_p = {"Family pledge": 0.93, "Missioner sponsorship": 0.88, "Major gift pledge": 0.9}[p["pledge_type"]]
+        pay_p = {"Family pledge": 0.93, "Educator sponsorship": 0.88, "Major gift pledge": 0.9}[p["pledge_type"]]
         if year == 2022:
             pay_p -= 0.05
         if not alive:
@@ -385,8 +386,8 @@ def pay_pledges(year, living_ids):
                 amt += inst  # catch-up payment
             amt = min(amt, p["pledge_amount"] - p["_paid"])
             p["_paid"] += amt
-            ch = "Missioner relationship" if p["pledge_type"] == "Missioner sponsorship" else "Gift officer"
-            add_gift(donor, year, amt, "Pledge payment", ch, region=p["missioner_region"], pledge_id=p["pledge_id"],
+            ch = "Educator relationship" if p["pledge_type"] == "Educator sponsorship" else "Gift officer"
+            add_gift(donor, year, amt, "Pledge payment", ch, region=p["educator_region"], pledge_id=p["pledge_id"],
                      month=int(rng.integers(3, 13)))
             donor["_pledge_paid_year"] = year
 
@@ -435,8 +436,8 @@ for year in YEARS:
             donor_lookup[nd] = nr
             nr["is_sustainer"] = bool(rng.random() < 0.22)
             if rng.random() < 0.35:
-                nr["missioner_region"] = rng.choice(list(REGIONS), p=REGION_WEIGHTS)
-                nr["mission_partner_since"] = year
+                nr["educator_region"] = rng.choice(list(REGIONS), p=REGION_WEIGHTS)
+                nr["partner_since"] = year
 
     # 3) Channel acquisition
     n_new = NEW_DONORS[year]
@@ -448,23 +449,23 @@ for year in YEARS:
             by = rng.normal(1955, 11)
         else:
             by = rng.normal(1972, 13)
-        nd = new_donor(year, ch, int(np.clip(by, 1925, 2003)), draw_amount(1, 230 if ch != "Missioner relationship" else 360, 1.1)[0])
+        nd = new_donor(year, ch, int(np.clip(by, 1925, 2003)), draw_amount(1, 230 if ch != "Educator relationship" else 360, 1.1)[0])
         nr = donor_rows[-1]
         donor_lookup[nd] = nr
-        if ch == "Missioner relationship":
-            nr["missioner_region"] = rng.choice(list(REGIONS), p=REGION_WEIGHTS)
-            nr["mission_partner_since"] = year
+        if ch == "Educator relationship":
+            nr["educator_region"] = rng.choice(list(REGIONS), p=REGION_WEIGHTS)
+            nr["partner_since"] = year
         if ch == "Web & email":
             nr["is_sustainer"] = bool(rng.random() < (0.10 if year < 2023 else 0.16))
 
-    # 4) Mission Partner program (FY2023+) converts existing active donors.
+    # 4) Educator Partner program (FY2023+) converts existing active donors.
     if year >= 2023:
         conv = {2023: 0.05, 2024: 0.05, 2025: 0.04}[year]
         for d in donor_rows:
-            if d["deceased_year"] is None and d["years_since_gift"] == 0 and not d["missioner_region"] \
+            if d["deceased_year"] is None and d["years_since_gift"] == 0 and not d["educator_region"] \
                     and d["first_gift_year"] < year and rng.random() < conv:
-                d["missioner_region"] = rng.choice(list(REGIONS), p=REGION_WEIGHTS)
-                d["mission_partner_since"] = year
+                d["educator_region"] = rng.choice(list(REGIONS), p=REGION_WEIGHTS)
+                d["partner_since"] = year
 
     # 5) Portfolio restructure at the start of FY2023
     if year == 2023:
@@ -481,7 +482,7 @@ for year in YEARS:
                 for _ in range(n_c):
                     contact_rows.append(dict(donor_id=d["donor_id"], officer=d["portfolio_officer"],
                                              contact_date=f"{year}-{int(rng.integers(1, 13)):02d}-{int(rng.integers(1, 28)):02d}",
-                                             contact_type=rng.choice(["Visit", "Call", "Video call", "Missioner-hosted visit", "Personal note"],
+                                             contact_type=rng.choice(["Visit", "Call", "Video call", "Educator-led session", "Personal note"],
                                                                      p=[0.25, 0.30, 0.15, 0.10, 0.20])))
 
     # 7) Giving decisions for donors on file before this year
@@ -506,9 +507,9 @@ for year in YEARS:
             make_pledge(d, year, "Family pledge", rng.choice([1500, 3000, 5000, 7500, 10000, 15000, 25000], p=[.22, .26, .2, .12, .1, .06, .04]),
                         int(rng.choice([2, 3, 5], p=[.3, .5, .2])))
             d["_honoree"] = None
-        elif d["missioner_region"] and rng.random() < (0.03 if year < 2023 else 0.07):
-            make_pledge(d, year, "Missioner sponsorship", rng.choice([1200, 2400, 3600, 6000, 12000], p=[.35, .3, .18, .12, .05]),
-                        int(rng.choice([1, 2, 3], p=[.3, .3, .4])), region=d["missioner_region"])
+        elif d["educator_region"] and rng.random() < (0.03 if year < 2023 else 0.07):
+            make_pledge(d, year, "Educator sponsorship", rng.choice([1200, 2400, 3600, 6000, 12000], p=[.35, .3, .18, .12, .05]),
+                        int(rng.choice([1, 2, 3], p=[.3, .3, .4])), region=d["educator_region"])
         elif d["base_annual_amount"] >= 5000 and rng.random() < (0.06 if year < 2023 else 0.15) and d["portfolio_officer"]:
             make_pledge(d, year, "Major gift pledge", round(d["base_annual_amount"] * rng.uniform(2, 4), -2), int(rng.choice([2, 3, 5])))
         elif d["base_annual_amount"] >= 5000 and rng.random() < 0.03:
@@ -556,20 +557,20 @@ def age_band(by):
 donors["age_band_2025"] = donors.birth_year.map(age_band)
 donors["employer_sector"] = donors.employer.map(EMP_SECTOR)
 donors["employer_match_ratio"] = donors.employer.map(EMP_RATIO)
-missioner_country = {}
+educator_country = {}
 for i, d in donors.iterrows():
-    if isinstance(d.missioner_region, str):
-        missioner_country[d.donor_id] = rng.choice(REGIONS[d.missioner_region])
-donors["missioner_country"] = donors.donor_id.map(missioner_country)
+    if isinstance(d.educator_region, str):
+        educator_country[d.donor_id] = rng.choice(REGIONS[d.educator_region])
+donors["educator_country"] = donors.donor_id.map(educator_country)
 
 donor_cols = ["donor_id", "first_gift_year", "acquisition_channel", "birth_year", "age_band_2025",
-              "missioner_region", "missioner_country", "mission_partner_since", "is_sustainer",
+              "educator_region", "educator_country", "partner_since", "is_sustainer",
               "referred_by_donor_id", "referral_type", "employer", "employer_sector", "employer_match_ratio",
               "bequest_intention", "deceased_year", "portfolio_officer", "portfolio_type", "assigned_year"]
 donors_out = donors[donor_cols].copy()
-for c in ["mission_partner_since", "deceased_year", "assigned_year", "referred_by_donor_id"]:
+for c in ["partner_since", "deceased_year", "assigned_year", "referred_by_donor_id"]:
     donors_out[c] = donors_out[c].astype("object")
-donors_out["mission_partner_since"] = donors.mission_partner_since.map(lambda v: "" if pd.isna(v) or v is None else int(v))
+donors_out["partner_since"] = donors.partner_since.map(lambda v: "" if pd.isna(v) or v is None else int(v))
 donors_out["deceased_year"] = donors.deceased_year.map(lambda v: "" if pd.isna(v) or v is None else int(v))
 donors_out["assigned_year"] = donors.assigned_year.map(lambda v: "" if pd.isna(v) or v is None else int(v))
 
@@ -596,7 +597,7 @@ contacts = pd.DataFrame(contact_rows).sort_values(["donor_id", "contact_date"])
 # Organization-level revenue so donor revenue reconciles to the ~$5M budget.
 donor_rev = gifts[gifts.fiscal_year.isin(YEARS)].groupby("fiscal_year").amount.sum()
 other = {
-    "Foundation, parish & diocesan grants": {2021: 720000, 2022: 640000, 2023: 610000, 2024: 625000, 2025: 640000},
+    "Foundation & institutional grants": {2021: 720000, 2022: 640000, 2023: 610000, 2024: 625000, 2025: 640000},
     "PPP loan forgiveness (pandemic relief)": {2021: 318000, 2022: 0, 2023: 0, 2024: 0, 2025: 0},
     "Investment & other income": {2021: 120000, 2022: -60000, 2023: 150000, 2024: 175000, 2025: 165000},
     "Events (net)": {2021: 0, 2022: 28000, 2023: 52000, 2024: 61000, 2025: 66000},
@@ -612,17 +613,17 @@ for y in YEARS:
         org_rows.append(dict(fiscal_year=y, revenue_line=line, amount=vals[y], source="org budget (synthetic)"))
 org = pd.DataFrame(org_rows)
 
-missioners = []
+educators = []
 mid = 1
 for region, countries in REGIONS.items():
-    peak = max(MISSIONERS_IN_FIELD[y][region] for y in YEARS)
+    peak = max(EDUCATORS_IN_FIELD[y][region] for y in YEARS)
     for k in range(peak):
-        row = dict(missioner_id=f"M{mid:02d}", region=region, country=countries[k % len(countries)])
+        row = dict(educator_id=f"E{mid:02d}", region=region, country=countries[k % len(countries)])
         for y in YEARS:
-            row[f"in_field_fy{y}"] = k < MISSIONERS_IN_FIELD[y][region]
-        missioners.append(row)
+            row[f"in_field_fy{y}"] = k < EDUCATORS_IN_FIELD[y][region]
+        educators.append(row)
         mid += 1
-missioners = pd.DataFrame(missioners)
+educators = pd.DataFrame(educators)
 
 # Remove old v1 files
 for old in ["synthetic_campaign_participation.csv", "synthetic_donor_profiles.csv", "synthetic_membership_history.csv",
@@ -634,7 +635,7 @@ gifts.to_csv(OUT / "gifts.csv", index=False)
 pledges.to_csv(OUT / "pledges.csv", index=False)
 contacts.to_csv(OUT / "officer_contacts.csv", index=False)
 org.to_csv(OUT / "org_revenue.csv", index=False)
-missioners.to_csv(OUT / "missioners.csv", index=False)
+educators.to_csv(OUT / "educators.csv", index=False)
 
 if __name__ == "__main__":
     print(f"donors={len(donors_out):,} gifts={len(gifts):,} pledges={len(pledges):,} contacts={len(contacts):,}")

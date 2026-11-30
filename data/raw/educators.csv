@@ -1,0 +1,44 @@
+educator_id,region,country,in_field_fy2021,in_field_fy2022,in_field_fy2023,in_field_fy2024,in_field_fy2025
+E01,Africa,Ghana,True,True,True,True,True
+E02,Africa,Uganda,True,True,True,True,True
+E03,Africa,Ghana,True,True,True,True,True
+E04,Africa,Uganda,True,True,True,True,True
+E05,Africa,Ghana,True,True,True,True,True
+E06,Africa,Uganda,True,True,True,True,True
+E07,Africa,Ghana,True,True,True,True,True
+E08,Africa,Uganda,False,True,True,True,True
+E09,Africa,Ghana,False,True,True,True,True
+E10,Africa,Uganda,False,True,True,True,True
+E11,Africa,Ghana,False,False,True,True,True
+E12,Africa,Uganda,False,False,True,True,True
+E13,Africa,Ghana,False,False,True,True,True
+E14,Africa,Uganda,False,False,False,True,True
+E15,South America,Peru,True,True,True,True,True
+E16,South America,Colombia,True,True,True,True,True
+E17,South America,Peru,True,True,True,True,True
+E18,South America,Colombia,True,True,True,True,True
+E19,South America,Peru,True,True,True,True,True
+E20,South America,Colombia,True,True,True,True,True
+E21,South America,Peru,True,True,True,True,True
+E22,South America,Colombia,False,True,True,True,True
+E23,South America,Peru,False,True,True,True,True
+E24,South America,Colombia,False,False,True,True,True
+E25,South America,Peru,False,False,True,True,True
+E26,South America,Colombia,False,False,False,True,True
+E27,Asia,Philippines,True,True,True,True,True
+E28,Asia,Philippines,True,True,True,True,True
+E29,Asia,Philippines,True,True,True,True,True
+E30,Asia,Philippines,False,True,True,True,True
+E31,Asia,Philippines,False,True,True,True,True
+E32,Asia,Philippines,False,False,True,True,True
+E33,Asia,Philippines,False,False,True,True,True
+E34,Asia,Philippines,False,False,False,True,True
+E35,North America,Mexico,True,True,True,True,True
+E36,North America,Mexico,True,True,True,True,True
+E37,North America,Mexico,True,True,True,True,True
+E38,North America,Mexico,True,True,True,True,True
+E39,North America,Mexico,True,True,True,True,True
+E40,North America,Mexico,True,True,True,True,True
+E41,North America,Mexico,True,True,True,True,True
+E42,North America,Mexico,False,True,True,True,True
+E43,North America,Mexico,False,False,False,False,True
