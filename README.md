@@ -1,5 +1,7 @@
 # Advancement Portfolio and Donor Retention Analysis (FY2021–FY2025)
 
+<a href="https://amandapacchacommunity.github.io/resume2026/portfolio.html"><img src="assets/amanda-paccha-mark.svg" alt="Amanda Paccha logo" width="24" height="24" align="absmiddle"></a> by [Amanda Paccha](https://amandapacchacommunity.github.io/resume2026/portfolio.html). See more of my work in the [portfolio](https://amandapacchacommunity.github.io/resume2026/portfolio.html).
+
 **Live site:** https://amandapacchacommunity.github.io/advancement-donor-retention-analytics/
 
 This is a synthetic case study of a fictional, unnamed human rights education nonprofit with about $5M in annual revenue. Its field educators run human rights awareness workshops in Africa, South America, Asia and North America. After the pandemic, the organization stopped fundraising mainly through a **print magazine** and moved to:
